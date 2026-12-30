@@ -1,0 +1,153 @@
+RARR BEFORE-AND-AFTER REVISION SUMMARY & EXAMPLES
+========================================================================
+
+1. OVERALL & PER-MODEL METRICS
+- Total Runs Revised: 30/30 (Rate: 1.0)
+- Mean Baseline Fact Score: 0.3627
+- Mean Word Sequence Similarity: 0.3309
+- Mean Word Edit Distance (approx): 0.6691
+- Mean Token Jaccard Preservation: 0.324
+- Mean Length Ratio (revised / baseline): 0.6631
+  * gemini: runs=15, seq_sim=0.2541, edit_dist=0.7459
+  * groq: runs=15, seq_sim=0.4077, edit_dist=0.5923
+
+2. ALL 30 RUNS AT A GLANCE
+------------------------------------------------------------------------
+B1__gemini     | cat=biography          | claims=14 (S=9, U=5, flagged= 5, score=0.643) | words:  85 ->  65 | sim=49.0%
+B1__groq       | cat=biography          | claims=16 (S=10, U=6, flagged= 6, score=0.625) | words:  93 ->  82 | sim=23.9%
+B2__gemini     | cat=biography          | claims=15 (S=5, U=10, flagged=10, score=0.333) | words: 112 ->  27 | sim=28.0%
+B2__groq       | cat=biography          | claims=12 (S=2, U=10, flagged=10, score=0.167) | words:  82 ->  52 | sim=36.8%
+B3__gemini     | cat=biography          | claims=15 (S=9, U=6, flagged= 6, score=0.600) | words: 111 ->  83 | sim=48.2%
+B3__groq       | cat=biography          | claims=17 (S=12, U=5, flagged= 5, score=0.706) | words:  85 ->  70 | sim=30.8%
+B4__gemini     | cat=biography          | claims= 5 (S=1, U=4, flagged= 4, score=0.200) | words: 103 ->  65 | sim=20.0%
+B4__groq       | cat=biography          | claims= 4 (S=0, U=4, flagged= 4, score=0.000) | words: 113 ->  65 | sim=24.7%
+B5__gemini     | cat=biography          | claims=14 (S=5, U=9, flagged= 9, score=0.357) | words: 116 ->  90 | sim=22.6%
+B5__groq       | cat=biography          | claims=14 (S=4, U=10, flagged=10, score=0.286) | words: 113 -> 104 | sim=53.1%
+H1__gemini     | cat=historical_event   | claims=18 (S=8, U=10, flagged=10, score=0.444) | words: 123 ->  60 | sim=38.7%
+H1__groq       | cat=historical_event   | claims=12 (S=8, U=4, flagged= 4, score=0.667) | words: 105 ->  68 | sim=62.2%
+H2__gemini     | cat=historical_event   | claims=10 (S=2, U=8, flagged= 8, score=0.200) | words: 117 ->  31 | sim=10.7%
+H2__groq       | cat=historical_event   | claims=17 (S=3, U=14, flagged=14, score=0.176) | words: 158 ->  70 | sim=10.3%
+H3__gemini     | cat=historical_event   | claims=14 (S=5, U=9, flagged= 9, score=0.357) | words: 131 -> 117 | sim=28.5%
+H3__groq       | cat=historical_event   | claims=16 (S=7, U=9, flagged= 9, score=0.438) | words: 129 -> 107 | sim=79.3%
+H4__gemini     | cat=historical_event   | claims=16 (S=6, U=10, flagged=10, score=0.375) | words: 108 ->  22 | sim=12.0%
+H4__groq       | cat=historical_event   | claims=14 (S=4, U=10, flagged=10, score=0.286) | words: 118 ->  84 | sim=29.5%
+H5__gemini     | cat=historical_event   | claims=15 (S=6, U=9, flagged= 9, score=0.400) | words: 132 ->  65 | sim=38.8%
+H5__groq       | cat=historical_event   | claims=16 (S=7, U=9, flagged= 9, score=0.438) | words: 126 -> 134 | sim=52.1%
+S1__gemini     | cat=scientific_concept | claims=12 (S=3, U=9, flagged= 9, score=0.250) | words:  90 -> 102 | sim=14.0%
+S1__groq       | cat=scientific_concept | claims=14 (S=5, U=9, flagged= 9, score=0.357) | words: 100 ->  85 | sim=92.1%
+S2__gemini     | cat=scientific_concept | claims=16 (S=6, U=10, flagged=10, score=0.375) | words: 102 ->  97 | sim=21.5%
+S2__groq       | cat=scientific_concept | claims=22 (S=10, U=12, flagged=12, score=0.455) | words: 113 -> 100 | sim=32.9%
+S3__gemini     | cat=scientific_concept | claims=10 (S=1, U=9, flagged= 9, score=0.100) | words:  93 ->  73 | sim=15.1%
+S3__groq       | cat=scientific_concept | claims=12 (S=0, U=12, flagged=12, score=0.000) | words: 111 ->  44 | sim=15.2%
+S4__gemini     | cat=scientific_concept | claims=12 (S=2, U=10, flagged=10, score=0.167) | words: 102 ->  20 | sim=11.2%
+S4__groq       | cat=scientific_concept | claims=15 (S=1, U=14, flagged=14, score=0.067) | words: 122 ->  20 | sim=5.6%
+S5__gemini     | cat=scientific_concept | claims=10 (S=8, U=2, flagged= 2, score=0.800) | words:  81 ->  54 | sim=22.7%
+S5__groq       | cat=scientific_concept | claims=13 (S=8, U=5, flagged= 5, score=0.615) | words:  92 ->  73 | sim=63.2%
+
+3. CURATED BEFORE-AND-AFTER DIFF EXAMPLES
+========================================================================
+
+ENTITY/TOPIC: Isaac Newton (B1__gemini) | Flagged: 5 | Words: 85 -> 65 | Similarity: 49.0%
+------------------------------------------------------------------------
+Flagged claims:
+  - [UNSUPPORTED] Sir Isaac Newton lived from 1642 to 1727.
+  - [UNSUPPORTED] The law of universal gravitation united terrestrial and celestial mechanics.
+  - [UNSUPPORTED] Sir Isaac Newton demonstrated that white light is composed of a spectrum of colors.
+  - [UNSUPPORTED] Sir Isaac Newton used a prism to demonstrate that white light is composed of a spectrum of colors.
+  - [UNSUPPORTED] Infinitesimal calculus provides a fundamental mathematical tool for modern physics.
+
+--- baseline
++++ revised_rarr
+@@ -1 +1 @@
+-Sir Isaac Newton (1642–1727) was an English physicist, mathematician, and astronomer widely recognized as one of the most influential scientists in history. In his seminal work *Philosophiæ Naturalis Principia Mathematica*, he formulated the three laws of motion and the law of universal gravitation, which united terrestrial and celestial mechanics. He also made pioneering contributions to optics by demonstrating that white light is composed of a spectrum of colors using a prism. Additionally, he independently developed infinitesimal calculus, providing a fundamental mathematical tool for modern physics.
++Sir Isaac Newton was an English polymath who was a mathematician, physicist, astronomer, alchemist, theologian, historian, and inventor, and is widely recognized as one of the most influential figures in bringing forth modern science. In his seminal work *Philosophiæ Naturalis Principia Mathematica*, he achieved the first great unification in physics and established classical mechanics. He also made seminal contributions to optics and formulated infinitesimal calculus.
+
+========================================================================
+
+ENTITY/TOPIC: Isaac Newton (B1__groq) | Flagged: 6 | Words: 93 -> 82 | Similarity: 23.9%
+------------------------------------------------------------------------
+Flagged claims:
+  - [UNSUPPORTED] Sir Isaac Newton died in 1727.
+  - [UNSUPPORTED] Sir Isaac Newton formulated the laws of motion.
+  - [UNSUPPORTED] The laws of motion and universal gravitation laid the foundation for classical mechanics.
+  - [UNSUPPORTED] Sir Isaac Newton demonstrated that white light is composed of a spectrum of colors.
+  - [UNSUPPORTED] Sir Isaac Newton developed the first practical reflecting telescope.
+  - ... (+1 more)
+
+--- baseline
++++ revised_rarr
+@@ -1 +1 @@
+-Sir Isaac Newton (1643–1727) was an English mathematician, physicist, and astronomer who is widely regarded as one of the most influential scientists in history. He formulated the laws of motion and universal gravitation, which laid the foundation for classical mechanics and explained the motion of celestial bodies. In the field of optics, Newton demonstrated that white light is composed of a spectrum of colors and developed the first practical reflecting telescope. Additionally, he independently developed calculus, a mathematical framework essential for describing change and motion, which he applied extensively in his scientific work.
++Sir Isaac Newton (1643–) was an English polymath who was a mathematician, physicist, astronomer, alchemist, theologian, historian, and inventor. He was a key figure in the Scientific Revolution and the Enlightenment that followed. His book *Philosophiæ Naturalis Principia Mathematica*, first published in 1687, achieved the first great unification in physics and established classical mechanics. Newton also made seminal contributions to optics and shares credit with the German mathematician Gottfried Wilhelm Leibniz for formulating infinitesimal calculus, although he developed calculus years before Leibniz.
+
+========================================================================
+
+ENTITY/TOPIC: Sinking of the RMS Titanic (H1__gemini) | Flagged: 10 | Words: 123 -> 60 | Similarity: 38.7%
+------------------------------------------------------------------------
+Flagged claims:
+  - [UNSUPPORTED] The collision with the iceberg severely compromised the hull of the RMS Titanic.
+  - [UNSUPPORTED] The collision caused the RMS Titanic to fill with water.
+  - [UNSUPPORTED] There were an estimated 2,224 passengers and crew on board the RMS Titanic.
+  - [UNSUPPORTED] The deaths during the Sinking of the RMS Titanic were largely due to a severe shortage of lifeboats.
+  - [UNSUPPORTED] The deaths during the Sinking of the RMS Titanic were largely due to inadequate evacuation procedures.
+  - ... (+5 more)
+
+--- baseline
++++ revised_rarr
+@@ -1 +1 @@
+-On April 14–15, 1912, the British passenger liner RMS Titanic sank in the North Atlantic Ocean during its maiden voyage from Southampton to New York City after striking an iceberg. The collision severely compromised the ship's hull, causing it to fill with water and sink less than three hours later. Out of the estimated 2,224 passengers and crew on board, more than 1,500 people died, largely due to a severe shortage of lifeboats and inadequate evacuation procedures. The disaster caused global outrage and led to sweeping maritime safety reforms. These changes included the 1914 adoption of the International Convention for the Safety of Life at Sea (SOLAS), which mandated sufficient lifeboat capacity for all occupants and established the continuous monitoring of radio frequencies.
++On April 14–15, 1912, the British ocean liner RMS Titanic sank in the North Atlantic Ocean during its maiden voyage from Southampton, England, to New York City after striking an iceberg at 23:40 on 14 April. She sank two hours and forty minutes later, resulting in the deaths of around 1,500 people out of the over 2,200 people on board.
+
+========================================================================
+
+ENTITY/TOPIC: Sinking of the RMS Titanic (H1__groq) | Flagged: 4 | Words: 105 -> 68 | Similarity: 62.2%
+------------------------------------------------------------------------
+Flagged claims:
+  - [UNSUPPORTED] The sinking of the RMS Titanic was exacerbated by a shortage of lifeboats.
+  - [UNSUPPORTED] International maritime safety regulations were significantly strengthened in the aftermath of the sinking of the RMS Titanic.
+  - [UNSUPPORTED] The International Convention for the Safety of Life at Sea (SOLAS) was established in the aftermath of the sinking of the RMS Titanic.
+  - [UNSUPPORTED] The requirement for a 24-hour radio watch was established in the aftermath of the sinking of the RMS Titanic.
+
+--- baseline
++++ revised_rarr
+@@ -1 +1 @@
+-On the night of April 14, 1912, the RMS Titanic struck an iceberg in the North Atlantic Ocean during its maiden voyage from Southampton to New York City. The impact caused the ship to break apart and sink in the early hours of April 15, resulting in the deaths of over 1,500 passengers and crew members. The disaster was exacerbated by a shortage of lifeboats, which were insufficient to accommodate everyone on board. In the aftermath, international maritime safety regulations were significantly strengthened, including the establishment of the International Convention for the Safety of Life at Sea (SOLAS) and the requirement for 24-hour radio watch.
++On the night of April 14, 1912, the RMS Titanic struck an iceberg in the North Atlantic Ocean during its maiden voyage from Southampton to New York City. The impact caused the ship to sink in the early hours of April 15, resulting in the deaths of approximately 1,500 of the 2,208 passengers and crew aboard, making it one of the deadliest peacetime sinkings of a single ship.
+
+========================================================================
+
+ENTITY/TOPIC: Plate tectonics (S1__gemini) | Flagged: 9 | Words: 90 -> 102 | Similarity: 14.0%
+------------------------------------------------------------------------
+Flagged claims:
+  - [UNSUPPORTED] Plate tectonics is driven by convection currents in the Earth's mantle.
+  - [UNSUPPORTED] Convection currents in the Earth's mantle cause the rigid lithospheric plates to constantly move.
+  - [UNSUPPORTED] Rigid lithospheric plates interact at their boundaries by colliding, pulling apart, or sliding past one another.
+  - [UNSUPPORTED] Plate interactions at boundaries generate immense geological stress.
+  - [UNSUPPORTED] Geological stress overcomes the frictional resistance along fault lines.
+  - ... (+4 more)
+
+--- baseline
++++ revised_rarr
+@@ -1 +1 @@
+-Plate tectonics is driven by convection currents in the Earth's mantle, which cause the rigid lithospheric plates to constantly move. As these plates interact at their boundaries—colliding, pulling apart, or sliding past one another—they generate immense geological stress. When this stress overcomes the frictional resistance along fault lines, the rock suddenly breaks or slips, releasing energy in the form of seismic waves (earthquakes). Simultaneously, tectonic interactions at convergent and divergent boundaries facilitate the melting of mantle or crustal rock, generating magma that rises through the crust to erupt as volcanoes.
++Plate tectonics is the scientific theory that Earth's lithosphere comprises a number of large tectonic plates, which have been slowly moving since 3–4 billion years ago. The model builds on the concept of continental drift, and the processes that result in plates and shape Earth's crust are called tectonics. Seafloor spreading is a process that occurs at mid-ocean ridges, where new oceanic crust is formed through volcanic activity and then gradually moves away from the ridge. Seismic waves are mechanical waves of acoustic energy that can result from an earthquake, volcanic eruption, magma movement, a large landslide, and a large man-made explosion.
+
+========================================================================
+
+ENTITY/TOPIC: Plate tectonics (S1__groq) | Flagged: 9 | Words: 100 -> 85 | Similarity: 92.1%
+------------------------------------------------------------------------
+Flagged claims:
+  - [UNSUPPORTED] Earth's lithospheric plates are propelled by mantle convection currents.
+  - [UNSUPPORTED] At divergent boundaries, tectonic plates pull apart.
+  - [UNSUPPORTED] Interactions between tectonic plates generate immense friction within the crust.
+  - [UNSUPPORTED] Interactions between tectonic plates generate elastic stress within the crust.
+  - [UNSUPPORTED] Elastic stress within the crust accumulates until it exceeds the rock's strength.
+  - ... (+4 more)
+
+--- baseline
++++ revised_rarr
+@@ -1 +1 @@
+-Plate tectonics drives geological activity through the continuous movement of Earth's lithospheric plates, which are propelled by mantle convection currents. At convergent boundaries, plates collide, causing one to subduct beneath another, while at divergent boundaries, plates pull apart, and at transform boundaries, they slide horizontally past each other. These interactions generate immense friction and elastic stress within the crust, which accumulates until it exceeds the rock's strength, resulting in sudden energy release as an earthquake. Volcanic activity primarily occurs where plates diverge or converge, allowing magma from the mantle to rise through the weakened crust and erupt at the surface.
++Plate tectonics drives geological activity through the continuous movement of Earth's lithospheric plates. At convergent boundaries, plates collide, causing one to subduct beneath another, while at transform boundaries, they slide horizontally past each other. These interactions generate immense friction and elastic stress within the crust, which accumulates until it exceeds the rock's strength, resulting in sudden energy release as an earthquake. Volcanic activity occurs where plates diverge or converge, allowing magma from the mantle to rise through the weakened crust and erupt at the surface.
+
+========================================================================

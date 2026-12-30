@@ -1,0 +1,67 @@
+{
+  "total_runs": 30,
+  "overall": {
+    "runs": 30,
+    "total_claims": 271,
+    "SUPPORTED": 234,
+    "UNSUPPORTED": 37,
+    "supported_rate": 0.8635,
+    "mean_baseline_fact_score": 0.3627,
+    "mean_revised_fact_score": 0.867,
+    "delta_run_fact_score": 0.5043
+  },
+  "by_model": {
+    "gemini": {
+      "runs": 15,
+      "total_claims": 114,
+      "SUPPORTED": 104,
+      "UNSUPPORTED": 10,
+      "supported_rate": 0.9123,
+      "mean_baseline_fact_score": 0.3734,
+      "mean_revised_fact_score": 0.9054,
+      "delta_run_fact_score": 0.532
+    },
+    "groq": {
+      "runs": 15,
+      "total_claims": 157,
+      "SUPPORTED": 130,
+      "UNSUPPORTED": 27,
+      "supported_rate": 0.828,
+      "mean_baseline_fact_score": 0.3521,
+      "mean_revised_fact_score": 0.8286,
+      "delta_run_fact_score": 0.4765
+    }
+  },
+  "by_category": {
+    "biography": {
+      "runs": 10,
+      "total_claims": 102,
+      "SUPPORTED": 97,
+      "UNSUPPORTED": 5,
+      "supported_rate": 0.951,
+      "mean_baseline_fact_score": 0.3917,
+      "mean_revised_fact_score": 0.9516,
+      "delta_run_fact_score": 0.5599
+    },
+    "historical_event": {
+      "runs": 10,
+      "total_claims": 82,
+      "SUPPORTED": 69,
+      "UNSUPPORTED": 13,
+      "supported_rate": 0.8415,
+      "mean_baseline_fact_score": 0.378,
+      "mean_revised_fact_score": 0.8423,
+      "delta_run_fact_score": 0.4643
+    },
+    "scientific_concept": {
+      "runs": 10,
+      "total_claims": 87,
+      "SUPPORTED": 68,
+      "UNSUPPORTED": 19,
+      "supported_rate": 0.7816,
+      "mean_baseline_fact_score": 0.3185,
+      "mean_revised_fact_score": 0.8072,
+      "delta_run_fact_score": 0.4887
+    }
+  }
+}

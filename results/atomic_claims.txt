@@ -1,0 +1,502 @@
+EXTRACTED ATOMIC CLAIMS (410 CLAIMS ACROSS 30 RUNS)
+============================================================================
+
+run_id: B1__gemini | Category: biography | Topic: Isaac Newton | Claims: 14
+----------------------------------------------------------------------------
+   1. [B1__gemini__c1] Sir Isaac Newton lived from 1642 to 1727.
+   2. [B1__gemini__c2] Sir Isaac Newton was an English physicist.
+   3. [B1__gemini__c3] Sir Isaac Newton was an English mathematician.
+   4. [B1__gemini__c4] Sir Isaac Newton was an English astronomer.
+   5. [B1__gemini__c5] Sir Isaac Newton is widely recognized as one of the most influential scientists in history.
+   6. [B1__gemini__c6] Sir Isaac Newton wrote the seminal work Philosophiae Naturalis Principia Mathematica.
+   7. [B1__gemini__c7] Sir Isaac Newton formulated the three laws of motion in Philosophiae Naturalis Principia Mathematica.
+   8. [B1__gemini__c8] Sir Isaac Newton formulated the law of universal gravitation in Philosophiae Naturalis Principia Mathematica.
+   9. [B1__gemini__c9] The law of universal gravitation united terrestrial and celestial mechanics.
+  10. [B1__gemini__c10] Sir Isaac Newton made pioneering contributions to optics.
+  11. [B1__gemini__c11] Sir Isaac Newton demonstrated that white light is composed of a spectrum of colors.
+  12. [B1__gemini__c12] Sir Isaac Newton used a prism to demonstrate that white light is composed of a spectrum of colors.
+  13. [B1__gemini__c13] Sir Isaac Newton independently developed infinitesimal calculus.
+  14. [B1__gemini__c14] Infinitesimal calculus provides a fundamental mathematical tool for modern physics.
+
+run_id: B1__groq | Category: biography | Topic: Isaac Newton | Claims: 16
+----------------------------------------------------------------------------
+   1. [B1__groq__c1] Sir Isaac Newton was born in 1643.
+   2. [B1__groq__c2] Sir Isaac Newton died in 1727.
+   3. [B1__groq__c3] Sir Isaac Newton was English.
+   4. [B1__groq__c4] Sir Isaac Newton was a mathematician.
+   5. [B1__groq__c5] Sir Isaac Newton was a physicist.
+   6. [B1__groq__c6] Sir Isaac Newton was an astronomer.
+   7. [B1__groq__c7] Sir Isaac Newton is widely regarded as one of the most influential scientists in history.
+   8. [B1__groq__c8] Sir Isaac Newton formulated the laws of motion.
+   9. [B1__groq__c9] Sir Isaac Newton formulated the law of universal gravitation.
+  10. [B1__groq__c10] The laws of motion and universal gravitation laid the foundation for classical mechanics.
+  11. [B1__groq__c11] The laws of motion and universal gravitation explained the motion of celestial bodies.
+  12. [B1__groq__c12] Sir Isaac Newton demonstrated that white light is composed of a spectrum of colors.
+  13. [B1__groq__c13] Sir Isaac Newton developed the first practical reflecting telescope.
+  14. [B1__groq__c14] Sir Isaac Newton independently developed calculus.
+  15. [B1__groq__c15] Calculus is a mathematical framework essential for describing change and motion.
+  16. [B1__groq__c16] Sir Isaac Newton applied calculus extensively in his scientific work.
+
+run_id: B2__gemini | Category: biography | Topic: Nikola Tesla | Claims: 15
+----------------------------------------------------------------------------
+   1. [B2__gemini__c1] Nikola Tesla was a Serbian-American inventor.
+   2. [B2__gemini__c2] Nikola Tesla was an electrical engineer.
+   3. [B2__gemini__c3] Nikola Tesla was a futurist.
+   4. [B2__gemini__c4] Nikola Tesla was born in the Austrian Empire in 1856.
+   5. [B2__gemini__c5] Nikola Tesla immigrated to the United States in 1884.
+   6. [B2__gemini__c6] Nikola Tesla is best known for his revolutionary development of the modern alternating current electrical supply system.
+   7. [B2__gemini__c7] The modern alternating current electrical supply system triumphed over Thomas Edison's direct current in the War of the Currents.
+   8. [B2__gemini__c8] Nikola Tesla invented the Tesla coil.
+   9. [B2__gemini__c9] Nikola Tesla developed early X-ray imaging technology.
+  10. [B2__gemini__c10] Nikola Tesla performed foundational work on radio communication.
+  11. [B2__gemini__c11] Nikola Tesla performed foundational work on induction motors.
+  12. [B2__gemini__c12] Nikola Tesla's visionary ideas and patents laid the groundwork for modern electrical engineering.
+  13. [B2__gemini__c13] Nikola Tesla's visionary ideas and patents laid the groundwork for wireless technology.
+  14. [B2__gemini__c14] Nikola Tesla spent his later years in New York City.
+  15. [B2__gemini__c15] Nikola Tesla died in relative obscurity in 1943.
+
+run_id: B2__groq | Category: biography | Topic: Nikola Tesla | Claims: 12
+----------------------------------------------------------------------------
+   1. [B2__groq__c1] Nikola Tesla was a Serbian-American inventor.
+   2. [B2__groq__c2] Nikola Tesla was an electrical engineer.
+   3. [B2__groq__c3] Nikola Tesla emigrated to the United States in 1884.
+   4. [B2__groq__c4] Nikola Tesla is best known for his pivotal role in the development of the polyphase alternating current (AC) electric power system.
+   5. [B2__groq__c5] The polyphase alternating current (AC) electric power system became the standard for electrical distribution worldwide.
+   6. [B2__groq__c6] Nikola Tesla held numerous patents for innovations.
+   7. [B2__groq__c7] Nikola Tesla held a patent for the AC induction motor.
+   8. [B2__groq__c8] Nikola Tesla held a patent for the Tesla coil.
+   9. [B2__groq__c9] Nikola Tesla held a patent for early radio technology.
+  10. [B2__groq__c10] Nikola Tesla's work laid the foundation for modern electrical engineering.
+  11. [B2__groq__c11] Nikola Tesla's work significantly advanced the field of electromagnetism.
+  12. [B2__groq__c12] Nikola Tesla's work significantly advanced the field of wireless communication.
+
+run_id: B3__gemini | Category: biography | Topic: Marie Curie | Claims: 15
+----------------------------------------------------------------------------
+   1. [B3__gemini__c1] Marie Curie was a pioneering physicist.
+   2. [B3__gemini__c2] Marie Curie was a pioneering chemist.
+   3. [B3__gemini__c3] Marie Curie conducted groundbreaking research on radioactivity.
+   4. [B3__gemini__c4] Marie Curie coined the term radioactivity.
+   5. [B3__gemini__c5] Marie Curie worked alongside her husband, Pierre Curie.
+   6. [B3__gemini__c6] Marie Curie discovered the element polonium.
+   7. [B3__gemini__c7] Marie Curie discovered the element radium.
+   8. [B3__gemini__c8] Marie Curie developed methods for isolating radioactive isotopes.
+   9. [B3__gemini__c9] Marie Curie institutionalized her research as the director of the Curie Laboratory at the Radium Institute in Paris.
+  10. [B3__gemini__c10] Marie Curie founded institutes similar to the Radium Institute in Warsaw.
+  11. [B3__gemini__c11] Marie Curie made history as the first woman to win a Nobel Prize.
+  12. [B3__gemini__c12] Marie Curie shared the 1903 Nobel Prize in Physics with Pierre Curie and Henri Becquerel.
+  13. [B3__gemini__c13] Marie Curie won the 1911 Nobel Prize in Chemistry.
+  14. [B3__gemini__c14] Marie Curie became the first person to win Nobel Prizes in two different scientific fields.
+  15. [B3__gemini__c15] Marie Curie became the only woman to win Nobel Prizes in two different scientific fields.
+
+run_id: B3__groq | Category: biography | Topic: Marie Curie | Claims: 17
+----------------------------------------------------------------------------
+   1. [B3__groq__c1] Marie Curie was a pioneering physicist.
+   2. [B3__groq__c2] Marie Curie was a pioneering chemist.
+   3. [B3__groq__c3] Marie Curie conducted groundbreaking research on radioactivity.
+   4. [B3__groq__c4] Marie Curie coined the term radioactivity.
+   5. [B3__groq__c5] Marie Curie collaborated closely with Pierre Curie.
+   6. [B3__groq__c6] Pierre Curie was Marie Curie's husband.
+   7. [B3__groq__c7] Marie Curie and Pierre Curie worked at the University of Paris.
+   8. [B3__groq__c8] Marie Curie and Pierre Curie discovered the element polonium.
+   9. [B3__groq__c9] Marie Curie and Pierre Curie discovered the element radium.
+  10. [B3__groq__c10] Marie Curie shared the Nobel Prize in Physics in 1903.
+  11. [B3__groq__c11] Pierre Curie shared the Nobel Prize in Physics in 1903.
+  12. [B3__groq__c12] Henri Becquerel shared the Nobel Prize in Physics in 1903.
+  13. [B3__groq__c13] The 1903 Nobel Prize in Physics was awarded for joint work on radiation phenomena.
+  14. [B3__groq__c14] Marie Curie was the first woman to win a Nobel Prize.
+  15. [B3__groq__c15] Marie Curie won a Nobel Prize in 1911.
+  16. [B3__groq__c16] Marie Curie received the 1911 Nobel Prize in Chemistry.
+  17. [B3__groq__c17] Marie Curie's 1911 Nobel Prize in Chemistry was for her isolation of pure radium.
+
+run_id: B4__gemini | Category: biography | Topic: Al-Khwarizmi | Claims: 5
+----------------------------------------------------------------------------
+   1. [B4__gemini__c1] Muhammad ibn Musa al-Khwarizmi was a prominent 9th-century Persian mathematician, astronomer, and geographer who worked at the House of Wisdom in Baghdad.
+   2. [B4__gemini__c2] Around 820 CE, he authored foundational texts that introduced Hindu-Arabic numerals and systematic methods for solving linear and quadratic equations.
+   3. [B4__gemini__c3] His seminal book, *Kitab al-Jabr wa-l-Muqabala*, gave rise to the discipline of algebra, a word directly derived from the text's title.
+   4. [B4__gemini__c4] Furthermore, his name was Latinized as "Algoritmi," ultimately giving the English language the words "algorithm" and "algorism" to describe step-by-step mathematical procedures.
+   5. [B4__gemini__c5] Through these contributions, al-Khwarizmi profoundly shaped the trajectory of medieval Islamic science, European mathematics, and modern computer science.
+
+run_id: B4__groq | Category: biography | Topic: Al-Khwarizmi | Claims: 4
+----------------------------------------------------------------------------
+   1. [B4__groq__c1] Muhammad ibn Musa al-Khwarizmi was a Persian polymath who flourished in the 9th century under the Abbasid Caliphate, serving as a key scholar at the House of Wisdom in Baghdad.
+   2. [B4__groq__c2] He is widely regarded as the "father of algebra," having authored the foundational text *Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala*, which systematized the solution of linear and quadratic equations.
+   3. [B4__groq__c3] His work on the Hindu-Arabic numeral system, including the concept of zero, revolutionized mathematical notation and calculation methods across the Islamic world and eventually Europe.
+   4. [B4__groq__c4] The Latinization of his name, "Algoritmi," directly gave rise to the term "algorithm," cementing his legacy as a foundational figure in the history of computer science and modern mathematics.
+
+run_id: B5__gemini | Category: biography | Topic: Fritz Haber | Claims: 14
+----------------------------------------------------------------------------
+   1. [B5__gemini__c1] Fritz Haber was a German chemist.
+   2. [B5__gemini__c2] Fritz Haber revolutionized agriculture.
+   3. [B5__gemini__c3] Fritz Haber developed the Haber-Bosch process.
+   4. [B5__gemini__c4] The Haber-Bosch process synthesizes ammonia directly from atmospheric nitrogen and hydrogen.
+   5. [B5__gemini__c5] The Haber-Bosch process breakthrough enabled the mass production of synthetic fertilizers.
+   6. [B5__gemini__c6] Synthetic fertilizers drastically increased global food production.
+   7. [B5__gemini__c7] Synthetic fertilizers sustained billions of lives.
+   8. [B5__gemini__c8] During World War I, Fritz Haber directed Germany's chemical warfare program.
+   9. [B5__gemini__c9] Fritz Haber pioneered the military use of chlorine and other poison gases on the battlefield.
+  10. [B5__gemini__c10] Fritz Haber was awarded the 1918 Nobel Prize in Chemistry.
+  11. [B5__gemini__c11] Fritz Haber received the Nobel Prize for his work on ammonia synthesis.
+  12. [B5__gemini__c12] In his later career, Fritz Haber directed the Kaiser Wilhelm Institute for Physical Chemistry.
+  13. [B5__gemini__c13] The rise of the Nazi regime forced Fritz Haber to flee Germany.
+  14. [B5__gemini__c14] Fritz Haber fled Germany due to his Jewish heritage.
+
+run_id: B5__groq | Category: biography | Topic: Fritz Haber | Claims: 14
+----------------------------------------------------------------------------
+   1. [B5__groq__c1] Fritz Haber was a German chemist.
+   2. [B5__groq__c2] Fritz Haber developed the industrial process for synthesizing ammonia from nitrogen and hydrogen.
+   3. [B5__groq__c3] The industrial process for synthesizing ammonia from nitrogen and hydrogen developed by Fritz Haber is known as the Haber-Bosch process.
+   4. [B5__groq__c4] The Haber-Bosch process revolutionized fertilizer production.
+   5. [B5__groq__c5] The Haber-Bosch process revolutionized global food security.
+   6. [B5__groq__c6] Fritz Haber served as the head of the German chemical weapons program during World War I.
+   7. [B5__groq__c7] Fritz Haber directed the development of chlorine gas attacks during World War I.
+   8. [B5__groq__c8] Fritz Haber directed the deployment of chlorine gas attacks during World War I.
+   9. [B5__groq__c9] The chlorine gas attacks directed by Fritz Haber caused significant casualties.
+  10. [B5__groq__c10] Fritz Haber continued his scientific research at the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry following World War I.
+  11. [B5__groq__c11] Fritz Haber worked on desalination at the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry.
+  12. [B5__groq__c12] Fritz Haber worked on other chemical processes at the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry.
+  13. [B5__groq__c13] Fritz Haber was awarded the Nobel Prize in Chemistry in 1918.
+  14. [B5__groq__c14] Fritz Haber's foundational contributions to chemistry included his work on nitrogen fixation.
+
+run_id: H1__gemini | Category: historical_event | Topic: Sinking of the RMS Titanic | Claims: 18
+----------------------------------------------------------------------------
+   1. [H1__gemini__c1] The Sinking of the RMS Titanic occurred on April 14–15, 1912.
+   2. [H1__gemini__c2] The RMS Titanic was a British passenger liner.
+   3. [H1__gemini__c3] The Sinking of the RMS Titanic took place in the North Atlantic Ocean.
+   4. [H1__gemini__c4] The Sinking of the RMS Titanic occurred during the maiden voyage of the RMS Titanic.
+   5. [H1__gemini__c5] The maiden voyage of the RMS Titanic was from Southampton to New York City.
+   6. [H1__gemini__c6] The Sinking of the RMS Titanic happened after the RMS Titanic struck an iceberg.
+   7. [H1__gemini__c7] The collision with the iceberg severely compromised the hull of the RMS Titanic.
+   8. [H1__gemini__c8] The collision caused the RMS Titanic to fill with water.
+   9. [H1__gemini__c9] The RMS Titanic sank less than three hours after striking the iceberg.
+  10. [H1__gemini__c10] There were an estimated 2,224 passengers and crew on board the RMS Titanic.
+  11. [H1__gemini__c11] More than 1,500 people died in the Sinking of the RMS Titanic.
+  12. [H1__gemini__c12] The deaths during the Sinking of the RMS Titanic were largely due to a severe shortage of lifeboats.
+  13. [H1__gemini__c13] The deaths during the Sinking of the RMS Titanic were largely due to inadequate evacuation procedures.
+  14. [H1__gemini__c14] The Sinking of the RMS Titanic caused global outrage.
+  15. [H1__gemini__c15] The Sinking of the RMS Titanic led to sweeping maritime safety reforms.
+  16. [H1__gemini__c16] The maritime safety reforms following the Sinking of the RMS Titanic included the 1914 adoption of the International Convention for the Safety of Life at Sea (SOLAS).
+  17. [H1__gemini__c17] SOLAS mandated sufficient lifeboat capacity for all occupants on ships.
+  18. [H1__gemini__c18] SOLAS established the continuous monitoring of radio frequencies.
+
+run_id: H1__groq | Category: historical_event | Topic: Sinking of the RMS Titanic | Claims: 12
+----------------------------------------------------------------------------
+   1. [H1__groq__c1] The RMS Titanic struck an iceberg on the night of April 14, 1912.
+   2. [H1__groq__c2] The RMS Titanic struck the iceberg in the North Atlantic Ocean.
+   3. [H1__groq__c3] The RMS Titanic was on its maiden voyage when it struck the iceberg.
+   4. [H1__groq__c4] The RMS Titanic was traveling from Southampton to New York City during its maiden voyage.
+   5. [H1__groq__c5] The impact of the iceberg caused the RMS Titanic to break apart.
+   6. [H1__groq__c6] The RMS Titanic sank in the early hours of April 15, 1912.
+   7. [H1__groq__c7] The sinking of the RMS Titanic resulted in the deaths of over 1,500 passengers and crew members.
+   8. [H1__groq__c8] The sinking of the RMS Titanic was exacerbated by a shortage of lifeboats.
+   9. [H1__groq__c9] The lifeboats on the RMS Titanic were insufficient to accommodate everyone on board.
+  10. [H1__groq__c10] International maritime safety regulations were significantly strengthened in the aftermath of the sinking of the RMS Titanic.
+  11. [H1__groq__c11] The International Convention for the Safety of Life at Sea (SOLAS) was established in the aftermath of the sinking of the RMS Titanic.
+  12. [H1__groq__c12] The requirement for a 24-hour radio watch was established in the aftermath of the sinking of the RMS Titanic.
+
+run_id: H2__gemini | Category: historical_event | Topic: Fall of the Berlin Wall | Claims: 10
+----------------------------------------------------------------------------
+   1. [H2__gemini__c1] During the Cold War, the Berlin Wall served as a stark symbol of the ideological divide between the democratic West and the Soviet-backed communist East.
+   2. [H2__gemini__c2] On November 9, 1989, East German authorities mistakenly announced the loosening of travel restrictions.
+   3. [H2__gemini__c3] The announcement of loosened travel restrictions occurred amid mounting mass protests and a rapidly changing political climate in Eastern Europe.
+   4. [H2__gemini__c4] Thousands of citizens rushed the border checkpoints after the announcement.
+   5. [H2__gemini__c5] Overwhelmed guards ultimately opened the gates at the border checkpoints.
+   6. [H2__gemini__c6] Opening the gates allowed jubilant crowds to cross into West Berlin.
+   7. [H2__gemini__c7] Euphoric citizens immediately began dismantling the Berlin Wall with hammers and chisels.
+   8. [H2__gemini__c8] The dismantling of the Berlin Wall marked the collapse of the communist regime in East Germany.
+   9. [H2__gemini__c9] The dismantling of the Berlin Wall paved the way for the official reunification of Germany.
+  10. [H2__gemini__c10] The official reunification of Germany was formally completed on October 3, 1990.
+
+run_id: H2__groq | Category: historical_event | Topic: Fall of the Berlin Wall | Claims: 17
+----------------------------------------------------------------------------
+   1. [H2__groq__c1] The Berlin Wall was erected in 1961.
+   2. [H2__groq__c2] The Berlin Wall served as a physical symbol of the Cold War division.
+   3. [H2__groq__c3] The Cold War division was between the Soviet-backed East Germany and the Western-aligned West Germany.
+   4. [H2__groq__c4] By late 1989, there was mounting internal pressure for democratic reforms in East Germany.
+   5. [H2__groq__c5] By late 1989, the Soviet Union decided to abandon the Brezhnev Doctrine.
+   6. [H2__groq__c6] The Brezhnev Doctrine had previously guaranteed military support for Eastern Bloc regimes.
+   7. [H2__groq__c7] The abandonment of the Brezhnev Doctrine and internal pressure created an environment ripe for change in East Germany.
+   8. [H2__groq__c8] On November 9, 1989, East German officials held a press conference.
+   9. [H2__groq__c9] The press conference on November 9, 1989, was botched.
+  10. [H2__groq__c10] The botched press conference inadvertently announced that citizens could cross the border immediately.
+  11. [H2__groq__c11] Massive crowds gathered at the checkpoints following the announcement on November 9, 1989.
+  12. [H2__groq__c12] The gates of the Berlin Wall were opened following the gathering of crowds on November 9, 1989.
+  13. [H2__groq__c13] The fall of the Berlin Wall triggered a wave of revolutions across Eastern Europe.
+  14. [H2__groq__c14] The fall of the Berlin Wall accelerated the collapse of communist regimes in Eastern Europe.
+  15. [H2__groq__c15] Full political reunification of Germany was achieved on October 3, 1990.
+  16. [H2__groq__c16] The fall of the Berlin Wall marked the definitive end of the Cold War division.
+  17. [H2__groq__c17] The fall of the Berlin Wall paved the way for the restoration of a unified German state.
+
+run_id: H3__gemini | Category: historical_event | Topic: 1947 Partition of British India | Claims: 14
+----------------------------------------------------------------------------
+   1. [H3__gemini__c1] The 1947 Partition of British India divided the subcontinent into two independent dominions upon the end of British colonial rule.
+   2. [H3__gemini__c2] The 1947 Partition of British India created Hindu-majority India.
+   3. [H3__gemini__c3] The 1947 Partition of British India created Muslim-majority Pakistan.
+   4. [H3__gemini__c4] British jurist Cyril Radcliffe hastily drew the new borders known as the Radcliffe Line during the 1947 Partition of British India.
+   5. [H3__gemini__c5] The Radcliffe Line divided the provinces of Bengal and Punjab between India and Pakistan.
+   6. [H3__gemini__c6] The 1947 Partition of British India triggered one of the largest and most rapid migrations in human history.
+   7. [H3__gemini__c7] The 1947 Partition of British India displaced an estimated 15 million people based on religious demographics.
+   8. [H3__gemini__c8] The mass migration during the 1947 Partition of British India was accompanied by widespread sectarian violence.
+   9. [H3__gemini__c9] The sectarian violence during the 1947 Partition of British India resulted in horrific atrocities.
+  10. [H3__gemini__c10] The sectarian violence during the 1947 Partition of British India resulted in the deaths of up to one to two million people.
+  11. [H3__gemini__c11] The trauma of the 1947 Partition of British India created an enduring legacy of deep-seated geopolitical hostility.
+  12. [H3__gemini__c12] The trauma of the 1947 Partition of British India created territorial disputes.
+  13. [H3__gemini__c13] The territorial disputes resulting from the 1947 Partition of British India are most notably over the region of Kashmir.
+  14. [H3__gemini__c14] The geopolitical hostility and territorial disputes resulting from the 1947 Partition of British India continue to define relations between India and Pakistan today.
+
+run_id: H3__groq | Category: historical_event | Topic: 1947 Partition of British India | Claims: 16
+----------------------------------------------------------------------------
+   1. [H3__groq__c1] The 1947 Partition of British India resulted in the creation of two independent dominions.
+   2. [H3__groq__c2] The 1947 Partition of British India created the Union of India.
+   3. [H3__groq__c3] The 1947 Partition of British India created the Dominion of Pakistan.
+   4. [H3__groq__c4] The Dominion of Pakistan was initially divided into West Pakistan and East Pakistan.
+   5. [H3__groq__c5] The 1947 Partition of British India was based on religious demographics.
+   6. [H3__groq__c6] Muslim-majority areas formed Pakistan during the 1947 Partition of British India.
+   7. [H3__groq__c7] Hindu-majority areas formed India during the 1947 Partition of British India.
+   8. [H3__groq__c8] Princely states were given the choice to accede to either India or Pakistan during the 1947 Partition of British India.
+   9. [H3__groq__c9] The 1947 Partition of British India triggered one of the largest mass migrations in human history.
+  10. [H3__groq__c10] An estimated 10 to 15 million people crossed the new borders during the 1947 Partition of British India.
+  11. [H3__groq__c11] Widespread communal violence accompanied the 1947 Partition of British India.
+  12. [H3__groq__c12] Hundreds of thousands of people were killed by communal violence during the 1947 Partition of British India.
+  13. [H3__groq__c13] The 1947 Partition of British India led to the establishment of separate constitutional frameworks for India and Pakistan.
+  14. [H3__groq__c14] The 1947 Partition of British India resulted in enduring territorial disputes.
+  15. [H3__groq__c15] The territorial disputes resulting from the 1947 Partition of British India were particularly focused on Kashmir.
+  16. [H3__groq__c16] The territorial disputes over Kashmir led to the first Indo-Pakistani war shortly after independence.
+
+run_id: H4__gemini | Category: historical_event | Topic: 2011 overthrow of Muammar Gaddafi | Claims: 16
+----------------------------------------------------------------------------
+   1. [H4__gemini__c1] Anti-government protests erupted in Libya in early 2011.
+   2. [H4__gemini__c2] The protests in Libya were part of the broader Arab Spring.
+   3. [H4__gemini__c3] The protests in Libya quickly escalated into a civil war.
+   4. [H4__gemini__c4] The civil war in Libya was fought between forces loyal to Muammar Gaddafi and opposition rebels.
+   5. [H4__gemini__c5] Muammar Gaddafi was a longtime dictator.
+   6. [H4__gemini__c6] Regime forces advanced on rebel strongholds.
+   7. [H4__gemini__c7] The United Nations Security Council authorized a military intervention to protect civilians.
+   8. [H4__gemini__c8] The United Nations authorization led to a sustained NATO bombing campaign.
+   9. [H4__gemini__c9] The NATO bombing campaign severely degraded Muammar Gaddafi's military capabilities.
+  10. [H4__gemini__c10] Rebel fighters were backed by foreign air support.
+  11. [H4__gemini__c11] Rebel fighters gradually advanced.
+  12. [H4__gemini__c12] Rebel fighters captured Tripoli in August 2011.
+  13. [H4__gemini__c13] The capture of Tripoli forced Muammar Gaddafi's regime from power.
+  14. [H4__gemini__c14] Muammar Gaddafi fled to his hometown of Sirte.
+  15. [H4__gemini__c15] Muammar Gaddafi was captured and killed by rebel fighters in October 2011.
+  16. [H4__gemini__c16] The death of Muammar Gaddafi effectively ended his 42-year rule.
+
+run_id: H4__groq | Category: historical_event | Topic: 2011 overthrow of Muammar Gaddafi | Claims: 14
+----------------------------------------------------------------------------
+   1. [H4__groq__c1] Widespread protests against Muammar Gaddafi's 42-year rule erupted in Libya in February 2011.
+   2. [H4__groq__c2] The 2011 Libyan protests quickly escalated into a full-scale civil war.
+   3. [H4__groq__c3] Rebel forces seized control of the eastern half of Libya during the 2011 civil war.
+   4. [H4__groq__c4] NATO intervened in the 2011 Libyan civil war in March 2011.
+   5. [H4__groq__c5] NATO's intervention in the 2011 Libyan civil war was based on a United Nations Security Council mandate to protect civilians.
+   6. [H4__groq__c6] NATO established a no-fly zone over Libya in March 2011.
+   7. [H4__groq__c7] NATO conducted airstrikes against government military assets in Libya in March 2011.
+   8. [H4__groq__c8] Foreign military support from NATO proved decisive in the 2011 Libyan civil war.
+   9. [H4__groq__c9] The National Transitional Council advanced westward in Libya due to foreign military support.
+  10. [H4__groq__c10] The National Transitional Council captured key cities in Libya, including Tripoli, in August 2011.
+  11. [H4__groq__c11] Muammar Gaddafi's regime collapsed as his loyalists were defeated in the 2011 Libyan civil war.
+  12. [H4__groq__c12] Muammar Gaddafi was captured by rebel fighters in his hometown of Sirte on October 20, 2011.
+  13. [H4__groq__c13] Muammar Gaddafi was killed by rebel fighters in his hometown of Sirte on October 20, 2011.
+  14. [H4__groq__c14] The death of Muammar Gaddafi on October 20, 2011, effectively ended his decades-long authoritarian rule.
+
+run_id: H5__gemini | Category: historical_event | Topic: Chernobyl nuclear disaster | Claims: 15
+----------------------------------------------------------------------------
+   1. [H5__gemini__c1] The 1986 Chernobyl nuclear disaster occurred at the Chernobyl Nuclear Power Plant.
+   2. [H5__gemini__c2] The Chernobyl Nuclear Power Plant is located near the city of Pripyat in the Ukrainian SSR, Soviet Union.
+   3. [H5__gemini__c3] The Chernobyl nuclear disaster occurred during a late-night safety test on April 26, 1986.
+   4. [H5__gemini__c4] During the Chernobyl nuclear disaster, Reactor 4 suffered a catastrophic power surge.
+   5. [H5__gemini__c5] The power surge at Reactor 4 resulted in explosions.
+   6. [H5__gemini__c6] The power surge at Reactor 4 resulted in an open-air reactor fire.
+   7. [H5__gemini__c7] The Chernobyl nuclear disaster released massive amounts of radioactive material into the atmosphere.
+   8. [H5__gemini__c8] The immediate aftermath of the Chernobyl nuclear disaster caused acute radiation sickness among emergency workers.
+   9. [H5__gemini__c9] The immediate aftermath of the Chernobyl nuclear disaster led to dozens of direct fatalities.
+  10. [H5__gemini__c10] Authorities evacuated over 100,000 residents from an established 30-kilometer exclusion zone due to the Chernobyl nuclear disaster.
+  11. [H5__gemini__c11] Radioactive fallout from the Chernobyl nuclear disaster spread widely across parts of Europe.
+  12. [H5__gemini__c12] Radioactive fallout from the Chernobyl nuclear disaster contaminated vast agricultural lands.
+  13. [H5__gemini__c13] Radioactive fallout from the Chernobyl nuclear disaster contaminated vast forests.
+  14. [H5__gemini__c14] In the long term, the Chernobyl nuclear disaster caused a significant rise in thyroid cancer cases among those exposed as children.
+  15. [H5__gemini__c15] The Chernobyl nuclear disaster necessitated the ongoing containment of the ruined reactor beneath a massive steel shelter.
+
+run_id: H5__groq | Category: historical_event | Topic: Chernobyl nuclear disaster | Claims: 16
+----------------------------------------------------------------------------
+   1. [H5__groq__c1] The Chernobyl nuclear disaster occurred on April 26, 1986.
+   2. [H5__groq__c2] The Chernobyl nuclear disaster involved a catastrophic explosion and fire.
+   3. [H5__groq__c3] The Chernobyl nuclear disaster occurred at the No. 4 reactor of the Chernobyl Nuclear Power Plant.
+   4. [H5__groq__c4] The Chernobyl Nuclear Power Plant is located in Pripyat, Ukraine.
+   5. [H5__groq__c5] Ukraine was part of the Soviet Union at the time of the Chernobyl nuclear disaster.
+   6. [H5__groq__c6] The Chernobyl nuclear disaster resulted in the release of large quantities of radioactive material into the atmosphere.
+   7. [H5__groq__c7] The Chernobyl nuclear disaster led to the immediate evacuation of approximately 350,000 people from the surrounding area.
+   8. [H5__groq__c8] The Chernobyl nuclear disaster caused acute radiation sickness in plant workers.
+   9. [H5__groq__c9] The Chernobyl nuclear disaster caused acute radiation sickness in firefighters.
+  10. [H5__groq__c10] The Chernobyl nuclear disaster resulted in 31 direct deaths.
+  11. [H5__groq__c11] Long-term health effects of the Chernobyl nuclear disaster included increased rates of thyroid cancer among exposed populations.
+  12. [H5__groq__c12] Long-term health effects of the Chernobyl nuclear disaster included increased rates of other cancers among exposed populations.
+  13. [H5__groq__c13] The Chernobyl nuclear disaster is the worst nuclear power plant accident in history.
+  14. [H5__groq__c14] The Chernobyl nuclear disaster prompted significant changes in nuclear safety standards worldwide.
+  15. [H5__groq__c15] The Chernobyl nuclear disaster left a vast exclusion zone.
+  16. [H5__groq__c16] The exclusion zone resulting from the Chernobyl nuclear disaster remains uninhabitable due to persistent contamination.
+
+run_id: S1__gemini | Category: scientific_concept | Topic: Plate tectonics | Claims: 12
+----------------------------------------------------------------------------
+   1. [S1__gemini__c1] Plate tectonics is driven by convection currents in the Earth's mantle.
+   2. [S1__gemini__c2] Convection currents in the Earth's mantle cause the rigid lithospheric plates to constantly move.
+   3. [S1__gemini__c3] Rigid lithospheric plates interact at their boundaries by colliding, pulling apart, or sliding past one another.
+   4. [S1__gemini__c4] Plate interactions at boundaries generate immense geological stress.
+   5. [S1__gemini__c5] Geological stress overcomes the frictional resistance along fault lines.
+   6. [S1__gemini__c6] Rock suddenly breaks or slips when geological stress overcomes frictional resistance.
+   7. [S1__gemini__c7] Rock breaking or slipping releases energy in the form of seismic waves.
+   8. [S1__gemini__c8] Seismic waves are earthquakes.
+   9. [S1__gemini__c9] Tectonic interactions at convergent and divergent boundaries facilitate the melting of mantle or crustal rock.
+  10. [S1__gemini__c10] Melting mantle or crustal rock generates magma.
+  11. [S1__gemini__c11] Magma rises through the crust.
+  12. [S1__gemini__c12] Magma erupts as volcanoes.
+
+run_id: S1__groq | Category: scientific_concept | Topic: Plate tectonics | Claims: 14
+----------------------------------------------------------------------------
+   1. [S1__groq__c1] Plate tectonics drives geological activity through the continuous movement of Earth's lithospheric plates.
+   2. [S1__groq__c2] Earth's lithospheric plates are propelled by mantle convection currents.
+   3. [S1__groq__c3] At convergent boundaries, tectonic plates collide.
+   4. [S1__groq__c4] At convergent boundaries, one tectonic plate subducts beneath another.
+   5. [S1__groq__c5] At divergent boundaries, tectonic plates pull apart.
+   6. [S1__groq__c6] At transform boundaries, tectonic plates slide horizontally past each other.
+   7. [S1__groq__c7] Interactions between tectonic plates generate immense friction within the crust.
+   8. [S1__groq__c8] Interactions between tectonic plates generate elastic stress within the crust.
+   9. [S1__groq__c9] Elastic stress within the crust accumulates until it exceeds the rock's strength.
+  10. [S1__groq__c10] The accumulation of elastic stress exceeding rock strength results in a sudden energy release as an earthquake.
+  11. [S1__groq__c11] Volcanic activity primarily occurs where tectonic plates diverge.
+  12. [S1__groq__c12] Volcanic activity primarily occurs where tectonic plates converge.
+  13. [S1__groq__c13] Magma from the mantle rises through the weakened crust where tectonic plates diverge or converge.
+  14. [S1__groq__c14] Magma from the mantle erupts at the surface where tectonic plates diverge or converge.
+
+run_id: S2__gemini | Category: scientific_concept | Topic: Photosynthesis | Claims: 16
+----------------------------------------------------------------------------
+   1. [S2__gemini__c1] Photosynthesis is a biochemical process.
+   2. [S2__gemini__c2] Photosynthesis converts light energy into chemical energy.
+   3. [S2__gemini__c3] Plants use photosynthesis.
+   4. [S2__gemini__c4] The main inputs of photosynthesis are carbon dioxide, water, and sunlight.
+   5. [S2__gemini__c5] The first stage of photosynthesis is known as the light-dependent reactions.
+   6. [S2__gemini__c6] During the light-dependent reactions, chlorophyll absorbs sunlight.
+   7. [S2__gemini__c7] Chlorophyll uses sunlight to split water molecules.
+   8. [S2__gemini__c8] The splitting of water molecules releases oxygen as a byproduct.
+   9. [S2__gemini__c9] The light-dependent reactions generate ATP and NADPH.
+  10. [S2__gemini__c10] The second stage of photosynthesis is called carbon fixation.
+  11. [S2__gemini__c11] Carbon fixation is also called the Calvin cycle.
+  12. [S2__gemini__c12] During carbon fixation, the plant uses the ATP and NADPH produced earlier.
+  13. [S2__gemini__c13] Carbon fixation converts carbon dioxide from the air into glucose.
+  14. [S2__gemini__c14] The outputs of the entire photosynthesis process are glucose and oxygen.
+  15. [S2__gemini__c15] The plant uses glucose for food and growth.
+  16. [S2__gemini__c16] Oxygen is released into the atmosphere during photosynthesis.
+
+run_id: S2__groq | Category: scientific_concept | Topic: Photosynthesis | Claims: 22
+----------------------------------------------------------------------------
+   1. [S2__groq__c1] Photosynthesis begins with light-dependent reactions in the thylakoid membranes.
+   2. [S2__groq__c2] Chlorophyll absorbs sunlight during the light-dependent reactions of Photosynthesis.
+   3. [S2__groq__c3] Chlorophyll splits water molecules during the light-dependent reactions of Photosynthesis.
+   4. [S2__groq__c4] Photosynthesis releases oxygen as a byproduct of the light-dependent reactions.
+   5. [S2__groq__c5] Photosynthesis generates ATP during the light-dependent reactions.
+   6. [S2__groq__c6] Photosynthesis generates NADPH during the light-dependent reactions.
+   7. [S2__groq__c7] ATP and NADPH are energy carriers generated during Photosynthesis.
+   8. [S2__groq__c8] ATP and NADPH power the Calvin cycle in Photosynthesis.
+   9. [S2__groq__c9] The Calvin cycle in Photosynthesis occurs in the stroma.
+  10. [S2__groq__c10] The Calvin cycle in Photosynthesis fixes carbon dioxide from the atmosphere into organic molecules.
+  11. [S2__groq__c11] Carbon is converted into glucose through a series of enzymatic steps in Photosynthesis.
+  12. [S2__groq__c12] Carbon is converted into other sugars through a series of enzymatic steps in Photosynthesis.
+  13. [S2__groq__c13] Glucose serves as the plant's primary energy source from Photosynthesis.
+  14. [S2__groq__c14] Other sugars serve as the plant's primary energy source from Photosynthesis.
+  15. [S2__groq__c15] Sunlight is a main input for Photosynthesis.
+  16. [S2__groq__c16] Water is a main input for Photosynthesis.
+  17. [S2__groq__c17] Carbon dioxide is a main input for Photosynthesis.
+  18. [S2__groq__c18] Glucose is a primary output of Photosynthesis.
+  19. [S2__groq__c19] Oxygen is a primary output of Photosynthesis.
+  20. [S2__groq__c20] Photosynthesis sustains plant life.
+  21. [S2__groq__c21] Photosynthesis provides the base energy for most ecosystems on Earth.
+  22. [S2__groq__c22] Photosynthesis provides the base oxygen for most ecosystems on Earth.
+
+run_id: S3__gemini | Category: scientific_concept | Topic: Lithium-ion battery | Claims: 10
+----------------------------------------------------------------------------
+   1. [S3__gemini__c1] A lithium-ion battery generates electricity through the movement of lithium ions between a positive electrode (cathode) and a negative electrode (anode).
+   2. [S3__gemini__c2] During discharging, lithium ions travel from the anode to the cathode.
+   3. [S3__gemini__c3] During discharging, lithium ions travel through a liquid electrolyte.
+   4. [S3__gemini__c4] The liquid electrolyte blocks electrons.
+   5. [S3__gemini__c5] During discharging, electrons flow through an external circuit.
+   6. [S3__gemini__c6] The flow of electrons through an external circuit powers a device.
+   7. [S3__gemini__c7] During charging, an external power source reverses the discharging process.
+   8. [S3__gemini__c8] During charging, an external power source drives the lithium ions back through the electrolyte from the cathode to the anode.
+   9. [S3__gemini__c9] The electrolyte facilitates the internal transport of ions.
+  10. [S3__gemini__c10] The external circuit provides the pathway for the flow of balancing electrical current.
+
+run_id: S3__groq | Category: scientific_concept | Topic: Lithium-ion battery | Claims: 12
+----------------------------------------------------------------------------
+   1. [S3__groq__c1] A lithium-ion battery stores energy by moving lithium ions between a positive cathode and a negative anode.
+   2. [S3__groq__c2] A lithium-ion battery moves lithium ions through a non-conductive electrolyte.
+   3. [S3__groq__c3] During discharge, lithium ions in a lithium-ion battery migrate from the anode to the cathode.
+   4. [S3__groq__c4] During discharge, electrons in a lithium-ion battery flow through the external circuit to power a device.
+   5. [S3__groq__c5] The flow of electrons through the external circuit during discharge creates an electrical current.
+   6. [S3__groq__c6] The electrolyte in a lithium-ion battery acts as a medium that allows ionic conduction.
+   7. [S3__groq__c7] The electrolyte in a lithium-ion battery prevents direct electron transfer between the electrodes.
+   8. [S3__groq__c8] Direct electron transfer between the electrodes in a lithium-ion battery would cause a short circuit.
+   9. [S3__groq__c9] When charging, an external power source reverses the discharge process in a lithium-ion battery.
+  10. [S3__groq__c10] When charging, an external power source forces lithium ions back to the anode in a lithium-ion battery.
+  11. [S3__groq__c11] When charging, electrons in a lithium-ion battery follow the ions via the external circuit.
+  12. [S3__groq__c12] The reversible movement of ions and electrons enables a lithium-ion battery to store and release energy repeatedly.
+
+run_id: S4__gemini | Category: scientific_concept | Topic: Backpropagation | Claims: 12
+----------------------------------------------------------------------------
+   1. [S4__gemini__c1] Backpropagation trains a neural network.
+   2. [S4__gemini__c2] Backpropagation trains a neural network by iteratively minimizing the difference between predicted and actual outputs.
+   3. [S4__gemini__c3] Backpropagation first performs a forward pass.
+   4. [S4__gemini__c4] Backpropagation pushes input data through the neural network's layers to generate a prediction.
+   5. [S4__gemini__c5] Backpropagation computes the error using a loss function.
+   6. [S4__gemini__c6] Backpropagation uses calculus in a backward pass.
+   7. [S4__gemini__c7] Backpropagation specifically uses the chain rule in a backward pass.
+   8. [S4__gemini__c8] Backpropagation computes the gradient of the loss with respect to each weight in a backward pass.
+   9. [S4__gemini__c9] Backpropagation determines how much each parameter contributed to the error.
+  10. [S4__gemini__c10] An optimizer updates the weights in the opposite direction of the gradients.
+  11. [S4__gemini__c11] The optimizer uses an algorithm like gradient descent to update the weights.
+  12. [S4__gemini__c12] Repeating the training cycle across many training examples gradually improves the neural network's accuracy.
+
+run_id: S4__groq | Category: scientific_concept | Topic: Backpropagation | Claims: 15
+----------------------------------------------------------------------------
+   1. [S4__groq__c1] Backpropagation begins with a forward pass.
+   2. [S4__groq__c2] During the forward pass of Backpropagation, input data propagates through the network layers.
+   3. [S4__groq__c3] The forward pass of Backpropagation produces a prediction.
+   4. [S4__groq__c4] The prediction produced by the forward pass of Backpropagation is compared to the true label.
+   5. [S4__groq__c5] The comparison between the prediction and the true label in Backpropagation calculates a loss value.
+   6. [S4__groq__c6] Backpropagation computes the gradient of the loss with respect to each weight.
+   7. [S4__groq__c7] Backpropagation applies the chain rule of calculus to compute the gradient of the loss with respect to each weight.
+   8. [S4__groq__c8] Backpropagation propagates error signals backward from the output layer to the input layer.
+   9. [S4__groq__c9] The gradients computed by Backpropagation indicate the direction by which each weight should be adjusted to minimize the loss.
+  10. [S4__groq__c10] The gradients computed by Backpropagation indicate the magnitude by which each weight should be adjusted to minimize the loss.
+  11. [S4__groq__c11] An optimization algorithm updates the weights in Backpropagation.
+  12. [S4__groq__c12] Stochastic gradient descent is an example of an optimization algorithm used in Backpropagation.
+  13. [S4__groq__c13] The optimization algorithm in Backpropagation updates weights by subtracting a fraction of the computed gradients from their current values.
+  14. [S4__groq__c14] The iterative process of Backpropagation refines the network's parameters over multiple epochs.
+  15. [S4__groq__c15] The iterative process of Backpropagation gradually reduces the prediction error.
+
+run_id: S5__gemini | Category: scientific_concept | Topic: Greenhouse effect | Claims: 10
+----------------------------------------------------------------------------
+   1. [S5__gemini__c1] Incoming solar radiation from the sun passes through Earth's atmosphere.
+   2. [S5__gemini__c2] Incoming solar radiation from the sun warms Earth's surface.
+   3. [S5__gemini__c3] The warmed surface of Earth radiates energy back upward as infrared thermal radiation.
+   4. [S5__gemini__c4] Greenhouse gases are present in Earth's atmosphere.
+   5. [S5__gemini__c5] Greenhouse gases include carbon dioxide and water vapor.
+   6. [S5__gemini__c6] Greenhouse gases absorb a significant portion of outgoing infrared radiation.
+   7. [S5__gemini__c7] Greenhouse gases re-emit the absorbed energy in all directions.
+   8. [S5__gemini__c8] Greenhouse gases re-emit energy back toward Earth.
+   9. [S5__gemini__c9] The trapping and downward redirection of heat results in the natural warming of Earth's surface.
+  10. [S5__gemini__c10] The natural warming of Earth's surface makes Earth habitable.
+
+run_id: S5__groq | Category: scientific_concept | Topic: Greenhouse effect | Claims: 13
+----------------------------------------------------------------------------
+   1. [S5__groq__c1] Incoming solar radiation passes through the atmosphere.
+   2. [S5__groq__c2] Incoming solar radiation is absorbed by Earth's surface.
+   3. [S5__groq__c3] The absorption of incoming solar radiation by Earth's surface causes the surface to warm.
+   4. [S5__groq__c4] The warmed Earth's surface emits energy back into the atmosphere as infrared thermal radiation.
+   5. [S5__groq__c5] Carbon dioxide is a greenhouse gas.
+   6. [S5__groq__c6] Water vapor is a greenhouse gas.
+   7. [S5__groq__c7] Greenhouse gases absorb outgoing infrared radiation from the Earth's surface.
+   8. [S5__groq__c8] Greenhouse gases re-emit absorbed infrared radiation in all directions.
+   9. [S5__groq__c9] Greenhouse gases re-emit absorbed infrared radiation back toward the Earth's surface.
+  10. [S5__groq__c10] The re-emission of infrared radiation by greenhouse gases traps heat within the lower atmosphere.
+  11. [S5__groq__c11] The trapping of heat by greenhouse gases prevents heat from escaping directly into space.
+  12. [S5__groq__c12] The Earth's surface is maintained at a significantly higher temperature due to greenhouse gases.
+  13. [S5__groq__c13] The lower atmosphere is maintained at a significantly higher temperature due to greenhouse gases.

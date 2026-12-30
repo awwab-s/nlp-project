@@ -1,0 +1,40 @@
+{
+  "total_reviewed": 40,
+  "agreements": 20,
+  "disagreements": 20,
+  "agreement_rate": 0.5,
+  "llm_verdict_counts": {
+    "SUPPORTED": 20,
+    "UNSUPPORTED": 20
+  },
+  "human_verdict_counts": {
+    "SUPPORTED": 40
+  },
+  "issue_counts": {
+    "none": 20,
+    "retrieval_miss": 10,
+    "over_correction": 10
+  },
+  "by_provider": {
+    "gemini": {
+      "total": 18,
+      "agreements": 10,
+      "agreement_rate": 0.5556,
+      "issue_counts": {
+        "none": 10,
+        "retrieval_miss": 6,
+        "over_correction": 2
+      }
+    },
+    "groq": {
+      "total": 22,
+      "agreements": 10,
+      "agreement_rate": 0.4545,
+      "issue_counts": {
+        "retrieval_miss": 4,
+        "none": 10,
+        "over_correction": 8
+      }
+    }
+  }
+}

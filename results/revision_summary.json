@@ -1,0 +1,32 @@
+{
+  "total_runs": 30,
+  "runs_revised": 30,
+  "revision_rate": 1.0,
+  "mean_baseline_fact_score": 0.3627,
+  "edit_preservation": {
+    "mean_word_sequence_similarity": 0.3309,
+    "mean_word_edit_distance_approx": 0.6691,
+    "mean_token_jaccard_preservation": 0.324,
+    "mean_length_ratio": 0.6631
+  },
+  "by_model": {
+    "gemini": {
+      "runs": 15,
+      "mean_word_sequence_similarity": 0.2541,
+      "mean_word_edit_distance_approx": 0.7459
+    },
+    "groq": {
+      "runs": 15,
+      "mean_word_sequence_similarity": 0.4077,
+      "mean_word_edit_distance_approx": 0.5923
+    }
+  },
+  "revision_overhead": {
+    "calls": 30,
+    "input_tokens": 56309,
+    "output_tokens": 2804,
+    "total_tokens": 59113,
+    "latency_ms": 26262.7,
+    "revision_tokens_vs_baseline_multiplier": 9.65
+  }
+}

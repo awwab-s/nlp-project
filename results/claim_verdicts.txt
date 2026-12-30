@@ -1,0 +1,1734 @@
+CLAIM VERIFICATION VERDICTS & RATIONALES (30 RUNS)
+============================================================================
+
+run_id: B1__gemini | Topic: Isaac Newton | S=9, U=5 (Total=14)
+============================================================================
+[UNSUPPORTED] (B1__gemini__c1) Sir Isaac Newton lived from 1642 to 1727.
+  Top Source: Religious views of Isaac Newton
+  Rationale : The provided evidence does not mention the birth and death years of Sir Isaac Newton.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__gemini__c2) Sir Isaac Newton was an English physicist.
+  Top Source: Early life of Isaac Newton
+  Rationale : Evidence [3] explicitly refers to Isaac Newton as an 'English physicist'.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__gemini__c3) Sir Isaac Newton was an English mathematician.
+  Top Source: Early life of Isaac Newton
+  Rationale : Evidence [1] and [3] both explicitly state that Isaac Newton was an English mathematician.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__gemini__c4) Sir Isaac Newton was an English astronomer.
+  Top Source: Early life of Isaac Newton
+  Rationale : Evidence [3] explicitly states that Sir Isaac Newton was an English astronomer.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__gemini__c5) Sir Isaac Newton is widely recognized as one of the most influential scientists in history.
+  Top Source: Isaac Newton
+  Rationale : Evidence [1] states that Newton's work is considered the most influential in bringing forth modern science, supporting the claim that he is one of the most influential scientists in history.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__gemini__c6) Sir Isaac Newton wrote the seminal work Philosophiae Naturalis Principia Mathematica.
+  Top Source: Isaac Newton
+  Rationale : The evidence explicitly states that Sir Isaac Newton wrote the book Philosophiæ Naturalis Principia Mathematica, which achieved the first great unification in physics.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__gemini__c7) Sir Isaac Newton formulated the three laws of motion in Philosophiae Naturalis Principia Mathematica.
+  Top Source: Isaac Newton
+  Rationale : Evidence [2] states that the book Philosophiæ Naturalis Principia Mathematica by Sir Isaac Newton expounds Newton's laws of motion.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__gemini__c8) Sir Isaac Newton formulated the law of universal gravitation in Philosophiae Naturalis Principia Mathematica.
+  Top Source: Newton's law of universal gravitation
+  Rationale : Evidence [2] explicitly states that Philosophiæ Naturalis Principia Mathematica is a book by Sir Isaac Newton that expounds his law of universal gravitation.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__gemini__c9) The law of universal gravitation united terrestrial and celestial mechanics.
+  Top Source: Newton's laws of motion
+  Rationale : The provided evidence mentions Newton achieving a unification in physics and establishing classical mechanics, but it does not explicitly mention the law of universal gravitation or its role in uniting terrestrial and celestial mechanics.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__gemini__c10) Sir Isaac Newton made pioneering contributions to optics.
+  Top Source: Isaac Newton Medal
+  Rationale : Evidence [3] explicitly states that Newton made seminal contributions to optics.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__gemini__c11) Sir Isaac Newton demonstrated that white light is composed of a spectrum of colors.
+  Top Source: Isaac Newton
+  Rationale : The provided evidence mentions that Newton made seminal contributions to optics, but it does not explicitly state that he demonstrated white light is composed of a spectrum of colors.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__gemini__c12) Sir Isaac Newton used a prism to demonstrate that white light is composed of a spectrum of colors.
+  Top Source: Isaac Newton
+  Rationale : The provided evidence mentions that Newton made seminal contributions to optics, but it does not contain information about his use of a prism to demonstrate the composition of white light.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__gemini__c13) Sir Isaac Newton independently developed infinitesimal calculus.
+  Top Source: Leibniz–Newton calculus controversy
+  Rationale : Evidence [1] and [3] both state that Newton and Leibniz independently developed calculus/infinitesimal calculus.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__gemini__c14) Infinitesimal calculus provides a fundamental mathematical tool for modern physics.
+  Top Source: Calculus
+  Rationale : While the evidence discusses infinitesimal calculus and physics separately, it does not explicitly state that it provides a fundamental mathematical tool for modern physics.
+----------------------------------------------------------------------------
+
+run_id: B1__groq | Topic: Isaac Newton | S=10, U=6 (Total=16)
+============================================================================
+[SUPPORTED  ] (B1__groq__c1) Sir Isaac Newton was born in 1643.
+  Top Source: Religious views of Isaac Newton
+  Rationale : Evidence [2] explicitly states that the article portrays the years after Newton's birth in 1643.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__groq__c2) Sir Isaac Newton died in 1727.
+  Top Source: Religious views of Isaac Newton
+  Rationale : The provided evidence discusses Newton's religious views, social life, and scientific contributions, but does not mention his date of death.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__groq__c3) Sir Isaac Newton was English.
+  Top Source: Religious views of Isaac Newton
+  Rationale : Evidence [2] explicitly describes Sir Isaac Newton as an "English mathematician and scientist," and Evidence [3] refers to him as an "English physicist and mathematician."
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__groq__c4) Sir Isaac Newton was a mathematician.
+  Top Source: Early life of Isaac Newton
+  Rationale : Evidence [3] explicitly states that Sir Isaac Newton was a mathematician.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__groq__c5) Sir Isaac Newton was a physicist.
+  Top Source: Early life of Isaac Newton
+  Rationale : Evidence [3] explicitly describes Isaac Newton as an "English physicist and mathematician".
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__groq__c6) Sir Isaac Newton was an astronomer.
+  Top Source: Early life of Isaac Newton
+  Rationale : Evidence [3] explicitly lists astronomer among the roles of Sir Isaac Newton.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__groq__c7) Sir Isaac Newton is widely regarded as one of the most influential scientists in history.
+  Top Source: Isaac Newton
+  Rationale : Evidence [1] explicitly states that Newton's work is considered the most influential in bringing forth modern science and that he was a key figure in the Scientific Revolution, supporting the claim that he is widely regarded as one of the most influential scientists in history.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__groq__c8) Sir Isaac Newton formulated the laws of motion.
+  Top Source: Early life of Isaac Newton
+  Rationale : The provided evidence mentions that Newton established classical mechanics and formulated the law of universal gravitation, but it does not explicitly state that he formulated the laws of motion.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__groq__c9) Sir Isaac Newton formulated the law of universal gravitation.
+  Top Source: Early life of Isaac Newton
+  Rationale : The evidence explicitly identifies the law as 'Newton's law of universal gravitation' and attributes the 'first great unification' in physics to Isaac Newton's work in the Principia.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__groq__c10) The laws of motion and universal gravitation laid the foundation for classical mechanics.
+  Top Source: Classical mechanics
+  Rationale : The provided evidence defines classical mechanics and scientific laws but does not mention Newton's laws of motion, universal gravitation, or their specific role in founding classical mechanics.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__groq__c11) The laws of motion and universal gravitation explained the motion of celestial bodies.
+  Top Source: Newton's laws of motion
+  Rationale : Evidence [2] states that Newton's law of universal gravitation unified gravity with astronomical behaviors, and Evidence [3] confirms that celestial mechanics applied Newton's laws of motion to astronomical objects to describe their motion.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__groq__c12) Sir Isaac Newton demonstrated that white light is composed of a spectrum of colors.
+  Top Source: Isaac Newton
+  Rationale : The provided evidence states that Newton made seminal contributions to optics but does not explicitly mention his demonstration that white light is composed of a spectrum of colors.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__groq__c13) Sir Isaac Newton developed the first practical reflecting telescope.
+  Top Source: Early life of Isaac Newton
+  Rationale : The provided evidence does not mention Newton developing a reflecting telescope, only his general contributions to optics and his role as an inventor.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__groq__c14) Sir Isaac Newton independently developed calculus.
+  Top Source: Leibniz–Newton calculus controversy
+  Rationale : Evidence [1] explicitly states that the modern consensus is that Newton and Leibniz independently developed their ideas on calculus.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B1__groq__c15) Calculus is a mathematical framework essential for describing change and motion.
+  Top Source: Calculus
+  Rationale : The evidence explicitly defines calculus as the branch of mathematics that studies continuous change and instantaneous rates of change, which directly supports the claim that it is a framework for describing change and motion.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B1__groq__c16) Sir Isaac Newton applied calculus extensively in his scientific work.
+  Top Source: Isaac Newton
+  Rationale : The evidence states that Newton formulated infinitesimal calculus and established classical mechanics, but it does not explicitly state that he applied calculus extensively in his scientific work; in fact, evidence [3] suggests that Laplace later translated Newton's geometric study of mechanics to one based on calculus.
+----------------------------------------------------------------------------
+
+run_id: B2__gemini | Topic: Nikola Tesla | S=5, U=10 (Total=15)
+============================================================================
+[SUPPORTED  ] (B2__gemini__c1) Nikola Tesla was a Serbian-American inventor.
+  Top Source: Belgrade Nikola Tesla Airport
+  Rationale : Evidence [2] explicitly states that Nikola Tesla was a Serbian-American inventor.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B2__gemini__c2) Nikola Tesla was an electrical engineer.
+  Top Source: Nikola Tesla
+  Rationale : The evidence explicitly states that Nikola Tesla was a Serbian-American engineer and inventor known for his contributions to electricity systems.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B2__gemini__c3) Nikola Tesla was a futurist.
+  Top Source: Nikola Tesla
+  Rationale : Evidence [1] explicitly states that Nikola Tesla was a futurist.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B2__gemini__c4) Nikola Tesla was born in the Austrian Empire in 1856.
+  Top Source: Nikola Tesla
+  Rationale : Evidence [2] explicitly states that Nikola Tesla was born in 1856 in Smiljan, which was then part of the Austrian Empire.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c5) Nikola Tesla immigrated to the United States in 1884.
+  Top Source: Belgrade
+  Rationale : The provided evidence does not contain any information about Nikola Tesla or his immigration to the United States.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c6) Nikola Tesla is best known for his revolutionary development of the modern alternating current electrical supply system.
+  Top Source: George Westinghouse
+  Rationale : The provided evidence does not mention Nikola Tesla or his contributions to the alternating current electrical supply system.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c7) The modern alternating current electrical supply system triumphed over Thomas Edison's direct current in the War of the Currents.
+  Top Source: Electrical engineering
+  Rationale : The provided evidence texts do not mention the War of the Currents, Thomas Edison, or alternating and direct current systems triumphing over one another.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B2__gemini__c8) Nikola Tesla invented the Tesla coil.
+  Top Source: Tesla coil
+  Rationale : The evidence explicitly states that the Tesla coil is an electrical resonant transformer device designed by inventor Nikola Tesla in 1891.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c9) Nikola Tesla developed early X-ray imaging technology.
+  Top Source: Nikola Tesla Technical Museum
+  Rationale : The provided evidence does not mention Nikola Tesla developing X-ray imaging technology.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c10) Nikola Tesla performed foundational work on radio communication.
+  Top Source: Nikola Tesla
+  Rationale : The provided Wikipedia evidence does not mention Nikola Tesla's work on radio communication.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c11) Nikola Tesla performed foundational work on induction motors.
+  Top Source: Nikola Tesla
+  Rationale : The provided evidence mentions Nikola Tesla's contributions to the AC electricity supply system, but does not contain any information about induction motors.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c12) Nikola Tesla's visionary ideas and patents laid the groundwork for modern electrical engineering.
+  Top Source: H. G. Wells
+  Rationale : The provided evidence texts do not mention Nikola Tesla or his patents.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c13) Nikola Tesla's visionary ideas and patents laid the groundwork for wireless technology.
+  Top Source: Charles K. Kao
+  Rationale : The provided evidence makes no mention of Nikola Tesla or his patents.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c14) Nikola Tesla spent his later years in New York City.
+  Top Source: Nikola Tesla
+  Rationale : The provided evidence does not mention where Nikola Tesla spent his later years.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__gemini__c15) Nikola Tesla died in relative obscurity in 1943.
+  Top Source: Nikola Tesla
+  Rationale : The provided evidence does not contain any information regarding the year or circumstances of Nikola Tesla's death.
+----------------------------------------------------------------------------
+
+run_id: B2__groq | Topic: Nikola Tesla | S=2, U=10 (Total=12)
+============================================================================
+[SUPPORTED  ] (B2__groq__c1) Nikola Tesla was a Serbian-American inventor.
+  Top Source: Belgrade Nikola Tesla Airport
+  Rationale : Evidence [2] explicitly states that Nikola Tesla was a Serbian-American inventor.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c2) Nikola Tesla was an electrical engineer.
+  Top Source: Nikola Tesla
+  Rationale : The evidence identifies Nikola Tesla as an "engineer" and notes his contributions to the AC electricity supply system, but it does not explicitly state that he was an "electrical engineer"; while strongly implied, the specific professional title is not directly supported by the text provided.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c3) Nikola Tesla emigrated to the United States in 1884.
+  Top Source: Nikola Tesla
+  Rationale : The provided evidence does not mention the specific year Nikola Tesla emigrated to the United States.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c4) Nikola Tesla is best known for his pivotal role in the development of the polyphase alternating current (AC) electric power system.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c5) The polyphase alternating current (AC) electric power system became the standard for electrical distribution worldwide.
+  Top Source: Nikola Tesla
+  Rationale : The provided evidence discusses Nikola Tesla's contributions to AC systems and defines power transmission, but it does not state that polyphase AC became the worldwide standard for electrical distribution.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c6) Nikola Tesla held numerous patents for innovations.
+  Top Source: Nikola Tesla
+  Rationale : The provided evidence describes Nikola Tesla as an inventor and mentions specific inventions like the Tesla coil, but it does not explicitly state that he held numerous patents.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c7) Nikola Tesla held a patent for the AC induction motor.
+  Top Source: Tesla coil
+  Rationale : The evidence states that Nikola Tesla contributed to the design of the AC electricity supply system, but it does not explicitly mention that he held a patent for the AC induction motor.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c8) Nikola Tesla held a patent for the Tesla coil.
+  Top Source: Nikola Tesla
+  Rationale : The evidence states that Tesla designed the Tesla coil and held many patents, but it does not explicitly state that he held a specific patent for the Tesla coil itself.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c9) Nikola Tesla held a patent for early radio technology.
+  Top Source: Nikola Tesla
+  Rationale : The provided evidence discusses Tesla's contributions to AC electricity and the Tesla coil, but does not mention radio technology or any patents related to it.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c10) Nikola Tesla's work laid the foundation for modern electrical engineering.
+  Top Source: Timeline of electrical and electronics engineering
+  Rationale : The provided evidence discusses a general timeline, Claude Shannon's contributions to information theory, and the Serb ethnic group, but contains no information regarding Nikola Tesla or his specific contributions to electrical engineering.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B2__groq__c11) Nikola Tesla's work significantly advanced the field of electromagnetism.
+  Top Source: Nikola Tesla
+  Rationale : The evidence confirms Tesla's contributions to the AC electricity supply system and the invention of the Tesla coil, which are fundamental advancements in the field of electromagnetism.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B2__groq__c12) Nikola Tesla's work significantly advanced the field of wireless communication.
+  Top Source: Nikola Tesla
+  Rationale : The provided evidence discusses Tesla's contributions to AC electricity, the Tesla coil, and the general concept of wireless power transfer, but it does not explicitly state that his work advanced the specific field of wireless communication.
+----------------------------------------------------------------------------
+
+run_id: B3__gemini | Topic: Marie Curie | S=9, U=6 (Total=15)
+============================================================================
+[SUPPORTED  ] (B3__gemini__c1) Marie Curie was a pioneering physicist.
+  Top Source: Marie Curie
+  Rationale : Evidence [1] explicitly states that Marie Curie was a physicist and details her pioneering work, including winning the Nobel Prize in Physics.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__gemini__c2) Marie Curie was a pioneering chemist.
+  Top Source: Marie Curie
+  Rationale : The evidence explicitly states that Marie Curie was a physicist and chemist who won the Nobel Prize in Chemistry.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__gemini__c3) Marie Curie conducted groundbreaking research on radioactivity.
+  Top Source: The Disappearing Spoon
+  Rationale : The provided Wikipedia evidence text does not contain any information about Marie Curie or her research on radioactivity.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__gemini__c4) Marie Curie coined the term radioactivity.
+  Top Source: Marie Curie
+  Rationale : The provided text does not mention that Marie Curie coined the term radioactivity.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__gemini__c5) Marie Curie worked alongside her husband, Pierre Curie.
+  Top Source: Marie Curie
+  Rationale : The evidence states that Marie Curie shared the 1903 Nobel Prize in Physics with her husband, Pierre Curie, for their joint researches.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__gemini__c6) Marie Curie discovered the element polonium.
+  Top Source: Marie Curie
+  Rationale : Evidence [1] states that Marie Curie won the 1911 Nobel Prize in Chemistry for the discovery of the elements radium and polonium.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__gemini__c7) Marie Curie discovered the element radium.
+  Top Source: Marie Curie
+  Rationale : Evidence [1] explicitly states that Marie Curie won the 1911 Nobel Prize in Chemistry for the discovery of the elements radium and polonium.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__gemini__c8) Marie Curie developed methods for isolating radioactive isotopes.
+  Top Source: Radioactive decay
+  Rationale : The provided evidence mentions Marie and Pierre Curie are known for their research on radioactivity, but does not state that Marie Curie developed methods for isolating radioactive isotopes.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__gemini__c9) Marie Curie institutionalized her research as the director of the Curie Laboratory at the Radium Institute in Paris.
+  Top Source: History of radiation protection
+  Rationale : The provided evidence does not mention Marie Curie, the Curie Laboratory, or the Radium Institute.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__gemini__c10) Marie Curie founded institutes similar to the Radium Institute in Warsaw.
+  Top Source: Marie Curie
+  Rationale : The provided evidence mentions Marie Curie and Warsaw, but does not contain any information about her founding institutes similar to the Radium Institute.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__gemini__c11) Marie Curie made history as the first woman to win a Nobel Prize.
+  Top Source: Marie Curie
+  Rationale : The evidence shows she won the Nobel Prize in Physics in 1903, making her the first woman to receive a Nobel Prize.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__gemini__c12) Marie Curie shared the 1903 Nobel Prize in Physics with Pierre Curie and Henri Becquerel.
+  Top Source: Marie Curie
+  Rationale : The evidence explicitly states that Marie Curie shared the 1903 Nobel Prize in Physics with Pierre Curie and Henri Becquerel.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__gemini__c13) Marie Curie won the 1911 Nobel Prize in Chemistry.
+  Top Source: Marie Curie
+  Rationale : Evidence [1] explicitly states that Marie Curie won the 1911 Nobel Prize in Chemistry.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__gemini__c14) Marie Curie became the first person to win Nobel Prizes in two different scientific fields.
+  Top Source: Marie Curie
+  Rationale : Evidence [1] shows that Marie Curie won the Nobel Prize in Physics in 1903 and the Nobel Prize in Chemistry in 1911, making her the first person to win Nobel Prizes in two different scientific fields.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__gemini__c15) Marie Curie became the only woman to win Nobel Prizes in two different scientific fields.
+  Top Source: Marie Curie
+  Rationale : While the evidence shows Marie Curie won two Nobel Prizes in different fields, it does not state that she is the *only* woman to have achieved this.
+----------------------------------------------------------------------------
+
+run_id: B3__groq | Topic: Marie Curie | S=12, U=5 (Total=17)
+============================================================================
+[SUPPORTED  ] (B3__groq__c1) Marie Curie was a pioneering physicist.
+  Top Source: Marie Curie
+  Rationale : The evidence explicitly identifies Marie Curie as a physicist and notes her 1903 Nobel Prize in Physics for research on radioactivity, supporting the claim that she was a pioneering physicist.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c2) Marie Curie was a pioneering chemist.
+  Top Source: Marie Curie
+  Rationale : The evidence explicitly identifies Marie Curie as a chemist and notes her 1911 Nobel Prize in Chemistry for the discovery of radium and polonium, which supports the claim that she was a pioneering chemist.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__groq__c3) Marie Curie conducted groundbreaking research on radioactivity.
+  Top Source: The Disappearing Spoon
+  Rationale : The provided evidence discusses a book about the periodic table, the definition of science, and France's nuclear program, but contains no information about Marie Curie or her research.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__groq__c4) Marie Curie coined the term radioactivity.
+  Top Source: Marie Curie
+  Rationale : The provided evidence mentions that Henri Becquerel discovered radioactivity phenomena and that Marie Curie researched them, but it does not state that she coined the term.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c5) Marie Curie collaborated closely with Pierre Curie.
+  Top Source: Marie Curie
+  Rationale : The evidence explicitly states that Marie Curie shared the 1903 Nobel Prize with her husband, Pierre Curie, for their 'joint researches,' which confirms a close collaboration.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c6) Pierre Curie was Marie Curie's husband.
+  Top Source: Ève Curie
+  Rationale : Evidence [2] explicitly states that Marie Curie shared the 1903 Nobel Prize with her husband, Pierre Curie.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__groq__c7) Marie Curie and Pierre Curie worked at the University of Paris.
+  Top Source: Ève Curie
+  Rationale : The provided evidence mentions Marie and Pierre Curie's Nobel Prizes and family relations but does not state that they worked at the University of Paris.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c8) Marie Curie and Pierre Curie discovered the element polonium.
+  Top Source: Marie Curie
+  Rationale : Evidence [1] explicitly states that Marie Curie won the 1911 Nobel Prize in Chemistry for the discovery of the elements radium and polonium, and Evidence [2] confirms Pierre Curie was her husband and a fellow Nobel laureate, supporting the claim that they discovered it together.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c9) Marie Curie and Pierre Curie discovered the element radium.
+  Top Source: Frédéric Joliot-Curie
+  Rationale : Evidence [2] explicitly states that Marie Curie won the 1911 Nobel Prize in Chemistry for the discovery of the elements radium and polonium, and Evidence [1] confirms Pierre Curie was her husband and collaborator.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c10) Marie Curie shared the Nobel Prize in Physics in 1903.
+  Top Source: Marie Curie
+  Rationale : Evidence [1] explicitly states that Marie Curie shared the 1903 Nobel Prize in Physics with her husband, Pierre Curie.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c11) Pierre Curie shared the Nobel Prize in Physics in 1903.
+  Top Source: Marie Curie
+  Rationale : Evidence [2] explicitly states that Pierre Curie shared the 1903 Nobel Prize in Physics with his wife.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c12) Henri Becquerel shared the Nobel Prize in Physics in 1903.
+  Top Source: Marie Curie
+  Rationale : Evidence [2] explicitly states that Henri Becquerel shared the 1903 Nobel Prize in Physics.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c13) The 1903 Nobel Prize in Physics was awarded for joint work on radiation phenomena.
+  Top Source: Marie Curie
+  Rationale : The evidence explicitly states that Marie and Pierre Curie shared the 1903 Nobel Prize in Physics for their joint researches on radioactivity phenomena.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__groq__c14) Marie Curie was the first woman to win a Nobel Prize.
+  Top Source: Marie Curie
+  Rationale : The provided evidence confirms Marie Curie won Nobel Prizes in 1903 and 1911, but it does not state that she was the first woman to do so.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c15) Marie Curie won a Nobel Prize in 1911.
+  Top Source: Marie Curie
+  Rationale : Evidence [1] explicitly states that Marie Curie won the 1911 Nobel Prize in Chemistry.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B3__groq__c16) Marie Curie received the 1911 Nobel Prize in Chemistry.
+  Top Source: Curie family
+  Rationale : Evidence [2] explicitly states that Marie Curie won the 1911 Nobel Prize in Chemistry.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B3__groq__c17) Marie Curie's 1911 Nobel Prize in Chemistry was for her isolation of pure radium.
+  Top Source: Marie Curie
+  Rationale : The evidence states the prize was for the discovery of radium and polonium and the study of radium, not specifically for the isolation of pure radium.
+----------------------------------------------------------------------------
+
+run_id: B4__gemini | Topic: Al-Khwarizmi | S=1, U=4 (Total=5)
+============================================================================
+[SUPPORTED  ] (B4__gemini__c1) Muhammad ibn Musa al-Khwarizmi was a prominent 9th-century Persian mathematician, astronomer, and geographer who worked at the House of Wisdom in Baghdad.
+  Top Source: Al-Khwarizmi
+  Rationale : The evidence explicitly confirms that Muhammad ibn Musa al-Khwarizmi was a prominent mathematician, astronomer, and geographer who worked at the House of Wisdom in Baghdad during the 9th century (around 820).
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B4__gemini__c2) Around 820 CE, he authored foundational texts that introduced Hindu-Arabic numerals and systematic methods for solving linear and quadratic equations.
+  Top Source: Al-Khwarizmi
+  Rationale : While the evidence mentions al-Khwarizmi working around 820, it does not state that he authored texts introducing Hindu-Arabic numerals and systematic methods for solving linear and quadratic equations.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B4__gemini__c3) His seminal book, *Kitab al-Jabr wa-l-Muqabala*, gave rise to the discipline of algebra, a word directly derived from the text's title.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B4__gemini__c4) Furthermore, his name was Latinized as "Algoritmi," ultimately giving the English language the words "algorithm" and "algorism" to describe step-by-step mathematical procedures.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B4__gemini__c5) Through these contributions, al-Khwarizmi profoundly shaped the trajectory of medieval Islamic science, European mathematics, and modern computer science.
+  Top Source: Glossary of astronomy
+  Rationale : The provided evidence consists of a glossary of astronomy and a timeline of Solar System astronomy, which contain no information about al-Khwarizmi or his contributions.
+----------------------------------------------------------------------------
+
+run_id: B4__groq | Topic: Al-Khwarizmi | S=0, U=4 (Total=4)
+============================================================================
+[UNSUPPORTED] (B4__groq__c1) Muhammad ibn Musa al-Khwarizmi was a Persian polymath who flourished in the 9th century under the Abbasid Caliphate, serving as a key scholar at the House of Wisdom in Baghdad.
+  Top Source: List of English translations from medieval sources: A
+  Rationale : The provided evidence is a general description of a list of English translations and does not contain any specific information about Muhammad ibn Musa al-Khwarizmi, his nationality, era, or role at the House of Wisdom.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B4__groq__c2) He is widely regarded as the "father of algebra," having authored the foundational text *Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala*, which systematized the solution of linear and quadratic equations.
+  Top Source: Al-Khwarizmi
+  Rationale : The provided evidence does not mention the specific title 'father of algebra,' the book *Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala*, or the systematization of linear and quadratic equations.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B4__groq__c3) His work on the Hindu-Arabic numeral system, including the concept of zero, revolutionized mathematical notation and calculation methods across the Islamic world and eventually Europe.
+  Top Source: History of physics
+  Rationale : The provided evidence discusses general definitions of physics and mathematics and the history of Chinese mathematics, but contains no information regarding the Hindu-Arabic numeral system, the concept of zero, or their impact on the Islamic world and Europe.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B4__groq__c4) The Latinization of his name, "Algoritmi," directly gave rise to the term "algorithm," cementing his legacy as a foundational figure in the history of computer science and modern mathematics.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+
+run_id: B5__gemini | Topic: Fritz Haber | S=5, U=9 (Total=14)
+============================================================================
+[SUPPORTED  ] (B5__gemini__c1) Fritz Haber was a German chemist.
+  Top Source: Fritz Haber
+  Rationale : Evidence [1] explicitly states that Fritz Haber was a German chemist.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__gemini__c2) Fritz Haber revolutionized agriculture.
+  Top Source: Haber–Bosch process
+  Rationale : While the evidence mentions the Haber-Bosch process for making fertilizer, it does not explicitly state that Fritz Haber revolutionized agriculture.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B5__gemini__c3) Fritz Haber developed the Haber-Bosch process.
+  Top Source: Haber–Bosch process
+  Rationale : Evidence [2] states that Fritz Haber received the Nobel Prize for his invention of the Haber-Bosch process.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B5__gemini__c4) The Haber-Bosch process synthesizes ammonia directly from atmospheric nitrogen and hydrogen.
+  Top Source: Haber–Bosch process
+  Rationale : The evidence explicitly states that the Haber-Bosch process combines nitrogen from the air with hydrogen to form ammonia.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__gemini__c5) The Haber-Bosch process breakthrough enabled the mass production of synthetic fertilizers.
+  Top Source: Ammonia
+  Rationale : The provided evidence does not mention the Haber-Bosch process or its role in enabling the mass production of synthetic fertilizers.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__gemini__c6) Synthetic fertilizers drastically increased global food production.
+  Top Source: Fertilizer
+  Rationale : The provided text does not contain information about synthetic fertilizers increasing global food production.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__gemini__c7) Synthetic fertilizers sustained billions of lives.
+  Top Source: Green Revolution
+  Rationale : The provided evidence mentions the use of chemical fertilizers during the Green Revolution, but it does not state that synthetic fertilizers sustained billions of lives.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__gemini__c8) During World War I, Fritz Haber directed Germany's chemical warfare program.
+  Top Source: Chemical weapons in World War I
+  Rationale : The provided Wikipedia evidence mentions Fritz Haber's work on the Haber-Bosch process and the Born-Haber cycle, but it does not contain any information about him directing Germany's chemical warfare program during World War I.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__gemini__c9) Fritz Haber pioneered the military use of chlorine and other poison gases on the battlefield.
+  Top Source: Fritz Haber
+  Rationale : The provided evidence does not mention Fritz Haber's involvement in the military use of chlorine or poison gases.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B5__gemini__c10) Fritz Haber was awarded the 1918 Nobel Prize in Chemistry.
+  Top Source: Haber–Bosch process
+  Rationale : Evidence [2] explicitly states that Fritz Haber received the Nobel Prize in Chemistry in 1918.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B5__gemini__c11) Fritz Haber received the Nobel Prize for his work on ammonia synthesis.
+  Top Source: Fritz Haber
+  Rationale : Evidence [1] states that Fritz Haber received the Nobel Prize in Chemistry for his invention of the Haber-Bosch process to synthesize ammonia.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__gemini__c12) In his later career, Fritz Haber directed the Kaiser Wilhelm Institute for Physical Chemistry.
+  Top Source: Fritz Haber
+  Rationale : The provided evidence mentions the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry in relation to Marie Wreschner, but it contains no information regarding Fritz Haber directing it in his later career.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__gemini__c13) The rise of the Nazi regime forced Fritz Haber to flee Germany.
+  Top Source: History of Germany
+  Rationale : The provided evidence texts do not contain any information about Fritz Haber or his departure from Germany.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__gemini__c14) Fritz Haber fled Germany due to his Jewish heritage.
+  Top Source: List of Jewish Nobel laureates
+  Rationale : The provided Wikipedia evidence contains no information about Fritz Haber or his reasons for fleeing Germany.
+----------------------------------------------------------------------------
+
+run_id: B5__groq | Topic: Fritz Haber | S=4, U=10 (Total=14)
+============================================================================
+[SUPPORTED  ] (B5__groq__c1) Fritz Haber was a German chemist.
+  Top Source: Haber–Bosch process
+  Rationale : Evidence [2] explicitly states that Fritz Jakob Haber was a German chemist.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B5__groq__c2) Fritz Haber developed the industrial process for synthesizing ammonia from nitrogen and hydrogen.
+  Top Source: Haber–Bosch process
+  Rationale : Evidence [2] explicitly states that Fritz Haber received the Nobel Prize for his invention of the Haber–Bosch process, which is a method used in industry to synthesize ammonia from nitrogen and hydrogen.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B5__groq__c3) The industrial process for synthesizing ammonia from nitrogen and hydrogen developed by Fritz Haber is known as the Haber-Bosch process.
+  Top Source: Haber–Bosch process
+  Rationale : Evidence [2] explicitly states that Fritz Haber received the Nobel Prize for his invention of the Haber-Bosch process, which is a method used in industry to synthesize ammonia from nitrogen and hydrogen.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c4) The Haber-Bosch process revolutionized fertilizer production.
+  Top Source: Haber–Bosch process
+  Rationale : The evidence states that the Haber-Bosch process is the main industrial method for making ammonia used in fertilizer, but it does not explicitly state that the process 'revolutionized' fertilizer production.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c5) The Haber-Bosch process revolutionized global food security.
+  Top Source: Green Revolution
+  Rationale : The provided evidence discusses the Green Revolution, agribusiness, and general 20th-century science, but does not mention the Haber-Bosch process or its specific impact on food security.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c6) Fritz Haber served as the head of the German chemical weapons program during World War I.
+  Top Source: Chemical weapons in World War I
+  Rationale : The provided evidence discusses Fritz Haber's scientific achievements and the general use of chemical weapons in WWI, but it does not state that he served as the head of the German chemical weapons program.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c7) Fritz Haber directed the development of chlorine gas attacks during World War I.
+  Top Source: Fritz Haber
+  Rationale : The evidence states that Fritz Haber developed chemical weapons for the German Army, but it does not specify that these were chlorine gas attacks or that he directed their use.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c8) Fritz Haber directed the deployment of chlorine gas attacks during World War I.
+  Top Source: Fritz Haber
+  Rationale : The provided evidence does not mention Fritz Haber's involvement in chemical warfare or the deployment of chlorine gas, focusing instead on his scientific contributions and general facts about chlorine and WWI chemical weapons.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c9) The chlorine gas attacks directed by Fritz Haber caused significant casualties.
+  Top Source: Fritz Haber
+  Rationale : The provided evidence does not mention Fritz Haber's involvement in directing chlorine gas attacks, nor does it link him to the specific casualties mentioned in the claim.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c10) Fritz Haber continued his scientific research at the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry following World War I.
+  Top Source: Kaiser Wilhelm Society
+  Rationale : The provided evidence does not mention Fritz Haber's affiliation with the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry or his activities following World War I.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c11) Fritz Haber worked on desalination at the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c12) Fritz Haber worked on other chemical processes at the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry.
+  Top Source: Fritz Haber
+  Rationale : The provided evidence does not mention the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry or any work Fritz Haber performed there.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (B5__groq__c13) Fritz Haber was awarded the Nobel Prize in Chemistry in 1918.
+  Top Source: Haber–Bosch process
+  Rationale : Evidence [2] explicitly states that Fritz Haber received the Nobel Prize in Chemistry in 1918.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (B5__groq__c14) Fritz Haber's foundational contributions to chemistry included his work on nitrogen fixation.
+  Top Source: History of chemistry
+  Rationale : The provided evidence consists of general lists and historical overviews that do not mention Fritz Haber or his specific work on nitrogen fixation.
+----------------------------------------------------------------------------
+
+run_id: H1__gemini | Topic: Sinking of the RMS Titanic | S=8, U=10 (Total=18)
+============================================================================
+[SUPPORTED  ] (H1__gemini__c1) The Sinking of the RMS Titanic occurred on April 14–15, 1912.
+  Top Source: Sinking of the Titanic
+  Rationale : The evidence confirms that the Titanic struck an iceberg on the night of April 14 and sank in the early hours of April 15, 1912.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__gemini__c2) The RMS Titanic was a British passenger liner.
+  Top Source: Sinking of the Titanic
+  Rationale : Evidence [2] explicitly states that RMS Titanic was a British ocean liner.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__gemini__c3) The Sinking of the RMS Titanic took place in the North Atlantic Ocean.
+  Top Source: Sinking of the Titanic
+  Rationale : Evidence [1] explicitly states that the RMS Titanic sank in the North Atlantic Ocean.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__gemini__c4) The Sinking of the RMS Titanic occurred during the maiden voyage of the RMS Titanic.
+  Top Source: Titanic conspiracy theories
+  Rationale : The evidence explicitly states that the RMS Titanic sank after striking an iceberg on her maiden voyage.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__gemini__c5) The maiden voyage of the RMS Titanic was from Southampton to New York City.
+  Top Source: Sinking of the Titanic
+  Rationale : The evidence explicitly states that the maiden voyage of the RMS Titanic was from Southampton to New York City.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__gemini__c6) The Sinking of the RMS Titanic happened after the RMS Titanic struck an iceberg.
+  Top Source: Titanic (1997 film)
+  Rationale : The evidence explicitly states that the Titanic sank after striking an iceberg.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c7) The collision with the iceberg severely compromised the hull of the RMS Titanic.
+  Top Source: Titanic
+  Rationale : The provided evidence mentions that the Titanic struck an iceberg and sank, but it does not contain information about the hull being severely compromised.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c8) The collision caused the RMS Titanic to fill with water.
+  Top Source: Sinking of the Titanic
+  Rationale : The provided evidence states that the Titanic struck an iceberg and sank, but does not explicitly mention that the collision caused the ship to fill with water.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__gemini__c9) The RMS Titanic sank less than three hours after striking the iceberg.
+  Top Source: Sinking of the Titanic
+  Rationale : The evidence states the Titanic struck an iceberg at 23:40 and sank at 02:20, which is two hours and forty minutes later, or less than three hours.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c10) There were an estimated 2,224 passengers and crew on board the RMS Titanic.
+  Top Source: History of Halifax, Nova Scotia
+  Rationale : The provided Wikipedia evidence discusses the history of Halifax, Nova Scotia, and contains no information about the RMS Titanic.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__gemini__c11) More than 1,500 people died in the Sinking of the RMS Titanic.
+  Top Source: Sinking of the Titanic
+  Rationale : The evidence states that the sinking of the Titanic resulted in the deaths of 'around 1,500 people' and 'approximately 1,500 died', which supports the claim that more than 1,500 people died.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c12) The deaths during the Sinking of the RMS Titanic were largely due to a severe shortage of lifeboats.
+  Top Source: Sinking of the Titanic
+  Rationale : The provided evidence mentions the sinking of the Titanic and the resulting deaths, but does not state the cause of these deaths or mention lifeboats.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c13) The deaths during the Sinking of the RMS Titanic were largely due to inadequate evacuation procedures.
+  Top Source: 2026 in the United Kingdom
+  Rationale : The provided evidence does not contain any information about the Titanic or its sinking.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c14) The Sinking of the RMS Titanic caused global outrage.
+  Top Source: RMS Lusitania
+  Rationale : The provided evidence text contains no information about the RMS Titanic or any global outrage caused by it.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c15) The Sinking of the RMS Titanic led to sweeping maritime safety reforms.
+  Top Source: Titanic
+  Rationale : The provided Wikipedia evidence does not mention any maritime safety reforms resulting from the sinking of the Titanic.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c16) The maritime safety reforms following the Sinking of the RMS Titanic included the 1914 adoption of the International Convention for the Safety of Life at Sea (SOLAS).
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c17) SOLAS mandated sufficient lifeboat capacity for all occupants on ships.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__gemini__c18) SOLAS established the continuous monitoring of radio frequencies.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+
+run_id: H1__groq | Topic: Sinking of the RMS Titanic | S=8, U=4 (Total=12)
+============================================================================
+[SUPPORTED  ] (H1__groq__c1) The RMS Titanic struck an iceberg on the night of April 14, 1912.
+  Top Source: Sinking of the Titanic
+  Rationale : Evidence [1] explicitly states that the Titanic struck an iceberg at 23:40 on 14 April, which corresponds to the night of April 14, 1912.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__groq__c2) The RMS Titanic struck the iceberg in the North Atlantic Ocean.
+  Top Source: Sinking of the Titanic
+  Rationale : Evidence [1] explicitly states that the RMS Titanic sank in the North Atlantic Ocean after striking an iceberg, and Evidence [3] confirms the collision occurred in the North Atlantic.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__groq__c3) The RMS Titanic was on its maiden voyage when it struck the iceberg.
+  Top Source: Sinking of the Titanic
+  Rationale : The evidence explicitly states that the Titanic struck an iceberg while on her maiden voyage.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__groq__c4) The RMS Titanic was traveling from Southampton to New York City during its maiden voyage.
+  Top Source: Sinking of the Titanic
+  Rationale : Both evidence snippets [1] and [2] explicitly state that the RMS Titanic was on its maiden voyage from Southampton to New York City.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__groq__c5) The impact of the iceberg caused the RMS Titanic to break apart.
+  Top Source: Sinking of the Titanic
+  Rationale : The evidence confirms the ship struck an iceberg and the wreck lies in two main pieces, supporting the claim that the impact caused it to break apart.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__groq__c6) The RMS Titanic sank in the early hours of April 15, 1912.
+  Top Source: Sinking of the Titanic
+  Rationale : Evidence [2] explicitly states that the RMS Titanic sank in the early hours of 15 April 1912, and Evidence [1] confirms the specific time as 02:20 on that date.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__groq__c7) The sinking of the RMS Titanic resulted in the deaths of over 1,500 passengers and crew members.
+  Top Source: Titanic
+  Rationale : The evidence explicitly states that approximately 1,500 people died, which supports the claim that the deaths numbered over 1,500.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__groq__c8) The sinking of the RMS Titanic was exacerbated by a shortage of lifeboats.
+  Top Source: Sinking of RMS Lusitania
+  Rationale : The provided evidence discusses the sinking of the RMS Lusitania, not the RMS Titanic, and contains no information regarding lifeboat shortages.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H1__groq__c9) The lifeboats on the RMS Titanic were insufficient to accommodate everyone on board.
+  Top Source: Lifeboats of the Titanic
+  Rationale : The evidence explicitly states that the lifeboats could accommodate only 1,178 people, which was 'a little over half' of the 2,207 people on board, confirming they were insufficient.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__groq__c10) International maritime safety regulations were significantly strengthened in the aftermath of the sinking of the RMS Titanic.
+  Top Source: Titanic
+  Rationale : The provided evidence describes the sinking of the Titanic and other unrelated topics but does not mention any changes to international maritime safety regulations.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__groq__c11) The International Convention for the Safety of Life at Sea (SOLAS) was established in the aftermath of the sinking of the RMS Titanic.
+  Top Source: Titanic
+  Rationale : The provided evidence discusses the sinking of the Titanic and other ships but contains no information regarding the International Convention for the Safety of Life at Sea (SOLAS) or its establishment.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H1__groq__c12) The requirement for a 24-hour radio watch was established in the aftermath of the sinking of the RMS Titanic.
+  Top Source: Titanic
+  Rationale : The provided evidence discusses the sinking of the Titanic and general British culture but contains no information regarding radio watch requirements or maritime safety regulations established after the disaster.
+----------------------------------------------------------------------------
+
+run_id: H2__gemini | Topic: Fall of the Berlin Wall | S=2, U=8 (Total=10)
+============================================================================
+[UNSUPPORTED] (H2__gemini__c1) During the Cold War, the Berlin Wall served as a stark symbol of the ideological divide between the democratic West and the Soviet-backed communist East.
+  Top Source: Cold War (1985–1991)
+  Rationale : The provided Wikipedia evidence does not mention the Berlin Wall or its role as a symbol during the Cold War.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__gemini__c2) On November 9, 1989, East German authorities mistakenly announced the loosening of travel restrictions.
+  Top Source: European Central Bank
+  Rationale : The provided Wikipedia evidence contains no information regarding East German authorities or travel restrictions.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__gemini__c3) The announcement of loosened travel restrictions occurred amid mounting mass protests and a rapidly changing political climate in Eastern Europe.
+  Top Source: Post–Cold War era
+  Rationale : The provided text does not mention travel restrictions, mass protests, or a changing political climate in Eastern Europe related to such an announcement.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__gemini__c4) Thousands of citizens rushed the border checkpoints after the announcement.
+  Top Source: Inner German border
+  Rationale : None of the provided Wikipedia excerpts mention an announcement or citizens rushing border checkpoints.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__gemini__c5) Overwhelmed guards ultimately opened the gates at the border checkpoints.
+  Top Source: History of Berlin
+  Rationale : The provided evidence does not mention border checkpoints or guards opening gates.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__gemini__c6) Opening the gates allowed jubilant crowds to cross into West Berlin.
+  Top Source: Fall of the inner German border
+  Rationale : The provided evidence does not mention crowds crossing into West Berlin or gates being opened for them.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__gemini__c7) Euphoric citizens immediately began dismantling the Berlin Wall with hammers and chisels.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__gemini__c8) The dismantling of the Berlin Wall marked the collapse of the communist regime in East Germany.
+  Top Source: History of Berlin
+  Rationale : The provided evidence mentions the fall of the Berlin Wall but does not state that it marked the collapse of the communist regime in East Germany.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H2__gemini__c9) The dismantling of the Berlin Wall paved the way for the official reunification of Germany.
+  Top Source: Berlin Wall
+  Rationale : Evidence [3] explicitly states that the fall of the Berlin Wall paved the way for the ultimate reunification of Germany.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H2__gemini__c10) The official reunification of Germany was formally completed on October 3, 1990.
+  Top Source: Fall of the Berlin Wall
+  Rationale : Evidence [2] explicitly states that East Germany existed until its reunification with West Germany on October 3, 1990.
+----------------------------------------------------------------------------
+
+run_id: H2__groq | Topic: Fall of the Berlin Wall | S=3, U=14 (Total=17)
+============================================================================
+[SUPPORTED  ] (H2__groq__c1) The Berlin Wall was erected in 1961.
+  Top Source: List of Berlin Wall segments
+  Rationale : Evidence [2] explicitly states that the construction of the Berlin Wall was commenced on 13 August 1961.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c2) The Berlin Wall served as a physical symbol of the Cold War division.
+  Top Source: History of Berlin
+  Rationale : The provided evidence discusses the history of Berlin, the process of German reunification, and the Battle of Berlin, but it does not mention the Berlin Wall or its role as a symbol of the Cold War division.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c3) The Cold War division was between the Soviet-backed East Germany and the Western-aligned West Germany.
+  Top Source: East Germany
+  Rationale : The provided evidence defines the Cold War division as being between the Western Bloc and the Eastern Bloc (or the US and Soviet Union), but does not explicitly state that the division was specifically between East Germany and West Germany.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c4) By late 1989, there was mounting internal pressure for democratic reforms in East Germany.
+  Top Source: Revolutions of 1989
+  Rationale : The provided evidence discusses the general revolutions of 1989 and the Berlin Blockade but does not contain specific information regarding internal pressure for democratic reforms in East Germany by late 1989.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c5) By late 1989, the Soviet Union decided to abandon the Brezhnev Doctrine.
+  Top Source: Cold War
+  Rationale : The provided evidence does not mention the Brezhnev Doctrine or the Soviet Union's decision to abandon it.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c6) The Brezhnev Doctrine had previously guaranteed military support for Eastern Bloc regimes.
+  Top Source: Eastern Bloc
+  Rationale : The provided evidence does not mention the Brezhnev Doctrine or any guarantee of military support for Eastern Bloc regimes.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c7) The abandonment of the Brezhnev Doctrine and internal pressure created an environment ripe for change in East Germany.
+  Top Source: Marxism–Leninism
+  Rationale : The provided evidence discusses Marxism-Leninism and Fidel Castro, but contains no information regarding the Brezhnev Doctrine, East Germany, or internal pressures for change.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H2__groq__c8) On November 9, 1989, East German officials held a press conference.
+  Top Source: Fall of the Berlin Wall
+  Rationale : Evidence [1] explicitly states that a Politburo press conference occurred on 9 November 1989, which aligns with the claim that East German officials held a press conference on that date.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c9) The press conference on November 9, 1989, was botched.
+  Top Source: Neo-Stalinism
+  Rationale : The provided evidence discusses Neo-Stalinism, the Oklahoma City bombing, and the Red Army Faction, none of which mention a press conference on November 9, 1989.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c10) The botched press conference inadvertently announced that citizens could cross the border immediately.
+  Top Source: 2014 Gaza War
+  Rationale : The provided evidence discusses the 2014 Gaza War, 1960s counterculture, and killings in pre-reunification Germany, none of which mention a botched press conference or border crossing announcements.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c11) Massive crowds gathered at the checkpoints following the announcement on November 9, 1989.
+  Top Source: 1989
+  Rationale : The provided evidence discusses the general year 1989, the 1953 East German uprising, and the Romanian Revolution, but contains no information regarding the November 9, 1989 announcement or crowds at checkpoints.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c12) The gates of the Berlin Wall were opened following the gathering of crowds on November 9, 1989.
+  Top Source: History of Berlin
+  Rationale : The provided evidence does not mention the specific detail that the gates were opened following the gathering of crowds, only that the fall occurred after a press conference.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c13) The fall of the Berlin Wall triggered a wave of revolutions across Eastern Europe.
+  Top Source: Berlin Wall
+  Rationale : The provided evidence describes the Berlin Wall and the Revolutions of 1989 separately but does not explicitly state that the fall of the Berlin Wall triggered the revolutions, nor does it establish a causal link between the two events in the text.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c14) The fall of the Berlin Wall accelerated the collapse of communist regimes in Eastern Europe.
+  Top Source: Revolutions of 1989
+  Rationale : The provided evidence discusses the general revolutions of 1989 and the collapse of communist regimes but does not explicitly mention the Berlin Wall or establish it as the specific factor that accelerated the collapse.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H2__groq__c15) Full political reunification of Germany was achieved on October 3, 1990.
+  Top Source: East Germany
+  Rationale : The evidence explicitly states that German reunification culminated on 3 October 1990 with the dissolution of the GDR and its integration into the Federal Republic of Germany.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c16) The fall of the Berlin Wall marked the definitive end of the Cold War division.
+  Top Source: Timeline of the Cold War
+  Rationale : The provided evidence does not mention the Berlin Wall or explicitly state that its fall marked the definitive end of the Cold War division.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H2__groq__c17) The fall of the Berlin Wall paved the way for the restoration of a unified German state.
+  Top Source: Berlin Wall
+  Rationale : The provided evidence states the dates of the Wall's existence and German reunification but does not explicitly establish the causal link that the fall of the Wall 'paved the way' for reunification.
+----------------------------------------------------------------------------
+
+run_id: H3__gemini | Topic: 1947 Partition of British India | S=5, U=9 (Total=14)
+============================================================================
+[SUPPORTED  ] (H3__gemini__c1) The 1947 Partition of British India divided the subcontinent into two independent dominions upon the end of British colonial rule.
+  Top Source: History of India (1947–present)
+  Rationale : The evidence explicitly states that when British rule ended in 1947, the subcontinent was partitioned into two separate countries/dominions (India and Pakistan).
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__gemini__c2) The 1947 Partition of British India created Hindu-majority India.
+  Top Source: History of India (1947–present)
+  Rationale : The evidence explicitly states that the 1947 partition of the subcontinent created India with a majority of Hindus.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__gemini__c3) The 1947 Partition of British India created Muslim-majority Pakistan.
+  Top Source: History of India (1947–present)
+  Rationale : The evidence explicitly states that the subcontinent was partitioned into India and Pakistan, with Pakistan having a majority of Muslims.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__gemini__c4) British jurist Cyril Radcliffe hastily drew the new borders known as the Radcliffe Line during the 1947 Partition of British India.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__gemini__c5) The Radcliffe Line divided the provinces of Bengal and Punjab between India and Pakistan.
+  Top Source: Partition of Bengal (1947)
+  Rationale : The evidence confirms that the Radcliffe Line divided the Bengal Province between India and Pakistan, and that the Punjab Province was also partitioned between the two countries in 1947.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__gemini__c6) The 1947 Partition of British India triggered one of the largest and most rapid migrations in human history.
+  Top Source: History of India (1947–present)
+  Rationale : Evidence [1] states that the partition led to a population transfer of more than 10 million people between India and Pakistan, supporting the claim that it triggered one of the largest migrations in history.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__gemini__c7) The 1947 Partition of British India displaced an estimated 15 million people based on religious demographics.
+  Top Source: History of India (1947–present)
+  Rationale : The evidence states that the partition led to a population transfer of more than 10 million people, whereas the claim estimates 15 million.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__gemini__c8) The mass migration during the 1947 Partition of British India was accompanied by widespread sectarian violence.
+  Top Source: History of Pakistan (1947–present)
+  Rationale : The provided evidence does not mention the mass migration or the widespread sectarian violence accompanying the 1947 Partition of British India.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__gemini__c9) The sectarian violence during the 1947 Partition of British India resulted in horrific atrocities.
+  Top Source: Partition of India
+  Rationale : The provided Wikipedia evidence does not mention sectarian violence or atrocities during the 1947 Partition of British India.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__gemini__c10) The sectarian violence during the 1947 Partition of British India resulted in the deaths of up to one to two million people.
+  Top Source: Partition of India
+  Rationale : None of the provided evidence mentions the sectarian violence or the death toll during the 1947 Partition.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__gemini__c11) The trauma of the 1947 Partition of British India created an enduring legacy of deep-seated geopolitical hostility.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__gemini__c12) The trauma of the 1947 Partition of British India created territorial disputes.
+  Top Source: Partition of India
+  Rationale : The provided Wikipedia evidence mentions the 1947 Partition of British India and its details, but does not state that the trauma of the partition created territorial disputes.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__gemini__c13) The territorial disputes resulting from the 1947 Partition of British India are most notably over the region of Kashmir.
+  Top Source: History of India (1947–present)
+  Rationale : The provided evidence mentions the 1947 Partition of India and its consequences, but does not contain any information about territorial disputes or the region of Kashmir.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__gemini__c14) The geopolitical hostility and territorial disputes resulting from the 1947 Partition of British India continue to define relations between India and Pakistan today.
+  Top Source: History of Pakistan (1947–present)
+  Rationale : The provided evidence mentions the partition of India and Pakistan's borders, but does not contain information about ongoing geopolitical hostility or territorial disputes defining their current relations.
+----------------------------------------------------------------------------
+
+run_id: H3__groq | Topic: 1947 Partition of British India | S=7, U=9 (Total=16)
+============================================================================
+[SUPPORTED  ] (H3__groq__c1) The 1947 Partition of British India resulted in the creation of two independent dominions.
+  Top Source: Punjab Province (British India)
+  Rationale : Evidence [2] explicitly states that the subcontinent was partitioned into two separate countries, India and Pakistan, and refers to the creation of the Dominion of Pakistan, while Evidence [3] confirms the division between the Dominion of India and the Dominion of Pakistan.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__groq__c2) The 1947 Partition of British India created the Union of India.
+  Top Source: Flags of British India
+  Rationale : The evidence states that the partition created two separate countries, India and Pakistan, but does not use the specific term "Union of India" to describe the resulting entity.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__groq__c3) The 1947 Partition of British India created the Dominion of Pakistan.
+  Top Source: History of India (1947–present)
+  Rationale : Evidence [1] explicitly states that the Muslim-majority regions of British India were separated into the Dominion of Pakistan by the Partition of India in 1947.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__groq__c4) The Dominion of Pakistan was initially divided into West Pakistan and East Pakistan.
+  Top Source: History of Pakistan (1947–present)
+  Rationale : Evidence [1] explicitly states that in 1947, when the Dominion of Pakistan came into being, it consisted of West Pakistan and East Pakistan.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__groq__c5) The 1947 Partition of British India was based on religious demographics.
+  Top Source: Punjab Province (British India)
+  Rationale : Evidence [2] explicitly states that the 1947 partition divided Bengal based on Hindu-majority and Muslim-majority demographics, supporting the claim that the partition was based on religious demographics.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__groq__c6) Muslim-majority areas formed Pakistan during the 1947 Partition of British India.
+  Top Source: Punjab Province (British India)
+  Rationale : Evidence [2] explicitly states that the Muslim-majority northwest and east of British India were separated into the Dominion of Pakistan during the Partition of India in 1947.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__groq__c7) Hindu-majority areas formed India during the 1947 Partition of British India.
+  Top Source: History of India (1947–present)
+  Rationale : Evidence [1] explicitly states that the subcontinent was partitioned into India, which had a majority of Hindus, and Pakistan, which had a majority of Muslims.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__groq__c8) Princely states were given the choice to accede to either India or Pakistan during the 1947 Partition of British India.
+  Top Source: History of India (1947–present)
+  Rationale : The provided evidence discusses the partition and the existence of princely states but does not explicitly state that they were given the choice to accede to either India or Pakistan.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__groq__c9) The 1947 Partition of British India triggered one of the largest mass migrations in human history.
+  Top Source: History of India (1947–present)
+  Rationale : The evidence states that the partition led to a population transfer of more than 10 million people, but it does not explicitly claim or provide evidence that this was 'one of the largest mass migrations in human history'.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__groq__c10) An estimated 10 to 15 million people crossed the new borders during the 1947 Partition of British India.
+  Top Source: History of India (1947–present)
+  Rationale : The evidence states that more than 10 million people were transferred, which does not confirm the specific range of 10 to 15 million cited in the claim.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__groq__c11) Widespread communal violence accompanied the 1947 Partition of British India.
+  Top Source: History of India (1947–present)
+  Rationale : The provided evidence mentions the partition, population transfer, and death toll, but does not explicitly state that the violence was 'communal' or 'widespread' in the specific manner described in the claim.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__groq__c12) Hundreds of thousands of people were killed by communal violence during the 1947 Partition of British India.
+  Top Source: History of India (1947–present)
+  Rationale : The evidence states that about one million people died during the partition, but it does not specify that these deaths were caused by communal violence, nor does it confirm the specific figure of 'hundreds of thousands' attributed to that cause.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__groq__c13) The 1947 Partition of British India led to the establishment of separate constitutional frameworks for India and Pakistan.
+  Top Source: History of India (1947–present)
+  Rationale : The evidence confirms the partition created two separate countries but does not explicitly state that this led to the establishment of separate constitutional frameworks, only mentioning Pakistan's 1956 constitution and India's status as a sovereign state.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__groq__c14) The 1947 Partition of British India resulted in enduring territorial disputes.
+  Top Source: Partition of India
+  Rationale : The provided evidence describes the administrative division of British India and current borders but does not mention any resulting territorial disputes.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H3__groq__c15) The territorial disputes resulting from the 1947 Partition of British India were particularly focused on Kashmir.
+  Top Source: History of Pakistan (1947–present)
+  Rationale : The provided evidence discusses the creation of Pakistan, general facts about India, and the UN Partition Plan for Palestine, but contains no information regarding territorial disputes or Kashmir.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H3__groq__c16) The territorial disputes over Kashmir led to the first Indo-Pakistani war shortly after independence.
+  Top Source: India–Pakistan war of 1947–1948
+  Rationale : Evidence [1] explicitly states that the war was fought over the princely state of Jammu and Kashmir and occurred shortly after the independence of the two nations in 1947.
+----------------------------------------------------------------------------
+
+run_id: H4__gemini | Topic: 2011 overthrow of Muammar Gaddafi | S=6, U=10 (Total=16)
+============================================================================
+[UNSUPPORTED] (H4__gemini__c1) Anti-government protests erupted in Libya in early 2011.
+  Top Source: Factional violence in Libya (2011–2014)
+  Rationale : The provided evidence mentions the First Libyan Civil War and the overthrow of Muammar Gaddafi, but does not explicitly state that anti-government protests erupted in Libya in early 2011.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__gemini__c2) The protests in Libya were part of the broader Arab Spring.
+  Top Source: Muammar Gaddafi
+  Rationale : ```json
+{"verdict": "SUPPORTED", "rationale": "Evidence [3] explicitly states that the protests and uprisings of the Arab Spring spread to Libya."},
+```
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__gemini__c3) The protests in Libya quickly escalated into a civil war.
+  Top Source: Muammar Gaddafi
+  Rationale : The provided evidence states that the war was ignited by protests which escalated into a rebellion and armed conflict across the country.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__gemini__c4) The civil war in Libya was fought between forces loyal to Muammar Gaddafi and opposition rebels.
+  Top Source: History of Libya under Muammar Gaddafi
+  Rationale : Evidence [2] explicitly states that the Libyan Civil War was fought between forces loyal to Muammar Gaddafi and rebel groups attempting to oust his government.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__gemini__c5) Muammar Gaddafi was a longtime dictator.
+  Top Source: International reactions to the Libyan civil war (2011)
+  Rationale : The provided evidence mentions Muammar Gaddafi as the de facto head of state of Libya, but does not contain information about him being a longtime dictator.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__gemini__c6) Regime forces advanced on rebel strongholds.
+  Top Source: Battle of Tripoli (2011)
+  Rationale : The provided evidence discusses rebel forces planning an offensive, but does not state that regime forces advanced on rebel strongholds.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__gemini__c7) The United Nations Security Council authorized a military intervention to protect civilians.
+  Top Source: Muammar Gaddafi
+  Rationale : Evidence [2] states that the UN Security Council passed Resolution 1973 with the intent to end attacks against civilians, leading to a NATO-led military intervention.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__gemini__c8) The United Nations authorization led to a sustained NATO bombing campaign.
+  Top Source: 2011 military intervention in Libya
+  Rationale : The evidence shows that following UN authorization, a NATO-led coalition began a military intervention involving airstrikes in Libya.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__gemini__c9) The NATO bombing campaign severely degraded Muammar Gaddafi's military capabilities.
+  Top Source: List of wars involving the United States in the 21st century
+  Rationale : The provided evidence does not contain any information about the NATO bombing campaign or Muammar Gaddafi.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__gemini__c10) Rebel fighters were backed by foreign air support.
+  Top Source: Libyan civil war (2011)
+  Rationale : The provided evidence does not mention foreign air support for rebel fighters.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__gemini__c11) Rebel fighters gradually advanced.
+  Top Source: Arab Spring
+  Rationale : The provided text contains no mention of rebel fighters gradually advancing.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__gemini__c12) Rebel fighters captured Tripoli in August 2011.
+  Top Source: Battle of Tripoli (2011)
+  Rationale : The evidence states the Battle of Tripoli began on 20 August 2011 with the goal of rebel forces taking control of the capital, supporting the claim that rebel fighters captured Tripoli in August 2011.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__gemini__c13) The capture of Tripoli forced Muammar Gaddafi's regime from power.
+  Top Source: Muammar Gaddafi
+  Rationale : The provided evidence does not mention the capture of Tripoli or its role in forcing Gaddafi's regime from power.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__gemini__c14) Muammar Gaddafi fled to his hometown of Sirte.
+  Top Source: Muammar Gaddafi
+  Rationale : The provided evidence does not mention Muammar Gaddafi fleeing to his hometown of Sirte.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__gemini__c15) Muammar Gaddafi was captured and killed by rebel fighters in October 2011.
+  Top Source: Muammar Gaddafi
+  Rationale : While the evidence mentions his overthrow in 2011 and his killing on 20 October 2011, it does not explicitly state that he was captured and killed by rebel fighters.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__gemini__c16) The death of Muammar Gaddafi effectively ended his 42-year rule.
+  Top Source: History of Libya under Muammar Gaddafi
+  Rationale : The provided evidence mentions the rule of Muammar Gaddafi and his deposition in 2011, but it does not contain information specifically stating that his death effectively ended his 42-year rule.
+----------------------------------------------------------------------------
+
+run_id: H4__groq | Topic: 2011 overthrow of Muammar Gaddafi | S=4, U=10 (Total=14)
+============================================================================
+[UNSUPPORTED] (H4__groq__c1) Widespread protests against Muammar Gaddafi's 42-year rule erupted in Libya in February 2011.
+  Top Source: Libya
+  Rationale : The provided evidence confirms that Muammar Gaddafi was deposed in 2011 as part of the Arab Spring protests in Libya, but it does not mention the specific start date of February 2011 or the duration of his 42-year rule.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__groq__c2) The 2011 Libyan protests quickly escalated into a full-scale civil war.
+  Top Source: Muammar Gaddafi
+  Rationale : The evidence confirms that the 2011 protests in Libya escalated into the First Libyan Civil War, which involved military confrontations and international intervention.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__groq__c3) Rebel forces seized control of the eastern half of Libya during the 2011 civil war.
+  Top Source: Muammar Gaddafi
+  Rationale : The provided evidence confirms the existence of the 2011 civil war and the rebel forces' goal to oust Gaddafi, but it does not contain specific information stating that rebel forces seized control of the eastern half of Libya.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__groq__c4) NATO intervened in the 2011 Libyan civil war in March 2011.
+  Top Source: Muammar Gaddafi
+  Rationale : The provided evidence discusses the civil war, Gaddafi's rule, and the aftermath, but does not mention NATO or any international military intervention.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__groq__c5) NATO's intervention in the 2011 Libyan civil war was based on a United Nations Security Council mandate to protect civilians.
+  Top Source: 2011 military intervention in Libya
+  Rationale : Evidence [1] explicitly states that the NATO-led intervention was to implement UN Security Council Resolution 1973, which had the stated intent to end attacks against civilians.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__groq__c6) NATO established a no-fly zone over Libya in March 2011.
+  Top Source: Muammar Gaddafi
+  Rationale : The provided evidence discusses Gaddafi's rule and the start of the Libyan Civil War but does not mention NATO or the establishment of a no-fly zone.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__groq__c7) NATO conducted airstrikes against government military assets in Libya in March 2011.
+  Top Source: Muammar Gaddafi
+  Rationale : Evidence [3] explicitly states that a NATO-led coalition began a military intervention in Libya on 19 March 2011 to implement a no-fly zone and sanctions against Gaddafi's government, which entails airstrikes against government military assets.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__groq__c8) Foreign military support from NATO proved decisive in the 2011 Libyan civil war.
+  Top Source: 2011 military intervention in Libya
+  Rationale : The provided evidence confirms that a NATO-led coalition intervened in the 2011 Libyan Civil War, but it does not state or provide evidence that this support was 'decisive' to the outcome of the war.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__groq__c9) The National Transitional Council advanced westward in Libya due to foreign military support.
+  Top Source: List of foreign electoral interventions
+  Rationale : The provided evidence discusses foreign electoral interventions and the history of Western civilization, containing no information about the National Transitional Council or military support in Libya.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__groq__c10) The National Transitional Council captured key cities in Libya, including Tripoli, in August 2011.
+  Top Source: Muammar Gaddafi
+  Rationale : The provided evidence mentions the existence of the National Transitional Council and the 2011 conflict but does not contain any information regarding the capture of specific cities like Tripoli or the timing of such events in August 2011.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H4__groq__c11) Muammar Gaddafi's regime collapsed as his loyalists were defeated in the 2011 Libyan civil war.
+  Top Source: Muammar Gaddafi
+  Rationale : The evidence confirms that Gaddafi was overthrown by rebel forces in 2011 during the First Libyan Civil War, which aligns with the claim that his regime collapsed as his loyalists were defeated.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__groq__c12) Muammar Gaddafi was captured by rebel fighters in his hometown of Sirte on October 20, 2011.
+  Top Source: Muammar Gaddafi
+  Rationale : The provided evidence confirms Gaddafi's overthrow in 2011 but does not mention his specific capture date, location (Sirte), or that it occurred in his hometown.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__groq__c13) Muammar Gaddafi was killed by rebel fighters in his hometown of Sirte on October 20, 2011.
+  Top Source: Muammar Gaddafi
+  Rationale : The provided evidence confirms Gaddafi's overthrow in 2011 but does not mention his specific death, the date October 20, 2011, or the location Sirte.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H4__groq__c14) The death of Muammar Gaddafi on October 20, 2011, effectively ended his decades-long authoritarian rule.
+  Top Source: History of Libya under Muammar Gaddafi
+  Rationale : The provided evidence does not mention Muammar Gaddafi's death, the date October 20, 2011, or the specific end of his rule, focusing instead on his rise to power, the definition of authoritarianism, and the Egyptian revolution.
+----------------------------------------------------------------------------
+
+run_id: H5__gemini | Topic: Chernobyl nuclear disaster | S=6, U=9 (Total=15)
+============================================================================
+[SUPPORTED  ] (H5__gemini__c1) The 1986 Chernobyl nuclear disaster occurred at the Chernobyl Nuclear Power Plant.
+  Top Source: Chernobyl (miniseries)
+  Rationale : Evidence [2] explicitly states that the Chernobyl disaster occurred on 26 April 1986 at the Chernobyl Nuclear Power Plant.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__gemini__c2) The Chernobyl Nuclear Power Plant is located near the city of Pripyat in the Ukrainian SSR, Soviet Union.
+  Top Source: Chernobyl disaster
+  Rationale : Evidence [1] and [2] both state that the Chernobyl Nuclear Power Plant is located near Pripyat in the Ukrainian SSR of the Soviet Union.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__gemini__c3) The Chernobyl nuclear disaster occurred during a late-night safety test on April 26, 1986.
+  Top Source: Chernobyl disaster
+  Rationale : The evidence confirms the Chernobyl nuclear disaster occurred on April 26, 1986, and was caused during a safety test.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__gemini__c4) During the Chernobyl nuclear disaster, Reactor 4 suffered a catastrophic power surge.
+  Top Source: Effects of the Chernobyl disaster
+  Rationale : The provided evidence mentions the Chernobyl disaster but does not contain any information about Reactor 4 or a catastrophic power surge.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__gemini__c5) The power surge at Reactor 4 resulted in explosions.
+  Top Source: Chernobyl disaster
+  Rationale : The provided evidence states that reactor 4 exploded, but it does not mention a power surge causing the explosions.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__gemini__c6) The power surge at Reactor 4 resulted in an open-air reactor fire.
+  Top Source: Chernobyl disaster
+  Rationale : The provided evidence mentions the explosion of reactor 4, but does not contain information about a power surge or an open-air reactor fire.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__gemini__c7) The Chernobyl nuclear disaster released massive amounts of radioactive material into the atmosphere.
+  Top Source: Chernobyl disaster
+  Rationale : The evidence explicitly confirms that the disaster triggered the release of radioactive contamination into the atmosphere.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__gemini__c8) The immediate aftermath of the Chernobyl nuclear disaster caused acute radiation sickness among emergency workers.
+  Top Source: Deaths due to the Chernobyl disaster
+  Rationale : The evidence confirms that individuals, including those responding to the disaster, died from acute radiation syndrome in the months following the event.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__gemini__c9) The immediate aftermath of the Chernobyl nuclear disaster led to dozens of direct fatalities.
+  Top Source: Chernobyl disaster
+  Rationale : Evidence [1] explicitly states that the Chernobyl accident resulted in dozens of direct deaths.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__gemini__c10) Authorities evacuated over 100,000 residents from an established 30-kilometer exclusion zone due to the Chernobyl nuclear disaster.
+  Top Source: Radiation effects from the Fukushima nuclear accident
+  Rationale : The provided evidence discusses the Fukushima nuclear accident regarding the 30-kilometer exclusion zone and displacement of residents, not the Chernobyl disaster.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__gemini__c11) Radioactive fallout from the Chernobyl nuclear disaster spread widely across parts of Europe.
+  Top Source: Chernobyl disaster
+  Rationale : The provided evidence mentions the release of radioactive material and contamination into the environment and atmosphere, but it does not state that the fallout spread widely across parts of Europe.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__gemini__c12) Radioactive fallout from the Chernobyl nuclear disaster contaminated vast agricultural lands.
+  Top Source: Effects of the Chernobyl disaster
+  Rationale : While the evidence mentions the Chernobyl disaster released radioactive contamination, it does not state that this contamination affected vast agricultural lands.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__gemini__c13) Radioactive fallout from the Chernobyl nuclear disaster contaminated vast forests.
+  Top Source: Effects of the Chernobyl disaster
+  Rationale : The provided evidence mentions the Chernobyl disaster released radioactive contamination, but does not explicitly state that radioactive fallout contaminated vast forests.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__gemini__c14) In the long term, the Chernobyl nuclear disaster caused a significant rise in thyroid cancer cases among those exposed as children.
+  Top Source: Chernobyl disaster
+  Rationale : The provided evidence mentions the Chernobyl disaster and its radioactive release, but does not contain information about thyroid cancer cases among those exposed as children.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__gemini__c15) The Chernobyl nuclear disaster necessitated the ongoing containment of the ruined reactor beneath a massive steel shelter.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+
+run_id: H5__groq | Topic: Chernobyl nuclear disaster | S=7, U=9 (Total=16)
+============================================================================
+[SUPPORTED  ] (H5__groq__c1) The Chernobyl nuclear disaster occurred on April 26, 1986.
+  Top Source: Deaths due to the Chernobyl disaster
+  Rationale : Both evidence snippets [1] and [2] explicitly state that the Chernobyl disaster occurred on 26 April 1986.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__groq__c2) The Chernobyl nuclear disaster involved a catastrophic explosion and fire.
+  Top Source: Chernobyl liquidators
+  Rationale : Evidence [3] explicitly states that the reactor exploded, and Evidence [2] confirms deaths from immediate blast trauma, supporting the claim of a catastrophic explosion.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__groq__c3) The Chernobyl nuclear disaster occurred at the No. 4 reactor of the Chernobyl Nuclear Power Plant.
+  Top Source: Deaths due to the Chernobyl disaster
+  Rationale : Evidence [3] explicitly states that the disaster occurred at 'reactor 4 of the Chernobyl Nuclear Power Plant'.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__groq__c4) The Chernobyl Nuclear Power Plant is located in Pripyat, Ukraine.
+  Top Source: Elephant's Foot (Chernobyl)
+  Rationale : The evidence states the plant is located 'near' Pripyat, not 'in' Pripyat, which makes the claim's specific location assertion not clearly supported.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__groq__c5) Ukraine was part of the Soviet Union at the time of the Chernobyl nuclear disaster.
+  Top Source: Elephant's Foot (Chernobyl)
+  Rationale : Evidence [2] and [3] explicitly state that the Chernobyl Nuclear Power Plant was located in the Ukrainian Soviet Socialist Republic, which was part of the Soviet Union at the time of the 1986 disaster.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__groq__c6) The Chernobyl nuclear disaster resulted in the release of large quantities of radioactive material into the atmosphere.
+  Top Source: Chernobyl disaster
+  Rationale : Evidence [3] explicitly states that the disaster triggered the release of radioactive contamination into the atmosphere and was the world's largest uncontrolled release of radioactivity.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__groq__c7) The Chernobyl nuclear disaster led to the immediate evacuation of approximately 350,000 people from the surrounding area.
+  Top Source: Chernobyl disaster
+  Rationale : The provided evidence does not mention the specific number of people evacuated (350,000) or the immediacy of the evacuation, only referencing the establishment of an exclusion zone and the involvement of over 500,000 personnel in the response.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__groq__c8) The Chernobyl nuclear disaster caused acute radiation sickness in plant workers.
+  Top Source: Deaths due to the Chernobyl disaster
+  Rationale : Evidence [1] confirms that approximately 30 people died from acute radiation syndrome (ARS) in the immediate aftermath of the disaster, and Evidence [3] identifies the personnel present at the plant as workers, supporting the claim that plant workers suffered from acute radiation sickness.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__groq__c9) The Chernobyl nuclear disaster caused acute radiation sickness in firefighters.
+  Top Source: Deaths due to the Chernobyl disaster
+  Rationale : The provided evidence mentions that approximately 30 people died from acute radiation syndrome but does not specify that these individuals were firefighters.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__groq__c10) The Chernobyl nuclear disaster resulted in 31 direct deaths.
+  Top Source: Chernobyl liquidators
+  Rationale : The evidence states that approximately 30 people died from immediate causes, which contradicts the specific claim of 31 direct deaths.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__groq__c11) Long-term health effects of the Chernobyl nuclear disaster included increased rates of thyroid cancer among exposed populations.
+  Top Source: Chernobyl disaster
+  Rationale : The provided evidence mentions general health effects and radiation-induced cancer but does not specifically state that thyroid cancer rates increased among exposed populations.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__groq__c12) Long-term health effects of the Chernobyl nuclear disaster included increased rates of other cancers among exposed populations.
+  Top Source: Chernobyl disaster
+  Rationale : The provided evidence discusses death tolls and general health effects but does not explicitly state that there were increased rates of 'other cancers' (non-thyroid) among exposed populations, only mentioning 'radiation induced cancer' in the context of total deaths.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (H5__groq__c13) The Chernobyl nuclear disaster is the worst nuclear power plant accident in history.
+  Top Source: Deaths due to the Chernobyl disaster
+  Rationale : Evidence [1] explicitly states that the Chernobyl disaster is "considered the worst nuclear disaster in history," and Evidence [2] confirms it is the "most destructive nuclear disaster."
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__groq__c14) The Chernobyl nuclear disaster prompted significant changes in nuclear safety standards worldwide.
+  Top Source: Chernobyl disaster
+  Rationale : The provided evidence describes the events, costs, and severity of the Chernobyl and Fukushima disasters but does not mention any resulting changes in nuclear safety standards.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__groq__c15) The Chernobyl nuclear disaster left a vast exclusion zone.
+  Top Source: Effects of the Chernobyl disaster
+  Rationale : The provided evidence discusses the release of radioactivity and the construction of the New Safe Confinement, but it does not mention the establishment of an exclusion zone.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (H5__groq__c16) The exclusion zone resulting from the Chernobyl nuclear disaster remains uninhabitable due to persistent contamination.
+  Top Source: Nuclear and radiation accidents and incidents
+  Rationale : The provided evidence only defines nuclear accidents and identifies Chernobyl as a major example, but it does not contain information regarding the current habitability or persistent contamination status of the exclusion zone.
+----------------------------------------------------------------------------
+
+run_id: S1__gemini | Topic: Plate tectonics | S=3, U=9 (Total=12)
+============================================================================
+[UNSUPPORTED] (S1__gemini__c1) Plate tectonics is driven by convection currents in the Earth's mantle.
+  Top Source: Plate tectonics
+  Rationale : The provided Wikipedia evidence does not mention convection currents in the Earth's mantle as the driving force of plate tectonics.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__gemini__c2) Convection currents in the Earth's mantle cause the rigid lithospheric plates to constantly move.
+  Top Source: Plate tectonics
+  Rationale : The provided evidence does not mention convection currents in the Earth's mantle causing lithospheric plates to move.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__gemini__c3) Rigid lithospheric plates interact at their boundaries by colliding, pulling apart, or sliding past one another.
+  Top Source: Outline of oceanography
+  Rationale : The provided evidence is merely an introductory outline of oceanography and does not contain any information about lithospheric plates or their interactions.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__gemini__c4) Plate interactions at boundaries generate immense geological stress.
+  Top Source: Olympic–Wallowa lineament
+  Rationale : The provided text excerpts do not mention plate interactions at boundaries generating immense geological stress.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__gemini__c5) Geological stress overcomes the frictional resistance along fault lines.
+  Top Source: Seismic magnitude scales
+  Rationale : None of the provided Wikipedia excerpts contain any information about geological stress or fault lines.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__gemini__c6) Rock suddenly breaks or slips when geological stress overcomes frictional resistance.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S1__gemini__c7) Rock breaking or slipping releases energy in the form of seismic waves.
+  Top Source: Earthquake
+  Rationale : Evidence [1] and [3] indicate that earthquakes, caused by energy release from movements on faults, result from a sudden release of energy that creates seismic waves.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__gemini__c8) Seismic waves are earthquakes.
+  Top Source: Seismic wave
+  Rationale : Evidence [1] states that seismic waves are mechanical waves that can result from earthquakes, meaning they are distinct phenomena rather than the earthquakes themselves.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__gemini__c9) Tectonic interactions at convergent and divergent boundaries facilitate the melting of mantle or crustal rock.
+  Top Source: Volcano
+  Rationale : The provided evidence mentions that volcanoes occur at converging and diverging tectonic plates, but it does not contain information about the melting of mantle or crustal rock.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S1__gemini__c10) Melting mantle or crustal rock generates magma.
+  Top Source: Plate tectonics
+  Rationale : Evidence [3] discusses partial melting of the mantle, and the general scientific understanding of magma formation involves melting mantle or crustal rocks.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__gemini__c11) Magma rises through the crust.
+  Top Source: Plate tectonics
+  Rationale : The provided text mentions what magma is and where it is found, but it does not state that magma rises through the crust.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S1__gemini__c12) Magma erupts as volcanoes.
+  Top Source: Volcano
+  Rationale : Evidence [1] states that a volcano allows hot lava and other materials to escape from a magma chamber, which describes the eruption of magma as volcanoes.
+----------------------------------------------------------------------------
+
+run_id: S1__groq | Topic: Plate tectonics | S=5, U=9 (Total=14)
+============================================================================
+[SUPPORTED  ] (S1__groq__c1) Plate tectonics drives geological activity through the continuous movement of Earth's lithospheric plates.
+  Top Source: Plate tectonics
+  Rationale : Evidence [1] explicitly states that plate tectonics is the theory that Earth's lithosphere comprises tectonic plates that have been moving, which supports the claim that the movement of these plates drives the geological activity described as tectonics.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__groq__c2) Earth's lithospheric plates are propelled by mantle convection currents.
+  Top Source: North American plate
+  Rationale : The provided evidence discusses the North American plate, oceanography, and seismic velocity structure, but does not mention mantle convection currents or the mechanism propelling lithospheric plates.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S1__groq__c3) At convergent boundaries, tectonic plates collide.
+  Top Source: Convergent boundary
+  Rationale : Evidence [1] explicitly states that a convergent boundary is an area where lithospheric plates collide, and Evidence [2] confirms that at convergent boundaries, plates move toward each other and collide.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S1__groq__c4) At convergent boundaries, one tectonic plate subducts beneath another.
+  Top Source: List of tectonic plate interactions
+  Rationale : Evidence [3] explicitly states that at a convergent boundary, one plate slides beneath the other in a process known as subduction.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__groq__c5) At divergent boundaries, tectonic plates pull apart.
+  Top Source: Tectonics
+  Rationale : The provided evidence defines tectonics and lists plate boundaries but does not contain information about the specific movement of plates at divergent boundaries.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S1__groq__c6) At transform boundaries, tectonic plates slide horizontally past each other.
+  Top Source: Outline of plate tectonics
+  Rationale : Evidence [3] explicitly states that at a transform boundary, the motion is predominantly horizontal.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__groq__c7) Interactions between tectonic plates generate immense friction within the crust.
+  Top Source: Europa (moon)
+  Rationale : The provided evidence discusses Europa, seas, and oceans, but contains no information regarding tectonic plates or friction within the crust.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__groq__c8) Interactions between tectonic plates generate elastic stress within the crust.
+  Top Source: Subduction
+  Rationale : The provided evidence describes subduction, oceanic trenches, and the definition of earthquakes, but does not explicitly state that tectonic plate interactions generate elastic stress within the crust.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__groq__c9) Elastic stress within the crust accumulates until it exceeds the rock's strength.
+  Top Source: Europa (moon)
+  Rationale : The provided evidence discusses Europa, the Cascadia subduction zone, and water, but contains no information regarding elastic stress accumulation in the crust or rock strength.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__groq__c10) The accumulation of elastic stress exceeding rock strength results in a sudden energy release as an earthquake.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__groq__c11) Volcanic activity primarily occurs where tectonic plates diverge.
+  Top Source: Volcano
+  Rationale : The evidence states that volcanoes are found where plates are diverging OR converging, and does not claim that activity primarily occurs at divergent boundaries.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__groq__c12) Volcanic activity primarily occurs where tectonic plates converge.
+  Top Source: Andean Volcanic Belt
+  Rationale : The evidence states that volcanoes are found where plates are diverging OR converging, which contradicts the claim that volcanic activity *primarily* occurs where they converge.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S1__groq__c13) Magma from the mantle rises through the weakened crust where tectonic plates diverge or converge.
+  Top Source: Magmatism along strike-slip faults
+  Rationale : The evidence discusses magmatism along strike-slip faults and transform boundaries, but does not state that magma rises through weakened crust where plates diverge or converge.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S1__groq__c14) Magma from the mantle erupts at the surface where tectonic plates diverge or converge.
+  Top Source: Mantle plume
+  Rationale : Evidence [3] explicitly states that volcanoes, which are vents allowing magma to escape, are most often found where tectonic plates are diverging or converging.
+----------------------------------------------------------------------------
+
+run_id: S2__gemini | Topic: Photosynthesis | S=6, U=10 (Total=16)
+============================================================================
+[SUPPORTED  ] (S2__gemini__c1) Photosynthesis is a biochemical process.
+  Top Source: Photosynthesis
+  Rationale : Evidence [1] describes photosynthesis as a system of biological processes that convert light energy into chemical energy, and evidence [3] explicitly mentions a 'biochemical appendance of the photosynthetic machinery'.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__gemini__c2) Photosynthesis converts light energy into chemical energy.
+  Top Source: Artificial photosynthesis
+  Rationale : Evidence [2] explicitly states that photosynthesis is a biological process by which organisms convert light energy into chemical energy.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__gemini__c3) Plants use photosynthesis.
+  Top Source: Evolution of photosynthesis
+  Rationale : Evidence [2] and [3] explicitly state that plants use photosynthesis (specifically oxygenic photosynthesis).
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c4) The main inputs of photosynthesis are carbon dioxide, water, and sunlight.
+  Top Source: Photosynthesis
+  Rationale : While the evidence mentions sunlight and water, it does not explicitly state that carbon dioxide, water, and sunlight are the main inputs of photosynthesis.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c5) The first stage of photosynthesis is known as the light-dependent reactions.
+  Top Source: Photosynthesis
+  Rationale : The provided evidence mentions light-dependent reactions but does not state that they are the first stage of photosynthesis.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c6) During the light-dependent reactions, chlorophyll absorbs sunlight.
+  Top Source: Anoxygenic photosynthesis
+  Rationale : While the evidence mentions chlorophyll absorbs light energy and photosynthesis uses sunlight, it does not specifically mention the 'light-dependent reactions'.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c7) Chlorophyll uses sunlight to split water molecules.
+  Top Source: Photosynthesis
+  Rationale : The provided evidence does not mention chlorophyll using sunlight to split water molecules.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__gemini__c8) The splitting of water molecules releases oxygen as a byproduct.
+  Top Source: Photosynthesis
+  Rationale : Evidence [1] explicitly states that oxygenic photosynthesis is a process that releases oxygen as a byproduct of water splitting.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c9) The light-dependent reactions generate ATP and NADPH.
+  Top Source: Photosynthesis
+  Rationale : The provided evidence does not mention light-dependent reactions, ATP, or NADPH.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c10) The second stage of photosynthesis is called carbon fixation.
+  Top Source: Photosynthesis
+  Rationale : The provided evidence does not mention the stages of photosynthesis or state that the second stage is called carbon fixation.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c11) Carbon fixation is also called the Calvin cycle.
+  Top Source: Calvin cycle
+  Rationale : While the Calvin cycle is a form of carbon fixation, carbon fixation itself encompasses other pathways (such as C4 and CAM) and is not synonymous with the Calvin cycle.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c12) During carbon fixation, the plant uses the ATP and NADPH produced earlier.
+  Top Source: C4 carbon fixation
+  Rationale : The provided evidence does not mention the use of ATP and NADPH during carbon fixation.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c13) Carbon fixation converts carbon dioxide from the air into glucose.
+  Top Source: Carbon dioxide
+  Rationale : The provided evidence mentions that photosynthesis converts carbon dioxide to carbohydrates, but it does not explicitly mention carbon fixation converting carbon dioxide into glucose.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__gemini__c14) The outputs of the entire photosynthesis process are glucose and oxygen.
+  Top Source: Respiratory system
+  Rationale : The provided evidence texts do not contain any information about photosynthesis or its outputs.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__gemini__c15) The plant uses glucose for food and growth.
+  Top Source: Photosynthesis
+  Rationale : Evidence [3] states that plants synthesize glucose and use it to make cellulose for cell walls and to replenish ATP for energy, supporting the claim that it is used for food and growth.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__gemini__c16) Oxygen is released into the atmosphere during photosynthesis.
+  Top Source: Photosynthesis
+  Rationale : Evidence [1] explicitly states that oxygenic photosynthesis is a process that releases oxygen as a byproduct and plays a critical role in maintaining the oxygen content of the Earth's atmosphere.
+----------------------------------------------------------------------------
+
+run_id: S2__groq | Topic: Photosynthesis | S=10, U=12 (Total=22)
+============================================================================
+[UNSUPPORTED] (S2__groq__c1) Photosynthesis begins with light-dependent reactions in the thylakoid membranes.
+  Top Source: Photosynthesis
+  Rationale : The provided evidence does not explicitly state that photosynthesis begins with light-dependent reactions, nor does it define the specific sequence of steps (light-dependent vs. light-independent) required to support the claim.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c2) Chlorophyll absorbs sunlight during the light-dependent reactions of Photosynthesis.
+  Top Source: Anoxygenic photosynthesis
+  Rationale : The evidence confirms that chlorophyll is a pigment involved in photosynthesis that allows plants to absorb energy from light, which is typically from sunlight.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c3) Chlorophyll splits water molecules during the light-dependent reactions of Photosynthesis.
+  Top Source: Photosynthesis
+  Rationale : The provided evidence mentions that photosynthesis involves water splitting but does not explicitly state that chlorophyll is the agent responsible for splitting water molecules during the light-dependent reactions.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c4) Photosynthesis releases oxygen as a byproduct of the light-dependent reactions.
+  Top Source: Photosynthesis
+  Rationale : The evidence states that oxygen is released as a byproduct of water splitting and that the Hill reaction is light-driven, but it does not explicitly use the term 'light-dependent reactions' to categorize this process.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c5) Photosynthesis generates ATP during the light-dependent reactions.
+  Top Source: Anoxygenic photosynthesis
+  Rationale : The provided evidence states that the Calvin cycle uses ATP produced by the light-dependent reactions, but it does not explicitly state that the light-dependent reactions themselves generate ATP.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c6) Photosynthesis generates NADPH during the light-dependent reactions.
+  Top Source: Anoxygenic photosynthesis
+  Rationale : The provided evidence does not mention NADPH or the specific light-dependent reactions where it is generated.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c7) ATP and NADPH are energy carriers generated during Photosynthesis.
+  Top Source: Anoxygenic photosynthesis
+  Rationale : Evidence [3] explicitly states that the Calvin cycle uses the chemical energy of ATP and the reducing power of NADPH from the light-dependent reactions, confirming they are generated during photosynthesis.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c8) ATP and NADPH power the Calvin cycle in Photosynthesis.
+  Top Source: Calvin cycle
+  Rationale : Evidence [1] explicitly states that the Calvin cycle uses the chemical energy of ATP and the reducing power of NADPH to produce sugars.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c9) The Calvin cycle in Photosynthesis occurs in the stroma.
+  Top Source: Calvin cycle
+  Rationale : Evidence [1] explicitly states that in plants, the reactions of the Calvin cycle occur in the stroma.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c10) The Calvin cycle in Photosynthesis fixes carbon dioxide from the atmosphere into organic molecules.
+  Top Source: Anoxygenic photosynthesis
+  Rationale : The provided evidence describes photosynthesis generally as converting light energy and carbon dioxide into organic compounds, but it does not mention the Calvin cycle specifically.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c11) Carbon is converted into glucose through a series of enzymatic steps in Photosynthesis.
+  Top Source: Gluconeogenesis
+  Rationale : The provided evidence discusses gluconeogenesis, the pentose phosphate pathway, and the mevalonate pathway, but does not mention photosynthesis or the conversion of carbon into glucose via that process.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c12) Carbon is converted into other sugars through a series of enzymatic steps in Photosynthesis.
+  Top Source: Biological carbon fixation
+  Rationale : The provided evidence discusses carbon fixation, the citric acid cycle, and gluconeogenesis, but does not contain information about carbon being converted into other sugars through enzymatic steps specifically within photosynthesis.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c13) Glucose serves as the plant's primary energy source from Photosynthesis.
+  Top Source: Glucose
+  Rationale : The evidence states that glucose is used to replenish ATP, which is the molecule cells use to store energy, but it does not explicitly identify glucose itself as the 'primary energy source' for the plant.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c14) Other sugars serve as the plant's primary energy source from Photosynthesis.
+  Top Source: Primary nutritional groups
+  Rationale : The evidence states that plants produce sugars from sunlight via photosynthesis, but it does not claim that 'other sugars' are the primary energy source; rather, the energy source is sunlight and the product is sugars.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c15) Sunlight is a main input for Photosynthesis.
+  Top Source: Artificial photosynthesis
+  Rationale : Evidence [2] explicitly states that photosynthesis involves converting light energy, typically from sunlight, into chemical energy.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c16) Water is a main input for Photosynthesis.
+  Top Source: Artificial photosynthesis
+  Rationale : Evidence [2] explicitly states that photosynthesis involves the splitting of water, identifying it as a key component of the process.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c17) Carbon dioxide is a main input for Photosynthesis.
+  Top Source: Photosynthesis
+  Rationale : The provided evidence describes photosynthesis as converting light energy into chemical energy and mentions carbon fixation in C4 plants, but it does not explicitly state that carbon dioxide is an input or reactant in the process.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c18) Glucose is a primary output of Photosynthesis.
+  Top Source: Photosynthesis
+  Rationale : Evidence [2] explicitly states that photosynthesis produces glucose and oxygen.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S2__groq__c19) Oxygen is a primary output of Photosynthesis.
+  Top Source: Photosynthesis
+  Rationale : The evidence explicitly describes oxygen as a 'byproduct' of photosynthesis, whereas the claim asserts it is a 'primary output', which is not supported by the provided text.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c20) Photosynthesis sustains plant life.
+  Top Source: Photosynthesis
+  Rationale : Evidence [1] states that photosynthesis converts light energy into chemical energy necessary to fuel the metabolism of autotrophic organisms such as most plants, which directly supports the claim that it sustains plant life.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c21) Photosynthesis provides the base energy for most ecosystems on Earth.
+  Top Source: Evolution of photosynthesis
+  Rationale : Evidence [2] explicitly states that photosynthesis supplies most of the biological energy necessary for complex life on Earth, which supports the claim that it provides the base energy for most ecosystems.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S2__groq__c22) Photosynthesis provides the base oxygen for most ecosystems on Earth.
+  Top Source: Photosynthesis
+  Rationale : The evidence explicitly states that photosynthesis plays a critical role in producing and maintaining the oxygen content of the Earth's atmosphere, which supports the claim that it provides the base oxygen for ecosystems.
+----------------------------------------------------------------------------
+
+run_id: S3__gemini | Topic: Lithium-ion battery | S=1, U=9 (Total=10)
+============================================================================
+[UNSUPPORTED] (S3__gemini__c1) A lithium-ion battery generates electricity through the movement of lithium ions between a positive electrode (cathode) and a negative electrode (anode).
+  Top Source: Research in lithium-ion batteries
+  Rationale : The provided evidence texts do not contain any information explaining how a lithium-ion battery generates electricity.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__gemini__c2) During discharging, lithium ions travel from the anode to the cathode.
+  Top Source: Lithium metal battery
+  Rationale : The provided evidence does not mention the direction of travel for lithium ions during discharging.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__gemini__c3) During discharging, lithium ions travel through a liquid electrolyte.
+  Top Source: Lithium-ion battery
+  Rationale : The provided evidence mentions the presence of an electrolyte in lithium-ion batteries, but it does not state that lithium ions travel through a liquid electrolyte during discharging.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__gemini__c4) The liquid electrolyte blocks electrons.
+  Top Source: Lithium-ion battery
+  Rationale : The provided evidence does not contain any information about liquid electrolytes or their ability to block electrons.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__gemini__c5) During discharging, electrons flow through an external circuit.
+  Top Source: Lithium-ion battery
+  Rationale : The provided Wikipedia evidence does not contain any information about electrons flowing through an external circuit during discharging.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S3__gemini__c6) The flow of electrons through an external circuit powers a device.
+  Top Source: Lithium-ion battery
+  Rationale : Evidence [2] states that when a battery is connected to an external electric load, negatively charged electrons flow through the circuit and deliver energy to the external circuit as electrical energy.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__gemini__c7) During charging, an external power source reverses the discharging process.
+  Top Source: Sodium-ion battery
+  Rationale : The provided text does not contain information about the charging process or reversing the discharging process using an external power source.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__gemini__c8) During charging, an external power source drives the lithium ions back through the electrolyte from the cathode to the anode.
+  Top Source: Fuel cell
+  Rationale : The provided Wikipedia evidence does not mention lithium-ion batteries, charging, anodes, cathodes, or electrolytes.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__gemini__c9) The electrolyte facilitates the internal transport of ions.
+  Top Source: Lithium–sulfur battery
+  Rationale : The provided evidence does not mention electrolytes or their function in ion transport.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__gemini__c10) The external circuit provides the pathway for the flow of balancing electrical current.
+  Top Source: Lithium-ion battery
+  Rationale : The provided text snippets do not contain any information about an external circuit providing a pathway for balancing electrical current.
+----------------------------------------------------------------------------
+
+run_id: S3__groq | Topic: Lithium-ion battery | S=0, U=12 (Total=12)
+============================================================================
+[UNSUPPORTED] (S3__groq__c1) A lithium-ion battery stores energy by moving lithium ions between a positive cathode and a negative anode.
+  Top Source: Supercapacitor
+  Rationale : The provided evidence discusses supercapacitors and their properties, but contains no information regarding lithium-ion batteries or their mechanism of storing energy.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c2) A lithium-ion battery moves lithium ions through a non-conductive electrolyte.
+  Top Source: Sodium-ion battery
+  Rationale : The provided evidence does not mention the electrolyte or its conductivity properties for lithium-ion batteries.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c3) During discharge, lithium ions in a lithium-ion battery migrate from the anode to the cathode.
+  Top Source: Lithium-ion battery
+  Rationale : The provided evidence describes the general definition and history of lithium-ion batteries but does not specify the direction of ion migration during discharge.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c4) During discharge, electrons in a lithium-ion battery flow through the external circuit to power a device.
+  Top Source: Lithium-ion battery
+  Rationale : The provided evidence describes the general definition, history, and chemistry of lithium-ion, lithium-sulfur, and lithium-air batteries, but it does not explicitly state the mechanism of electron flow through the external circuit during discharge.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c5) The flow of electrons through the external circuit during discharge creates an electrical current.
+  Top Source: Lithium-ion battery
+  Rationale : The provided evidence discusses battery types and general energy storage but does not explicitly state that the flow of electrons through the external circuit creates an electrical current.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c6) The electrolyte in a lithium-ion battery acts as a medium that allows ionic conduction.
+  Top Source: Lithium-ion battery
+  Rationale : The provided evidence does not mention the electrolyte or its function in a lithium-ion battery.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c7) The electrolyte in a lithium-ion battery prevents direct electron transfer between the electrodes.
+  Top Source: Lithium-ion battery
+  Rationale : The provided evidence lists the electrolyte as a component but does not describe its function or state that it prevents direct electron transfer between electrodes.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c8) Direct electron transfer between the electrodes in a lithium-ion battery would cause a short circuit.
+  Top Source: Lithium-ion battery
+  Rationale : The provided evidence does not mention short circuits or the specific consequences of direct electron transfer between electrodes in a lithium-ion battery.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c9) When charging, an external power source reverses the discharge process in a lithium-ion battery.
+  Top Source: Sodium-ion battery
+  Rationale : The provided evidence defines rechargeable batteries and mentions lithium-ion batteries as a type, but it does not contain specific information about the mechanism of charging or whether an external power source reverses the discharge process.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c10) When charging, an external power source forces lithium ions back to the anode in a lithium-ion battery.
+  Top Source: Ion thruster
+  Rationale : The provided evidence discusses ion thrusters, fusion power, and alkali metals, but contains no information regarding the internal mechanisms of lithium-ion batteries or the movement of ions during charging.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c11) When charging, electrons in a lithium-ion battery follow the ions via the external circuit.
+  Top Source: Lithium–air battery
+  Rationale : The provided evidence describes the general definition and history of lithium-ion batteries but does not contain specific details about the direction of electron flow relative to ions during the charging process.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S3__groq__c12) The reversible movement of ions and electrons enables a lithium-ion battery to store and release energy repeatedly.
+  Top Source: Supercapacitor
+  Rationale : The provided evidence discusses supercapacitors, general metal properties, and 2013 scientific events, but contains no information regarding the specific mechanism of lithium-ion batteries or the movement of ions and electrons.
+----------------------------------------------------------------------------
+
+run_id: S4__gemini | Topic: Backpropagation | S=2, U=10 (Total=12)
+============================================================================
+[SUPPORTED  ] (S4__gemini__c1) Backpropagation trains a neural network.
+  Top Source: Backpropagation
+  Rationale : Evidence [1] explicitly states that backpropagation is a method commonly used for training a neural network.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c2) Backpropagation trains a neural network by iteratively minimizing the difference between predicted and actual outputs.
+  Top Source: Convolutional neural network
+  Rationale : The provided evidence does not mention backpropagation or how neural networks are trained.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c3) Backpropagation first performs a forward pass.
+  Top Source: Backpropagation
+  Rationale : The provided evidence does not mention the operational steps of backpropagation, such as performing a forward pass.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c4) Backpropagation pushes input data through the neural network's layers to generate a prediction.
+  Top Source: Spiking neural network
+  Rationale : The provided evidence does not mention backpropagation or how input data is pushed through neural network layers to generate a prediction.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c5) Backpropagation computes the error using a loss function.
+  Top Source: Backpropagation
+  Rationale : The provided evidence does not mention loss functions or how backpropagation computes errors.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c6) Backpropagation uses calculus in a backward pass.
+  Top Source: Multilayer perceptron
+  Rationale : The provided evidence does not mention backpropagation or its use of calculus in a backward pass.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c7) Backpropagation specifically uses the chain rule in a backward pass.
+  Top Source: Backpropagation
+  Rationale : The provided evidence does not mention the chain rule or backward pass in relation to backpropagation.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c8) Backpropagation computes the gradient of the loss with respect to each weight in a backward pass.
+  Top Source: Backpropagation
+  Rationale : The provided evidence mentions that backpropagation is a gradient computation method used for training neural networks, but it does not contain the specific detail that it computes the gradient of the loss with respect to each weight in a backward pass.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c9) Backpropagation determines how much each parameter contributed to the error.
+  Top Source: Convolutional neural network
+  Rationale : The provided evidence does not mention backpropagation or how parameters contribute to errors.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c10) An optimizer updates the weights in the opposite direction of the gradients.
+  Top Source: Gradient descent
+  Rationale : The provided evidence does not contain information about how optimizers update weights relative to gradients.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S4__gemini__c11) The optimizer uses an algorithm like gradient descent to update the weights.
+  Top Source: Gradient descent
+  Rationale : The evidence describes gradient descent as an optimization algorithm and backpropagation as a method for computing parameter updates in neural networks.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__gemini__c12) Repeating the training cycle across many training examples gradually improves the neural network's accuracy.
+  Top Source: Glossary of artificial intelligence
+  Rationale : The provided evidence is merely a glossary introductory description and does not contain any information about training neural networks.
+----------------------------------------------------------------------------
+
+run_id: S4__groq | Topic: Backpropagation | S=1, U=14 (Total=15)
+============================================================================
+[UNSUPPORTED] (S4__groq__c1) Backpropagation begins with a forward pass.
+  Top Source: Geoffrey Hinton
+  Rationale : The provided evidence defines deep learning and neural networks but does not describe the specific steps of the backpropagation algorithm or mention that it begins with a forward pass.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c2) During the forward pass of Backpropagation, input data propagates through the network layers.
+  Top Source: Backpropagation
+  Rationale : The provided evidence defines backpropagation as a gradient computation method and describes other network types, but does not explicitly state that input data propagates through layers during the forward pass.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c3) The forward pass of Backpropagation produces a prediction.
+  Top Source: Backpropagation
+  Rationale : The provided evidence defines backpropagation as a gradient computation method for training and does not mention the forward pass or its role in producing predictions.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c4) The prediction produced by the forward pass of Backpropagation is compared to the true label.
+  Top Source: Convolutional neural network
+  Rationale : The provided evidence discusses CNNs, AI, and GANs generally, but does not mention backpropagation, forward passes, or the specific process of comparing predictions to true labels.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c5) The comparison between the prediction and the true label in Backpropagation calculates a loss value.
+  Top Source: Convolutional neural network
+  Rationale : The provided evidence discusses convolutional neural networks, stock market prediction, and logistic regression, but contains no information regarding backpropagation or the calculation of loss values.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S4__groq__c6) Backpropagation computes the gradient of the loss with respect to each weight.
+  Top Source: Backpropagation
+  Rationale : Evidence [1] identifies backpropagation as a gradient computation method for parameter updates, and Evidence [3] explicitly states that weights are updated proportional to their partial derivative of the loss function, confirming that the method computes the gradient of the loss with respect to the weights.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c7) Backpropagation applies the chain rule of calculus to compute the gradient of the loss with respect to each weight.
+  Top Source: Recurrent neural network
+  Rationale : The provided evidence defines RNNs, MLPs, and neural networks generally, but does not mention backpropagation or the chain rule.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c8) Backpropagation propagates error signals backward from the output layer to the input layer.
+  Top Source: Backpropagation
+  Rationale : The provided evidence defines backpropagation as a gradient computation method for parameter updates but does not explicitly state that it propagates error signals backward from the output layer to the input layer.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c9) The gradients computed by Backpropagation indicate the direction by which each weight should be adjusted to minimize the loss.
+  Top Source: Deep learning
+  Rationale : The provided evidence defines deep learning, neural networks, and capsule networks but does not mention backpropagation or the specific role of gradients in minimizing loss.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c10) The gradients computed by Backpropagation indicate the magnitude by which each weight should be adjusted to minimize the loss.
+  Top Source: Deep learning
+  Rationale : The provided evidence discusses general deep learning concepts and MRI artifacts, but contains no information about backpropagation or how gradients are used to adjust weights.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c11) An optimization algorithm updates the weights in Backpropagation.
+  Top Source: Backpropagation
+  Rationale : The evidence states that backpropagation is a gradient computation method used for computing parameter updates, but it does not explicitly state that an optimization algorithm is the entity that updates the weights; rather, backpropagation computes the gradients used by an optimizer.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c12) Stochastic gradient descent is an example of an optimization algorithm used in Backpropagation.
+  Top Source: Stochastic gradient descent
+  Rationale : The provided evidence defines stochastic gradient descent as an optimization method and backpropagation as a gradient computation method, but it does not explicitly state that stochastic gradient descent is used in or is an example of an algorithm used in backpropagation.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c13) The optimization algorithm in Backpropagation updates weights by subtracting a fraction of the computed gradients from their current values.
+  Top Source: Boltzmann machine
+  Rationale : The provided evidence discusses Boltzmann machines and their learning mode but does not mention backpropagation or the specific weight update rule involving gradients.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c14) The iterative process of Backpropagation refines the network's parameters over multiple epochs.
+  Top Source: (none)
+  Rationale : No Wikipedia evidence retrieved.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S4__groq__c15) The iterative process of Backpropagation gradually reduces the prediction error.
+  Top Source: Neural network (machine learning)
+  Rationale : The provided evidence discusses neural networks, logistic regression, and stochastic gradient descent, but does not mention backpropagation or explicitly state that it reduces prediction error.
+----------------------------------------------------------------------------
+
+run_id: S5__gemini | Topic: Greenhouse effect | S=8, U=2 (Total=10)
+============================================================================
+[SUPPORTED  ] (S5__gemini__c1) Incoming solar radiation from the sun passes through Earth's atmosphere.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] states that 'the Sun emits shortwave radiation (sunlight) that passes through greenhouse gases to heat the Earth's surface,' confirming that incoming solar radiation passes through the atmosphere.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__gemini__c2) Incoming solar radiation from the sun warms Earth's surface.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] explicitly states that the Sun emits shortwave radiation that passes through greenhouse gases to heat the Earth's surface.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__gemini__c3) The warmed surface of Earth radiates energy back upward as infrared thermal radiation.
+  Top Source: Greenhouse effect
+  Rationale : The evidence states that the warmed Earth emits longwave or infrared radiation from its surface.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__gemini__c4) Greenhouse gases are present in Earth's atmosphere.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] and [3] explicitly mention greenhouse gases present in Earth's atmosphere.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__gemini__c5) Greenhouse gases include carbon dioxide and water vapor.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] and [3] indicate that carbon dioxide is a greenhouse gas, and Evidence [1] and [2] describe water vapor as a gas in the atmosphere that absorbs longwave radiation associated with the greenhouse effect.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__gemini__c6) Greenhouse gases absorb a significant portion of outgoing infrared radiation.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] states that Earth's surface emits longwave radiation that is mostly absorbed by greenhouse gases, and Evidence [3] clarifies that longwave radiation is in the infrared portion of the spectrum.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S5__gemini__c7) Greenhouse gases re-emit the absorbed energy in all directions.
+  Top Source: Greenhouse effect
+  Rationale : The provided evidence does not mention greenhouse gases re-emitting absorbed energy in all directions.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__gemini__c8) Greenhouse gases re-emit energy back toward Earth.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] states that the Earth's surface emits longwave radiation that is absorbed by greenhouse gases, preventing the planet from losing heat to space.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S5__gemini__c9) The trapping and downward redirection of heat results in the natural warming of Earth's surface.
+  Top Source: Carbon dioxide in the atmosphere of Earth
+  Rationale : The provided evidence does not mention the trapping and downward redirection of heat or the natural warming of Earth's surface.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__gemini__c10) The natural warming of Earth's surface makes Earth habitable.
+  Top Source: Runaway greenhouse effect
+  Rationale : Evidence [2] and [3] indicate that Earth's surface is heated by the greenhouse effect trapping solar radiation, which allows the planet to maintain surface temperatures capable of supporting liquid water (making it habitable).
+----------------------------------------------------------------------------
+
+run_id: S5__groq | Topic: Greenhouse effect | S=8, U=5 (Total=13)
+============================================================================
+[SUPPORTED  ] (S5__groq__c1) Incoming solar radiation passes through the atmosphere.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] explicitly states that the Sun emits shortwave radiation (sunlight) that passes through greenhouse gases to heat the Earth's surface, confirming that incoming solar radiation passes through the atmosphere.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__groq__c2) Incoming solar radiation is absorbed by Earth's surface.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] explicitly states that the Sun emits shortwave radiation that passes through greenhouse gases to heat the Earth's surface, confirming that incoming solar radiation is absorbed by the surface.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__groq__c3) The absorption of incoming solar radiation by Earth's surface causes the surface to warm.
+  Top Source: Runaway greenhouse effect
+  Rationale : Evidence [2] explicitly states that the Sun emits shortwave radiation that passes through greenhouse gases to heat the Earth's surface, confirming that solar radiation absorption causes surface warming.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S5__groq__c4) The warmed Earth's surface emits energy back into the atmosphere as infrared thermal radiation.
+  Top Source: Runaway greenhouse effect
+  Rationale : The provided evidence does not explicitly state that the warmed Earth's surface emits energy back into the atmosphere as infrared thermal radiation; it only defines thermal radiation generally and discusses the balance of energy in Earth's budget without specifying the mechanism of surface-to-atmosphere emission.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S5__groq__c5) Carbon dioxide is a greenhouse gas.
+  Top Source: Greenhouse effect
+  Rationale : The provided evidence defines greenhouse gases and the greenhouse effect but does not explicitly identify carbon dioxide as a greenhouse gas.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__groq__c6) Water vapor is a greenhouse gas.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [3] explicitly refers to water vapor as a greenhouse gas in the context of the runaway greenhouse effect.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__groq__c7) Greenhouse gases absorb outgoing infrared radiation from the Earth's surface.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] and [3] explicitly state that greenhouse gases absorb the longwave radiation emitted by the Earth's surface.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S5__groq__c8) Greenhouse gases re-emit absorbed infrared radiation in all directions.
+  Top Source: Greenhouse effect
+  Rationale : The provided evidence describes the absorption of radiation by greenhouse gases and the general nature of thermal radiation, but it does not explicitly state that the re-emitted radiation is directed in all directions.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S5__groq__c9) Greenhouse gases re-emit absorbed infrared radiation back toward the Earth's surface.
+  Top Source: Greenhouse effect
+  Rationale : The provided evidence states that greenhouse gases absorb longwave radiation and reduce the rate of cooling, but it does not explicitly state that they re-emit this radiation back toward the Earth's surface.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__groq__c10) The re-emission of infrared radiation by greenhouse gases traps heat within the lower atmosphere.
+  Top Source: Runaway greenhouse effect
+  Rationale : Evidence [2] explicitly states that greenhouse gases absorb longwave radiation emitted by the Earth's surface, which reduces the rate of cooling and traps heat, supporting the claim.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__groq__c11) The trapping of heat by greenhouse gases prevents heat from escaping directly into space.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] explicitly states that the greenhouse effect occurs when heat-trapping gases prevent the planet from losing heat to space.
+----------------------------------------------------------------------------
+[SUPPORTED  ] (S5__groq__c12) The Earth's surface is maintained at a significantly higher temperature due to greenhouse gases.
+  Top Source: Greenhouse effect
+  Rationale : Evidence [1] explicitly states that the greenhouse effect, caused by heat-trapping gases, prevents heat loss and raises the Earth's surface temperature.
+----------------------------------------------------------------------------
+[UNSUPPORTED] (S5__groq__c13) The lower atmosphere is maintained at a significantly higher temperature due to greenhouse gases.
+  Top Source: Greenhouse effect
+  Rationale : The evidence states that greenhouse gases raise the surface temperature by trapping heat, but it does not explicitly state that the lower atmosphere is maintained at a significantly higher temperature due to these gases.
+----------------------------------------------------------------------------

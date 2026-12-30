@@ -1,0 +1,486 @@
+HUMAN FACTUALITY REVIEW (40 CLAIMS)
+Verdicts: SUPPORTED | UNSUPPORTED
+Issues: none | retrieval_miss | over_correction
+========================================================================
+
+[1/40] claim_id: H5__gemini__c8 | run_id: H5__gemini
+Category: historical_event | Topic: Chernobyl nuclear disaster | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The immediate aftermath of the Chernobyl nuclear disaster caused acute radiation sickness among emergency workers.
+Top Evidence Title: Deaths due to the Chernobyl disaster
+Top Evidence Snippet: The Chernobyl disaster, considered the worst nuclear disaster in history, occurred on 26 April 1986 at the Chernobyl Nuclear Power Plant in the Ukrainian Soviet Socialist Republic, then part of the Soviet Union, now in Ukraine. From 1986 onward, the total death toll of the disaster has lacked consensus; as peer-reviewed medical journal The Lancet and other sources have noted, it remains contested. There is consensus that a total of approximately 30 people died from immediate blast trauma and acute radiation syndrome (ARS) in the seconds to months after the disaster respectively, with 60 in total in the decades since, inclusive of later radiation induced cancer. However, there is considerable debate concerning the accurate number of projected deaths that have yet to occur due to the disaster's long-term health effects; long-term death estimates range from 4,000 up to 9,000 for the most ex
+LLM Verdict: SUPPORTED
+LLM Rationale: The evidence confirms that individuals, including those responding to the disaster, died from acute radiation syndrome in the months following the event.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: ARS deaths in the immediate aftermath/months following Chernobyl are well-established and backed by the snippet.
+------------------------------------------------------------------------
+
+[2/40] claim_id: S1__gemini__c3 | run_id: S1__gemini
+Category: scientific_concept | Topic: Plate tectonics | Provider: gemini (gemini-3.5-flash-lite)
+Claim: Rigid lithospheric plates interact at their boundaries by colliding, pulling apart, or sliding past one another.
+Top Evidence Title: Outline of oceanography
+Top Evidence Snippet: The following outline is provided as an overview of and introduction to Oceanography.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence is merely an introductory outline of oceanography and does not contain any information about lithospheric plates or their interactions.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: True tectonic plate boundary motion; retrieved snippet is an unrelated oceanography outline.
+------------------------------------------------------------------------
+
+[3/40] claim_id: B5__gemini__c1 | run_id: B5__gemini
+Category: biography | Topic: Fritz Haber | Provider: gemini (gemini-3.5-flash-lite)
+Claim: Fritz Haber was a German chemist.
+Top Evidence Title: Fritz Haber
+Top Evidence Snippet: Fritz Jakob Haber was a German chemist who received the Nobel Prize in Chemistry in 1918 for his invention of the Haber–Bosch process, a method used in industry to synthesize ammonia from nitrogen gas and hydrogen gas. This invention is important for the large-scale synthesis of fertilizers and explosives. It is estimated that a third of annual global food production uses ammonia from the Haber–Bosch process, and that this food supports nearly half the world's population. For this work, Haber has been called one of the most important scientists and industrial chemists in human history. Haber also, along with Max Born, proposed the Born–Haber cycle as a method for evaluating the lattice energy of an ionic solid.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [1] explicitly states that Fritz Haber was a German chemist.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Directly supported by the Fritz Haber snippet.
+------------------------------------------------------------------------
+
+[4/40] claim_id: B2__groq__c9 | run_id: B2__groq
+Category: biography | Topic: Nikola Tesla | Provider: groq (qwen/qwen3.8-27b)
+Claim: Nikola Tesla held a patent for early radio technology.
+Top Evidence Title: Nikola Tesla
+Top Evidence Snippet: Nikola Tesla was a Serbian-American engineer, futurist, and inventor. He is known for his contributions to the design of the modern alternating current (AC) electricity supply system.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence discusses Tesla's contributions to AC electricity and the Tesla coil, but does not mention radio technology or any patents related to it.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: Tesla's early radio/wireless patents are well-known; top snippet only covers general AC/Tesla coil context.
+------------------------------------------------------------------------
+
+[5/40] claim_id: B2__groq__c1 | run_id: B2__groq
+Category: biography | Topic: Nikola Tesla | Provider: groq (qwen/qwen3.8-27b)
+Claim: Nikola Tesla was a Serbian-American inventor.
+Top Evidence Title: Belgrade Nikola Tesla Airport
+Top Evidence Snippet: Belgrade Nikola Tesla Airport, or Belgrade Airport, is an international airport serving Belgrade, Serbia. It is the largest and the busiest airport in Serbia, situated 18 km (11 mi) west of downtown Belgrade near the suburb of Surčin, surrounded by fertile lowlands. It is operated by Vinci Airports and is named after Serbian inventor Nikola Tesla (1856–1943).
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [2] explicitly states that Nikola Tesla was a Serbian-American inventor.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Factually accurate and consistent with the snippet mentioning Tesla as a Serbian inventor.
+------------------------------------------------------------------------
+
+[6/40] claim_id: B1__groq__c8 | run_id: B1__groq
+Category: biography | Topic: Isaac Newton | Provider: groq (qwen/qwen3.8-27b)
+Claim: Sir Isaac Newton formulated the laws of motion.
+Top Evidence Title: Early life of Isaac Newton
+Top Evidence Snippet: The following article is part of a biography of Sir Isaac Newton, the English mathematician and scientist, author of the Principia. It portrays the years after Newton's birth in 1643, his education, as well as his early scientific contributions, before the writing of his main work, the Principia Mathematica, in 1685.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence mentions that Newton established classical mechanics and formulated the law of universal gravitation, but it does not explicitly state that he formulated the laws of motion.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: Newton formulating the laws of motion is standard knowledge; verifier over-penalized exact phrasing in the snippet.
+------------------------------------------------------------------------
+
+[7/40] claim_id: S5__groq__c10 | run_id: S5__groq
+Category: scientific_concept | Topic: Greenhouse effect | Provider: groq (qwen/qwen3.8-27b)
+Claim: The re-emission of infrared radiation by greenhouse gases traps heat within the lower atmosphere.
+Top Evidence Title: Runaway greenhouse effect
+Top Evidence Snippet: A runaway greenhouse effect occurs when a planet's atmosphere contains greenhouse gas in an amount sufficient to block thermal radiation from leaving the planet, preventing the planet from cooling and from having liquid water on its surface. A runaway version of the greenhouse effect can be defined by a limit on a planet's outgoing longwave radiation, which is asymptotically reached due to higher surface temperatures evaporating water into the atmosphere, increasing its optical depth. This positive feedback loop means the planet cannot cool down through longwave radiation and continues to heat up until it can radiate outside of the absorption bands of the water vapour.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [2] explicitly states that greenhouse gases absorb longwave radiation emitted by the Earth's surface, which reduces the rate of cooling and traps heat, supporting the claim.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Accurately captures greenhouse gas radiative heat trapping.
+------------------------------------------------------------------------
+
+[8/40] claim_id: S2__groq__c1 | run_id: S2__groq
+Category: scientific_concept | Topic: Photosynthesis | Provider: groq (qwen/qwen3.8-27b)
+Claim: Photosynthesis begins with light-dependent reactions in the thylakoid membranes.
+Top Evidence Title: Photosynthesis
+Top Evidence Snippet: Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy—typically from sunlight—into the chemical energy necessary to fuel their metabolism. The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting. Photosynthetic organisms store the converted chemical energy within the bonds of intracellular organic compounds, typically carbohydrates like sugars, starches, phytoglycogen and cellulose. When needing to use this stored energy, an organism's cells then metabolize the organic compounds through cellular respiration. Photosynthesis plays a critical role in producing and maintaining the oxygen content of the Earth's atmosphere, and it supplies most of the biological energy necessary for complex life on Earth
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence does not explicitly state that photosynthesis begins with light-dependent reactions, nor does it define the specific sequence of steps (light-dependent vs. light-independent) required to support the claim.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: Light-dependent reactions in thylakoid membranes are standard photosynthesis facts; verifier was overly strict on sequence wording.
+------------------------------------------------------------------------
+
+[9/40] claim_id: H5__groq__c6 | run_id: H5__groq
+Category: historical_event | Topic: Chernobyl nuclear disaster | Provider: groq (qwen/qwen3.8-27b)
+Claim: The Chernobyl nuclear disaster resulted in the release of large quantities of radioactive material into the atmosphere.
+Top Evidence Title: Chernobyl disaster
+Top Evidence Snippet: On 26 April 1986, reactor 4 of the Chernobyl Nuclear Power Plant, located near Pripyat in the Ukrainian SSR of the Soviet Union, exploded. The accident resulted in dozens of direct deaths and a major release of radioactive material into the environment, causing widespread health effects and requiring the establishment of the Chernobyl exclusion zone. The response involved more than 500,000 personnel and cost an estimated 18 billion rubles. It remains the most destructive nuclear disaster and the most expensive disaster in history, with an estimated cost of US$700 billion. It is one of only two nuclear accidents rated at the maximum severity on the International Nuclear Event Scale, the other being the 2011 Fukushima nuclear accident in Japan.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [3] explicitly states that the disaster triggered the release of radioactive contamination into the atmosphere and was the world's largest uncontrolled release of radioactivity.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Directly supported by the Chernobyl disaster snippet.
+------------------------------------------------------------------------
+
+[10/40] claim_id: H1__gemini__c8 | run_id: H1__gemini
+Category: historical_event | Topic: Sinking of the RMS Titanic | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The collision caused the RMS Titanic to fill with water.
+Top Evidence Title: Sinking of the Titanic
+Top Evidence Snippet: RMS Titanic sank in the North Atlantic Ocean on 15 April 1912. The largest ocean liner in service at the time, Titanic was four days into her maiden voyage from Southampton, England, to New York City, United States, with over 2,200 people on board when she struck an iceberg at 23:40 on 14 April. She sank two hours and forty minutes later at 02:20 ship's time on 15 April, resulting in the deaths of around 1,500 people, making it one of the deadliest peacetime maritime disasters in history.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence states that the Titanic struck an iceberg and sank, but does not explicitly mention that the collision caused the ship to fill with water.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: Striking an iceberg and sinking is clearly tied to flooding/taking on water; verifier missed implicit causal link.
+------------------------------------------------------------------------
+
+[11/40] claim_id: H4__gemini__c2 | run_id: H4__gemini
+Category: historical_event | Topic: 2011 overthrow of Muammar Gaddafi | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The protests in Libya were part of the broader Arab Spring.
+Top Evidence Title: Muammar Gaddafi
+Top Evidence Snippet: Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011 during the First Libyan Civil War. He came to power through a bloodless military coup, first becoming Revolutionary Chairman of the Libyan Arab Republic from 1969 to 1977, Secretary General of the General People's Congress from 1977 to 1979, and then the Brotherly Leader of the Great Socialist People's Libyan Arab Jamahiriya from 1979 to 2011. Initially ideologically committed to Arab nationalism and Arab socialism, Gaddafi later ruled according to his own Third International Theory.
+LLM Verdict: SUPPORTED
+LLM Rationale: ```json
+{"verdict": "SUPPORTED", "rationale": "Evidence [3] explicitly states that the protests and uprisings of the Arab Spring spread to Libya."},
+```
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Accurately reflects the 2011 Libyan uprising within the Arab Spring.
+------------------------------------------------------------------------
+
+[12/40] claim_id: B5__groq__c7 | run_id: B5__groq
+Category: biography | Topic: Fritz Haber | Provider: groq (qwen/qwen3.8-27b)
+Claim: Fritz Haber directed the development of chlorine gas attacks during World War I.
+Top Evidence Title: Fritz Haber
+Top Evidence Snippet: Fritz Jakob Haber was a German chemist who received the Nobel Prize in Chemistry in 1918 for his invention of the Haber–Bosch process, a method used in industry to synthesize ammonia from nitrogen gas and hydrogen gas. This invention is important for the large-scale synthesis of fertilizers and explosives. It is estimated that a third of annual global food production uses ammonia from the Haber–Bosch process, and that this food supports nearly half the world's population. For this work, Haber has been called one of the most important scientists and industrial chemists in human history. Haber also, along with Max Born, proposed the Born–Haber cycle as a method for evaluating the lattice energy of an ionic solid.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The evidence states that Fritz Haber developed chemical weapons for the German Army, but it does not specify that these were chlorine gas attacks or that he directed their use.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: Haber's WWI chemical warfare role prominently included chlorine gas; verifier penalized missing gas name in snippet.
+------------------------------------------------------------------------
+
+[13/40] claim_id: H5__groq__c3 | run_id: H5__groq
+Category: historical_event | Topic: Chernobyl nuclear disaster | Provider: groq (qwen/qwen3.8-27b)
+Claim: The Chernobyl nuclear disaster occurred at the No. 4 reactor of the Chernobyl Nuclear Power Plant.
+Top Evidence Title: Deaths due to the Chernobyl disaster
+Top Evidence Snippet: The Chernobyl disaster, considered the worst nuclear disaster in history, occurred on 26 April 1986 at the Chernobyl Nuclear Power Plant in the Ukrainian Soviet Socialist Republic, then part of the Soviet Union, now in Ukraine. From 1986 onward, the total death toll of the disaster has lacked consensus; as peer-reviewed medical journal The Lancet and other sources have noted, it remains contested. There is consensus that a total of approximately 30 people died from immediate blast trauma and acute radiation syndrome (ARS) in the seconds to months after the disaster respectively, with 60 in total in the decades since, inclusive of later radiation induced cancer. However, there is considerable debate concerning the accurate number of projected deaths that have yet to occur due to the disaster's long-term health effects; long-term death estimates range from 4,000 up to 9,000 for the most ex
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [3] explicitly states that the disaster occurred at 'reactor 4 of the Chernobyl Nuclear Power Plant'.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Reactor 4 explosion is a core factual detail of the Chernobyl disaster.
+------------------------------------------------------------------------
+
+[14/40] claim_id: B5__gemini__c13 | run_id: B5__gemini
+Category: biography | Topic: Fritz Haber | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The rise of the Nazi regime forced Fritz Haber to flee Germany.
+Top Evidence Title: History of Germany
+Top Evidence Snippet: The concept of Germany as a distinct region can be traced to Julius Caesar, who referred to the area east of the Rhine as Germania, meaning the land where the Germani live. Germanic tribes prevented annexation by the Roman Empire, although the Roman provinces of Germania Superior and Germania Inferior were established along the Rhine. Following the Fall of the Western Roman Empire, the Franks conquered the other West Germanic peoples. When the Frankish Empire was divided in 843, the eastern part became East Francia, and later Kingdom of Germany. In 962, Otto I became the first emperor of the Holy Roman Empire.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence texts do not contain any information about Fritz Haber or his departure from Germany.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: Haber leaving Germany after Nazi rise to power is accurate; retrieved snippet is a broad History of Germany overview.
+------------------------------------------------------------------------
+
+[15/40] claim_id: H5__gemini__c9 | run_id: H5__gemini
+Category: historical_event | Topic: Chernobyl nuclear disaster | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The immediate aftermath of the Chernobyl nuclear disaster led to dozens of direct fatalities.
+Top Evidence Title: Chernobyl disaster
+Top Evidence Snippet: On 26 April 1986, reactor 4 of the Chernobyl Nuclear Power Plant, located near Pripyat in the Ukrainian SSR of the Soviet Union, exploded. The accident resulted in dozens of direct deaths and a major release of radioactive material into the environment, causing widespread health effects and requiring the establishment of the Chernobyl exclusion zone. The response involved more than 500,000 personnel and cost an estimated 18 billion rubles. It remains the most destructive nuclear disaster and the most expensive disaster in history, with an estimated cost of US$700 billion. It is one of only two nuclear accidents rated at the maximum severity on the International Nuclear Event Scale, the other being the 2011 Fukushima nuclear accident in Japan.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [1] explicitly states that the Chernobyl accident resulted in dozens of direct deaths.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Directly supported by the Chernobyl snippet.
+------------------------------------------------------------------------
+
+[16/40] claim_id: B3__gemini__c10 | run_id: B3__gemini
+Category: biography | Topic: Marie Curie | Provider: gemini (gemini-3.5-flash-lite)
+Claim: Marie Curie founded institutes similar to the Radium Institute in Warsaw.
+Top Evidence Title: Marie Curie
+Top Evidence Snippet: Maria Salomea Skłodowska Curie, better known as Marie Curie, was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband, Pierre Curie, "for their joint researches on the radioactivity phenomena discovered by Professor Henri Becquerel". She won the 1911 Nobel Prize in Chemistry "[for] the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element".
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence mentions Marie Curie and Warsaw, but does not contain any information about her founding institutes similar to the Radium Institute.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: Marie Curie's Radium Institute in Warsaw is accurate; snippet only covers her Nobel prizes and general bio.
+------------------------------------------------------------------------
+
+[17/40] claim_id: S1__groq__c6 | run_id: S1__groq
+Category: scientific_concept | Topic: Plate tectonics | Provider: groq (qwen/qwen3.8-27b)
+Claim: At transform boundaries, tectonic plates slide horizontally past each other.
+Top Evidence Title: Outline of plate tectonics
+Top Evidence Snippet: This is a list of articles related to plate tectonics and tectonic plates.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [3] explicitly states that at a transform boundary, the motion is predominantly horizontal.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Horizontal sliding at transform boundaries is accurate and clear.
+------------------------------------------------------------------------
+
+[18/40] claim_id: S2__gemini__c14 | run_id: S2__gemini
+Category: scientific_concept | Topic: Photosynthesis | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The outputs of the entire photosynthesis process are glucose and oxygen.
+Top Evidence Title: Respiratory system
+Top Evidence Snippet: The respiratory system is a biological system consisting of specific organs and structures used for gas exchange in animals and plants.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence texts do not contain any information about photosynthesis or its outputs.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: Glucose and oxygen as outputs of photosynthesis are accurate; snippet is about the respiratory system.
+------------------------------------------------------------------------
+
+[19/40] claim_id: B1__groq__c6 | run_id: B1__groq
+Category: biography | Topic: Isaac Newton | Provider: groq (qwen/qwen3.8-27b)
+Claim: Sir Isaac Newton was an astronomer.
+Top Evidence Title: Early life of Isaac Newton
+Top Evidence Snippet: The following article is part of a biography of Sir Isaac Newton, the English mathematician and scientist, author of the Principia. It portrays the years after Newton's birth in 1643, his education, as well as his early scientific contributions, before the writing of his main work, the Principia Mathematica, in 1685.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [3] explicitly lists astronomer among the roles of Sir Isaac Newton.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Newton's astronomical work is accurate and consistent with his polymath/scientist role.
+------------------------------------------------------------------------
+
+[20/40] claim_id: B2__groq__c7 | run_id: B2__groq
+Category: biography | Topic: Nikola Tesla | Provider: groq (qwen/qwen3.8-27b)
+Claim: Nikola Tesla held a patent for the AC induction motor.
+Top Evidence Title: Tesla coil
+Top Evidence Snippet: A Tesla coil is an electrical resonant transformer device designed by inventor Nikola Tesla in 1891. It is used to produce high voltage, low current, high frequency alternating current. Tesla experimented with a number of different configurations consisting of two, or sometimes three, coupled resonant electric circuits.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The evidence states that Nikola Tesla contributed to the design of the AC electricity supply system, but it does not explicitly mention that he held a patent for the AC induction motor.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: Tesla's AC induction motor patent is accurate; snippet focuses on the Tesla coil rather than the induction motor.
+------------------------------------------------------------------------
+
+[21/40] claim_id: B2__groq__c11 | run_id: B2__groq
+Category: biography | Topic: Nikola Tesla | Provider: groq (qwen/qwen3.8-27b)
+Claim: Nikola Tesla's work significantly advanced the field of electromagnetism.
+Top Evidence Title: Nikola Tesla
+Top Evidence Snippet: Nikola Tesla was a Serbian-American engineer, futurist, and inventor. He is known for his contributions to the design of the modern alternating current (AC) electricity supply system.
+LLM Verdict: SUPPORTED
+LLM Rationale: The evidence confirms Tesla's contributions to the AC electricity supply system and the invention of the Tesla coil, which are fundamental advancements in the field of electromagnetism.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Accurate high-level statement on Tesla's impact on electromagnetism.
+------------------------------------------------------------------------
+
+[22/40] claim_id: S1__groq__c8 | run_id: S1__groq
+Category: scientific_concept | Topic: Plate tectonics | Provider: groq (qwen/qwen3.8-27b)
+Claim: Interactions between tectonic plates generate elastic stress within the crust.
+Top Evidence Title: Subduction
+Top Evidence Snippet: Subduction is a geological process in which the oceanic lithosphere and some continental lithosphere is recycled into the Earth's mantle at the convergent boundaries between tectonic plates. Where one tectonic plate converges with a second plate, the heavier plate dives beneath the other and sinks into the mantle. A region where this process occurs is known as a subduction zone, and its surface expression is known as an arc-trench complex. The process of subduction has created most of the Earth's continental crust. Rates of subduction are typically measured in centimeters per year, with rates of convergence as high as 11 cm/year.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence describes subduction, oceanic trenches, and the definition of earthquakes, but does not explicitly state that tectonic plate interactions generate elastic stress within the crust.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: Plate interactions building elastic stress in the crust is standard geophysics; snippet covers subduction without that exact phrase.
+------------------------------------------------------------------------
+
+[23/40] claim_id: B1__groq__c9 | run_id: B1__groq
+Category: biography | Topic: Isaac Newton | Provider: groq (qwen/qwen3.8-27b)
+Claim: Sir Isaac Newton formulated the law of universal gravitation.
+Top Evidence Title: Early life of Isaac Newton
+Top Evidence Snippet: The following article is part of a biography of Sir Isaac Newton, the English mathematician and scientist, author of the Principia. It portrays the years after Newton's birth in 1643, his education, as well as his early scientific contributions, before the writing of his main work, the Principia Mathematica, in 1685.
+LLM Verdict: SUPPORTED
+LLM Rationale: The evidence explicitly identifies the law as 'Newton's law of universal gravitation' and attributes the 'first great unification' in physics to Isaac Newton's work in the Principia.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Accurate attribution of universal gravitation to Newton.
+------------------------------------------------------------------------
+
+[24/40] claim_id: S5__groq__c5 | run_id: S5__groq
+Category: scientific_concept | Topic: Greenhouse effect | Provider: groq (qwen/qwen3.8-27b)
+Claim: Carbon dioxide is a greenhouse gas.
+Top Evidence Title: Greenhouse effect
+Top Evidence Snippet: The greenhouse effect occurs when heat-trapping gases in a planet's atmosphere prevent the planet from losing heat to space, raising its surface temperature. Surface heating can happen from an internal heat source or come from an external source, such as a host star. In the case of Earth, the Sun emits shortwave radiation (sunlight) that passes through greenhouse gases to heat the Earth's surface. In response, the Earth's surface emits longwave radiation that is mostly absorbed by greenhouse gases, reducing the rate at which the Earth can cool off.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence defines greenhouse gases and the greenhouse effect but does not explicitly identify carbon dioxide as a greenhouse gas.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: CO2 as a greenhouse gas is basic, indisputable science; snippet defines greenhouse gases generally without naming CO2.
+------------------------------------------------------------------------
+
+[25/40] claim_id: H5__gemini__c7 | run_id: H5__gemini
+Category: historical_event | Topic: Chernobyl nuclear disaster | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The Chernobyl nuclear disaster released massive amounts of radioactive material into the atmosphere.
+Top Evidence Title: Chernobyl disaster
+Top Evidence Snippet: On 26 April 1986, reactor 4 of the Chernobyl Nuclear Power Plant, located near Pripyat in the Ukrainian SSR of the Soviet Union, exploded. The accident resulted in dozens of direct deaths and a major release of radioactive material into the environment, causing widespread health effects and requiring the establishment of the Chernobyl exclusion zone. The response involved more than 500,000 personnel and cost an estimated 18 billion rubles. It remains the most destructive nuclear disaster and the most expensive disaster in history, with an estimated cost of US$700 billion. It is one of only two nuclear accidents rated at the maximum severity on the International Nuclear Event Scale, the other being the 2011 Fukushima nuclear accident in Japan.
+LLM Verdict: SUPPORTED
+LLM Rationale: The evidence explicitly confirms that the disaster triggered the release of radioactive contamination into the atmosphere.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Directly supported by the Chernobyl snippet.
+------------------------------------------------------------------------
+
+[26/40] claim_id: S4__gemini__c8 | run_id: S4__gemini
+Category: scientific_concept | Topic: Backpropagation | Provider: gemini (gemini-3.5-flash-lite)
+Claim: Backpropagation computes the gradient of the loss with respect to each weight in a backward pass.
+Top Evidence Title: Backpropagation
+Top Evidence Snippet: In machine learning, backpropagation is a gradient computation method commonly used for training a neural network in computing parameter updates.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence mentions that backpropagation is a gradient computation method used for training neural networks, but it does not contain the specific detail that it computes the gradient of the loss with respect to each weight in a backward pass.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: Computing loss gradients via a backward pass is the core definition of backpropagation; snippet gives a brief summary.
+------------------------------------------------------------------------
+
+[27/40] claim_id: H3__groq__c5 | run_id: H3__groq
+Category: historical_event | Topic: 1947 Partition of British India | Provider: groq (qwen/qwen3.8-27b)
+Claim: The 1947 Partition of British India was based on religious demographics.
+Top Evidence Title: Punjab Province (British India)
+Top Evidence Snippet: The Punjab Province, officially the Province of Punjab, was a province of British Raj, with its capital in Lahore and summer capitals in Murree and Simla. At its greatest extent, it stretched from the Khyber Pass to Delhi; and from the Babusar Pass and the borders of Tibet to the borders of Sind. Established in 1849 following Punjab's annexation, the province was partitioned in 1947 into East and West Punjab; and incorporated into India and Pakistan, respectively.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [2] explicitly states that the 1947 partition divided Bengal based on Hindu-majority and Muslim-majority demographics, supporting the claim that the partition was based on religious demographics.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Partition along religious demographics/majorities is accurate.
+------------------------------------------------------------------------
+
+[28/40] claim_id: H4__groq__c10 | run_id: H4__groq
+Category: historical_event | Topic: 2011 overthrow of Muammar Gaddafi | Provider: groq (qwen/qwen3.8-27b)
+Claim: The National Transitional Council captured key cities in Libya, including Tripoli, in August 2011.
+Top Evidence Title: Muammar Gaddafi
+Top Evidence Snippet: Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011 during the First Libyan Civil War. He came to power through a bloodless military coup, first becoming Revolutionary Chairman of the Libyan Arab Republic from 1969 to 1977, Secretary General of the General People's Congress from 1977 to 1979, and then the Brotherly Leader of the Great Socialist People's Libyan Arab Jamahiriya from 1979 to 2011. Initially ideologically committed to Arab nationalism and Arab socialism, Gaddafi later ruled according to his own Third International Theory.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence mentions the existence of the National Transitional Council and the 2011 conflict but does not contain any information regarding the capture of specific cities like Tripoli or the timing of such events in August 2011.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: NTC/rebel forces taking Tripoli in August 2011 is accurate; snippet is a general Gaddafi overview lacking August 2011 details.
+------------------------------------------------------------------------
+
+[29/40] claim_id: B3__gemini__c2 | run_id: B3__gemini
+Category: biography | Topic: Marie Curie | Provider: gemini (gemini-3.5-flash-lite)
+Claim: Marie Curie was a pioneering chemist.
+Top Evidence Title: Marie Curie
+Top Evidence Snippet: Maria Salomea Skłodowska Curie, better known as Marie Curie, was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband, Pierre Curie, "for their joint researches on the radioactivity phenomena discovered by Professor Henri Becquerel". She won the 1911 Nobel Prize in Chemistry "[for] the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element".
+LLM Verdict: SUPPORTED
+LLM Rationale: The evidence explicitly states that Marie Curie was a physicist and chemist who won the Nobel Prize in Chemistry.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Directly supported by the Marie Curie snippet.
+------------------------------------------------------------------------
+
+[30/40] claim_id: B2__groq__c3 | run_id: B2__groq
+Category: biography | Topic: Nikola Tesla | Provider: groq (qwen/qwen3.8-27b)
+Claim: Nikola Tesla emigrated to the United States in 1884.
+Top Evidence Title: Nikola Tesla
+Top Evidence Snippet: Nikola Tesla was a Serbian-American engineer, futurist, and inventor. He is known for his contributions to the design of the modern alternating current (AC) electricity supply system.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence does not mention the specific year Nikola Tesla emigrated to the United States.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: Tesla arriving in the US in 1884 is accurate; snippet omits the emigration year.
+------------------------------------------------------------------------
+
+[31/40] claim_id: H1__gemini__c9 | run_id: H1__gemini
+Category: historical_event | Topic: Sinking of the RMS Titanic | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The RMS Titanic sank less than three hours after striking the iceberg.
+Top Evidence Title: Sinking of the Titanic
+Top Evidence Snippet: RMS Titanic sank in the North Atlantic Ocean on 15 April 1912. The largest ocean liner in service at the time, Titanic was four days into her maiden voyage from Southampton, England, to New York City, United States, with over 2,200 people on board when she struck an iceberg at 23:40 on 14 April. She sank two hours and forty minutes later at 02:20 ship's time on 15 April, resulting in the deaths of around 1,500 people, making it one of the deadliest peacetime maritime disasters in history.
+LLM Verdict: SUPPORTED
+LLM Rationale: The evidence states the Titanic struck an iceberg at 23:40 and sank at 02:20, which is two hours and forty minutes later, or less than three hours.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: 23:40 to 02:20 is 2 hours 40 minutes, which is less than three hours.
+------------------------------------------------------------------------
+
+[32/40] claim_id: H5__gemini__c15 | run_id: H5__gemini
+Category: historical_event | Topic: Chernobyl nuclear disaster | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The Chernobyl nuclear disaster necessitated the ongoing containment of the ruined reactor beneath a massive steel shelter.
+Top Evidence Title: (none)
+Top Evidence Snippet: (none)
+LLM Verdict: UNSUPPORTED
+LLM Rationale: No Wikipedia evidence retrieved.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: Containment shelter/New Safe Confinement for Chernobyl is accurate; no evidence was retrieved.
+------------------------------------------------------------------------
+
+[33/40] claim_id: B5__gemini__c3 | run_id: B5__gemini
+Category: biography | Topic: Fritz Haber | Provider: gemini (gemini-3.5-flash-lite)
+Claim: Fritz Haber developed the Haber-Bosch process.
+Top Evidence Title: Haber–Bosch process
+Top Evidence Snippet: The Haber–Bosch process, also called the Haber process, is the main industrial method for making ammonia. It combines nitrogen from the air with hydrogen, using an iron catalyst, to form ammonia (NH3). Most of the ammonia is used to make nitrogen fertilizer, either directly or as ammonium nitrate and urea.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [2] states that Fritz Haber received the Nobel Prize for his invention of the Haber-Bosch process.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Directly supported by the Haber-Bosch snippet.
+------------------------------------------------------------------------
+
+[34/40] claim_id: H3__gemini__c9 | run_id: H3__gemini
+Category: historical_event | Topic: 1947 Partition of British India | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The sectarian violence during the 1947 Partition of British India resulted in horrific atrocities.
+Top Evidence Title: Partition of India
+Top Evidence Snippet: The partition of India in 1947 was the division of British India into two independent dominion states, the Union of India and Dominion of Pakistan. The Union of India is today the Republic of India, and the Dominion of Pakistan is the Islamic Republic of Pakistan and the People's Republic of Bangladesh. The partition involved the division of two provinces, Bengal and the Punjab, based on district-wide non-Muslim or Muslim majorities. It also involved the division of the British Indian Army, the Royal Indian Navy, the Indian Civil Service, the railways, and the central treasury, between the two new dominions. The partition was set forth in the Indian Independence Act 1947 and resulted in the end of the British Raj, or Crown rule in India. The two self-governing countries of India and Pakistan legally came into existence at midnight on 14–15 August 1947.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided Wikipedia evidence does not mention sectarian violence or atrocities during the 1947 Partition of British India.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: Severe sectarian violence and atrocities during the 1947 Partition are accurate; snippet focuses on administrative division.
+------------------------------------------------------------------------
+
+[35/40] claim_id: S5__groq__c11 | run_id: S5__groq
+Category: scientific_concept | Topic: Greenhouse effect | Provider: groq (qwen/qwen3.8-27b)
+Claim: The trapping of heat by greenhouse gases prevents heat from escaping directly into space.
+Top Evidence Title: Greenhouse effect
+Top Evidence Snippet: The greenhouse effect occurs when heat-trapping gases in a planet's atmosphere prevent the planet from losing heat to space, raising its surface temperature. Surface heating can happen from an internal heat source or come from an external source, such as a host star. In the case of Earth, the Sun emits shortwave radiation (sunlight) that passes through greenhouse gases to heat the Earth's surface. In response, the Earth's surface emits longwave radiation that is mostly absorbed by greenhouse gases, reducing the rate at which the Earth can cool off.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [1] explicitly states that the greenhouse effect occurs when heat-trapping gases prevent the planet from losing heat to space.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Directly supported by the Greenhouse effect snippet.
+------------------------------------------------------------------------
+
+[36/40] claim_id: B1__groq__c12 | run_id: B1__groq
+Category: biography | Topic: Isaac Newton | Provider: groq (qwen/qwen3.8-27b)
+Claim: Sir Isaac Newton demonstrated that white light is composed of a spectrum of colors.
+Top Evidence Title: Isaac Newton
+Top Evidence Snippet: Sir Isaac Newton was an English polymath who was a mathematician, physicist, astronomer, alchemist, theologian, historian and inventor. He was a key figure in the Scientific Revolution and the Enlightenment that followed. His book Philosophiæ Naturalis Principia Mathematica, first published in 1687, achieved the first great unification in physics and established classical mechanics. Newton also made seminal contributions to optics, and shares credit with the German mathematician Gottfried Wilhelm Leibniz for formulating infinitesimal calculus, although he developed calculus years before Leibniz. Newton contributed to and refined the scientific method, and his work is considered the most influential in bringing forth modern science.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence states that Newton made seminal contributions to optics but does not explicitly mention his demonstration that white light is composed of a spectrum of colors.
+Human Verdict: SUPPORTED
+Issue: over_correction
+Notes: Newton's prism/white-light spectrum work is standard optics knowledge; snippet mentions optics without detailing prisms.
+------------------------------------------------------------------------
+
+[37/40] claim_id: S3__gemini__c6 | run_id: S3__gemini
+Category: scientific_concept | Topic: Lithium-ion battery | Provider: gemini (gemini-3.5-flash-lite)
+Claim: The flow of electrons through an external circuit powers a device.
+Top Evidence Title: Lithium-ion battery
+Top Evidence Snippet: A lithium-ion battery or Li-ion battery is a type of rechargeable battery that uses the reversible intercalation of lithium ions (Li+) into electronically conducting solids to store energy. There are many different varieties, which are usually categorized by the materials used in the cathode. Compared to other rechargeable battery types, they generally have higher specific energy, energy density, and energy efficiency and a longer cycle life and calendar life. In the three decades since Li-ion batteries were first sold in 1991, their volumetric energy density increased threefold while their cost dropped tenfold. In late 2024, global demand passed 1 terawatt-hour per year, while production capacity was more than twice that.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [2] states that when a battery is connected to an external electric load, negatively charged electrons flow through the circuit and deliver energy to the external circuit as electrical energy.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Electron flow through an external circuit powering a load is accurate.
+------------------------------------------------------------------------
+
+[38/40] claim_id: B1__groq__c10 | run_id: B1__groq
+Category: biography | Topic: Isaac Newton | Provider: groq (qwen/qwen3.8-27b)
+Claim: The laws of motion and universal gravitation laid the foundation for classical mechanics.
+Top Evidence Title: Classical mechanics
+Top Evidence Snippet: In physics, classical mechanics is a theory that describes the effect of forces on the motion of macroscopic objects and bulk matter, without considering quantum effects, and often without incorporating relativistic effects either.
+LLM Verdict: UNSUPPORTED
+LLM Rationale: The provided evidence defines classical mechanics and scientific laws but does not mention Newton's laws of motion, universal gravitation, or their specific role in founding classical mechanics.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: Laws of motion and gravitation grounding classical mechanics is accurate; snippet is a brief general definition.
+------------------------------------------------------------------------
+
+[39/40] claim_id: S1__gemini__c10 | run_id: S1__gemini
+Category: scientific_concept | Topic: Plate tectonics | Provider: gemini (gemini-3.5-flash-lite)
+Claim: Melting mantle or crustal rock generates magma.
+Top Evidence Title: Plate tectonics
+Top Evidence Snippet: Plate tectonics is the scientific theory that Earth's lithosphere comprises a number of large tectonic plates, which have been slowly moving since 3–4 billion years ago. The model builds on the concept of continental drift, an idea developed during the first decades of the 20th century. Plate tectonics came to be accepted by geoscientists after seafloor spreading was validated in the mid- to late 1960s. The processes that result in plates and shape Earth's crust are called tectonics.
+LLM Verdict: SUPPORTED
+LLM Rationale: Evidence [3] discusses partial melting of the mantle, and the general scientific understanding of magma formation involves melting mantle or crustal rocks.
+Human Verdict: SUPPORTED
+Issue: none
+Notes: Melting mantle/crustal rock generating magma is accurate.
+------------------------------------------------------------------------
+
+[40/40] claim_id: B2__groq__c4 | run_id: B2__groq
+Category: biography | Topic: Nikola Tesla | Provider: groq (qwen/qwen3.8-27b)
+Claim: Nikola Tesla is best known for his pivotal role in the development of the polyphase alternating current (AC) electric power system.
+Top Evidence Title: (none)
+Top Evidence Snippet: (none)
+LLM Verdict: UNSUPPORTED
+LLM Rationale: No Wikipedia evidence retrieved.
+Human Verdict: SUPPORTED
+Issue: retrieval_miss
+Notes: Tesla's role in polyphase AC power is accurate and iconic; no evidence was retrieved.
+------------------------------------------------------------------------
